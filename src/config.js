@@ -11,7 +11,26 @@ export const APP_NAME = 'Resonance';
 export const APP_VERSION = '0.0.1';
 
 // ----- Audio capture (used in P-09) -----
-export const RECORDING_DURATION_MS = 5000; // 5-second mic capture
+// Capture length was raised from 5s to 10s (Sept 2026). AudD's own guidance
+// is that it analyses up to roughly 12 seconds and that, within that range,
+// more audio generally helps accuracy; ACRCloud's SDKs default to 10s and its
+// docs state clips under 15s are generally better. A 5-second clip was
+// therefore well under what the provider would actually use, which is the
+// most likely cause of both the wrong matches and the specific failures on
+// intros and instrumental passages (low-information audio needs more of it).
+// The cost is perceived latency, which the "Recognizing…" state absorbs.
+export const RECORDING_DURATION_MS = 10000;
+
+// Second-attempt capture length. On a clean no-match we listen once more with
+// a longer window rather than immediately telling the user we failed — a
+// different part of the song is very likely playing by then, which is the
+// cheapest available fix for section-dependent misses. Costs one extra
+// provider request only on the recognitions that would otherwise have failed.
+export const RECOGNITION_RETRY_DURATION_MS = 12000;
+
+// How many total capture attempts a single tap may make (1 = no retry).
+export const RECOGNITION_MAX_ATTEMPTS = 2;
+
 export const TARGET_SAMPLE_RATE = 44100;
 export const WAVEFORM_BAR_COUNT = 32; // breathing waveform on home screen
 

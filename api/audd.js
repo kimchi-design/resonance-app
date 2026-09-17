@@ -22,7 +22,21 @@ const AUDD_ENDPOINT = 'https://api.audd.io/';
 // Which providers we ask AudD to enrich the match with. These show up in the
 // JSON response as `result.spotify`, `result.apple_music`, etc., which the
 // frontend uses to build deep-link buttons and pull preview URLs.
-const AUDD_RETURN_FIELDS = 'spotify,apple_music,timecode';
+//
+// The complete set of valid `return` values is: musicbrainz, apple_music,
+// spotify, deezer. Two corrections made Sept 2026:
+//   - `timecode` REMOVED. It is not a valid `return` value — AudD always
+//     includes timecode in `result` regardless, so requesting it was a no-op.
+//   - `musicbrainz` ADDED. It yields MusicBrainz recording IDs, which are the
+//     only entry point we have to per-track lyrics-language metadata
+//     (MusicBrainz stores language on the WORK, reachable from a recording
+//     through its performance relationship). Nothing else in our stack
+//     exposes song language at all.
+//
+// AudD's SDK docs note each requested provider adds latency, so this list
+// stays minimal. `deezer` is deliberately omitted: iTunes already covers
+// previews, and Spotify/Apple cover the deep links.
+const AUDD_RETURN_FIELDS = 'spotify,apple_music,musicbrainz';
 
 export default async function handler(req) {
   if (req.method !== 'POST') {

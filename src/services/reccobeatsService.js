@@ -320,6 +320,33 @@ function normalizeRec(raw, rank) {
     ai: false,
     spotifyUrl,
     reason: SONIC_REASONS[rank % SONIC_REASONS.length],
+
+    // Verified present on every /track/recommendation item (probed against
+    // the live API Sept 2026): `isrc`, `availableCountries`, `durationMs`.
+    // These were previously discarded.
+    //
+    // isrc is the important one — it is the key that unlocks MusicBrainz
+    // recording lookup (`/ws/2/isrc/<isrc>?inc=work-rels`), which is the
+    // only route to per-track lyrics language. Without it, language
+    // resolution would need a fuzzy artist+title search per track.
+    isrc: raw?.isrc || null,
+
+    // Spotify's distribution territories for the track. Kept because it is
+    // free and occasionally useful, but NOTE: this is a licensing/
+    // distribution footprint, NOT the artist's country and emphatically NOT
+    // the song's language. It must never be used to infer either — a track
+    // available in IN could be in any of two dozen languages, and most
+    // tracks are available nearly everywhere. Language comes from
+    // MusicBrainz work data or lyrics detection, never from geography.
+    availableCountries: raw?.availableCountries || null,
+
+    durationMs: Number(raw?.durationMs) || null,
+
+    // Filled in asynchronously by the language resolver. Tri-state:
+    //   undefined -> not yet resolved
+    //   []        -> resolved as genuinely unknown
+    //   ['eng']   -> resolved (ISO 639-3 codes; ['zxx'] means instrumental)
+    languages: undefined,
   };
 }
 

@@ -33,7 +33,12 @@ import { lookupPreviewUrl } from './services/previewService.js';
 import * as audioPreview from './services/audioPreview.js';
 import * as libraryService from './services/libraryService.js';
 import { fallbackArtClass } from './utils/albumArt.js';
-import { DEFAULT_DISCOVERY } from './config.js';
+import {
+  DEFAULT_DISCOVERY,
+  RECORDING_DURATION_MS,
+  RECOGNITION_RETRY_DURATION_MS,
+  RECOGNITION_MAX_ATTEMPTS,
+} from './config.js';
 import { IS_DEMO } from './utils/demoMode.js';
 
 /* =====================================================================
@@ -486,24 +491,55 @@ async function startListen() {
   if (topbarEl) topbarEl.classList.add('topbar--hidden');
 
   try {
-    // Real 5-second mic capture (RECORDING_DURATION_MS in config.js).
-    // onAmplitudes runs every animation frame and pipes live mic energy
-    // into the waveform — bars react to whatever the room is playing.
-    const blob = await captureAudio({
-      onAmplitudes: (values) => setBarHeights(waveformSvg, values),
-    });
-    if (!blob) return; // cancelled via stopCapture
+    // One tap may make up to RECOGNITION_MAX_ATTEMPTS capture attempts.
+    //
+    // Why retry at all: a clean no-match is frequently a *section* problem
+    // rather than a catalogue problem — the listener happened to capture an
+    // intro, a breakdown, or an instrumental passage with too little
+    // fingerprintable detail. By the time the first attempt has failed, a
+    // different part of the song is playing, so simply listening again (and
+    // for longer) converts a meaningful share of those misses into matches.
+    // This costs one extra provider request ONLY on recognitions that were
+    // already going to fail, so it cannot inflate the bill on the happy path.
+    //
+    // We retry on `no_match` only. Deliberately NOT on quota (retrying makes
+    // it worse), network (the problem isn't the audio), or cancelled (the
+    // user asked us to stop).
+    let result = null;
 
-    // Capture done — mic stream is closed, bars are frozen at their last
-    // values. Restore the WAAPI breathing so the waveform stays alive
-    // through the recognition round-trip. We're still in the 3× listening
-    // rate, so the bars come back at full intensity.
-    resumeBars(waveformSvg);
-    document.getElementById('listenPrompt').textContent = 'Recognizing…';
+    for (let attempt = 1; attempt <= RECOGNITION_MAX_ATTEMPTS; attempt++) {
+      const isRetry = attempt > 1;
 
-    recognitionController = new AbortController();
-    const result = await recognizeSong(blob, { signal: recognitionController.signal });
-    recognitionController = null;
+      if (isRetry) {
+        // Tell the user why they're still waiting instead of going quiet.
+        document.getElementById('listenPrompt').textContent = 'Listening again…';
+        setWaveformState(waveformSvg, 'listening');
+      }
+
+      // Real mic capture. onAmplitudes runs every animation frame and pipes
+      // live mic energy into the waveform — bars react to the room.
+      const blob = await captureAudio({
+        onAmplitudes: (values) => setBarHeights(waveformSvg, values),
+        durationMs: isRetry ? RECOGNITION_RETRY_DURATION_MS : RECORDING_DURATION_MS,
+      });
+      if (!blob) return; // cancelled via stopCapture
+
+      // Capture done — mic stream is closed, bars are frozen at their last
+      // values. Restore the WAAPI breathing so the waveform stays alive
+      // through the recognition round-trip. We're still in the 3× listening
+      // rate, so the bars come back at full intensity.
+      resumeBars(waveformSvg);
+      document.getElementById('listenPrompt').textContent = 'Recognizing…';
+
+      recognitionController = new AbortController();
+      result = await recognizeSong(blob, { signal: recognitionController.signal });
+      recognitionController = null;
+
+      // Anything other than a clean no-match is final.
+      if (result.kind !== 'no_match') break;
+      // A no-match on the final attempt is also final.
+      if (attempt === RECOGNITION_MAX_ATTEMPTS) break;
+    }
 
     handleRecognitionResult(result);
   } catch (err) {

@@ -29,7 +29,7 @@
  *   isCapturing() -> boolean
  */
 
-import { WAVEFORM_BAR_COUNT, RECORDING_DURATION_MS } from '../config.js';
+import { WAVEFORM_BAR_COUNT, RECORDING_DURATION_MS, TARGET_SAMPLE_RATE } from '../config.js';
 import { IS_DEMO } from '../utils/demoMode.js';
 
 // 2048 samples → 1024 frequency bins, fine enough that no two of our 32
@@ -79,7 +79,7 @@ export function stopCapture() {
 /**
  * Start a recording session. See module header for the full contract.
  */
-export function captureAudio({ onAmplitudes = null } = {}) {
+export function captureAudio({ onAmplitudes = null, durationMs = RECORDING_DURATION_MS } = {}) {
   if (state) {
     return Promise.reject(new Error('Capture already in progress'));
   }
@@ -104,6 +104,7 @@ export function captureAudio({ onAmplitudes = null } = {}) {
       rafId: 0,
       stopTimer: 0,
       mimeType: '',
+      durationMs,
       onAmplitudes,
       resolve,
       reject,
@@ -119,12 +120,46 @@ export function captureAudio({ onAmplitudes = null } = {}) {
 
 async function setup() {
   // 1. Permission
+  //
+  // IMPORTANT — these constraints are not cosmetic. `{ audio: true }` accepts
+  // the browser defaults, which on Chrome, Safari and Firefox mean
+  // echoCancellation, noiseSuppression and autoGainControl are all ON. All
+  // three are tuned for speech on a voice call and are actively hostile to
+  // music fingerprinting:
+  //   - noiseSuppression treats sustained musical content as background noise
+  //     and attenuates it. This is worst on exactly the passages with the
+  //     least transient detail — intros, pads, instrumental sections — which
+  //     is where recognition was failing.
+  //   - autoGainControl pumps the level between quiet and loud passages,
+  //     smearing the amplitude envelope the fingerprint is derived from.
+  //   - echoCancellation can notch out frequency bands it believes are
+  //     feedback from our own output.
+  // Disabling all three hands the fingerprinter the rawest signal the device
+  // will give us. `ideal` rather than `exact` so a browser that cannot honour
+  // one of them degrades gracefully instead of throwing.
+  const AUDIO_CONSTRAINTS = {
+    audio: {
+      echoCancellation: { ideal: false },
+      noiseSuppression: { ideal: false },
+      autoGainControl: { ideal: false },
+      channelCount: { ideal: 1 },
+      sampleRate: { ideal: TARGET_SAMPLE_RATE },
+    },
+  };
+
   let stream;
   try {
-    stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    stream = await navigator.mediaDevices.getUserMedia(AUDIO_CONSTRAINTS);
   } catch (err) {
-    finish({ error: { code: 'denied', message: err && err.message } });
-    return;
+    // A browser that rejects the constraint object outright (rather than
+    // ignoring unsupported keys) should still get a working mic — fall back
+    // to the permissive request before reporting failure.
+    try {
+      stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    } catch (err2) {
+      finish({ error: { code: 'denied', message: err2 && err2.message } });
+      return;
+    }
   }
   if (!state) return; // cancelled while waiting for permission
   state.stream = stream;
@@ -247,13 +282,15 @@ async function setup() {
 
   recorder.start();
 
-  // 5. Auto-stop after the fixed recording duration. recorder.stop()
+  // 5. Auto-stop after this attempt's recording duration. recorder.stop()
   // fires its 'stop' event asynchronously, which resolves the promise.
+  // Duration is per-attempt (see RECOGNITION_RETRY_DURATION_MS) rather than
+  // a module constant, so a retry can listen for longer than the first try.
   state.stopTimer = setTimeout(() => {
     if (state && state.recorder && state.recorder.state === 'recording') {
       state.recorder.stop();
     }
-  }, RECORDING_DURATION_MS);
+  }, state.durationMs || RECORDING_DURATION_MS);
 }
 
 /**
