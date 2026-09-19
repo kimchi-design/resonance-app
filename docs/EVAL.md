@@ -49,9 +49,30 @@ Use the same timestamps every run — write them down. 12 × 4 = **48 trials per
 
 ### Conditions
 
-Run the whole matrix in **quiet** first. Then repeat the 12 choruses only in
-**noisy** (TV or conversation at normal volume, phone ~2 m from the speaker) —
-12 extra trials. **60 trials per run.**
+Run the whole matrix in **quiet** first (12 × 4 = 48). Then repeat the
+**12 choruses only** in **noisy** (TV or conversation at normal volume, phone
+~2 m from the speaker) — 12 extra trials. **48 + 12 = 60 trials per run.**
+
+The noisy condition is deliberately restricted to choruses: noise is a
+per-condition question, not a per-section one, and 96 trials is more than a
+person will repeat reliably. If a noisy-condition result looks surprising,
+expand to the full 12 × 4 × 2 = 96 for that run and say so in the run notes.
+
+### Paired comparison design
+
+Configurations must be compared with everything else held constant. The
+minimum informative sequence:
+
+| Run | Mic processing | Capture | Retry | Isolates |
+|---|---|---|---|---|
+| A0 | browser default | 5 s | off | the pre-`762f9ce` baseline (live site today) |
+| A1 | raw (EC/NS/AGC off) | 5 s | off | mic processing alone |
+| A2 | raw | 10 s | off | capture length alone |
+| A3 | raw | 10 s | on | the shipped configuration |
+
+Use `?diag=1` and `window.__resonanceDiagCSV()` to export applied audio
+settings and timings per attempt — the *applied* values are the evidence
+that a configuration was actually in effect on that browser.
 
 ### What to record
 

@@ -31,6 +31,7 @@
 
 import { WAVEFORM_BAR_COUNT, RECORDING_DURATION_MS, TARGET_SAMPLE_RATE } from '../config.js';
 import { IS_DEMO } from '../utils/demoMode.js';
+import { describeStream } from '../utils/diagnostics.js';
 
 // 2048 samples → 1024 frequency bins, fine enough that no two of our 32
 // bars have to share the same low-end bin under log distribution.
@@ -61,6 +62,18 @@ function preferredMimeType() {
     if (MediaRecorder.isTypeSupported(t)) return t;
   }
   return ''; // browser default
+}
+
+/**
+ * Diagnostics for the most recent completed capture: the constraints we
+ * asked for, the settings the browser actually applied, how long the
+ * capture ran, and the size/type of the encoded blob. Read by main.js
+ * after captureAudio resolves and fed into utils/diagnostics.js. Null
+ * until the first capture finishes. Never contains audio.
+ */
+let lastCaptureInfo = null;
+export function getLastCaptureInfo() {
+  return lastCaptureInfo;
 }
 
 export function isCapturing() {
@@ -163,6 +176,9 @@ async function setup() {
   }
   if (!state) return; // cancelled while waiting for permission
   state.stream = stream;
+  state.requested = AUDIO_CONSTRAINTS.audio;
+  state.applied = describeStream(stream);
+  state.startedAt = performance.now();
 
   // 2. AudioContext + analyser. Some browsers create AudioContext in
   // 'suspended' state without a user gesture; we explicitly resume().
@@ -277,6 +293,14 @@ async function setup() {
     // If we already finished (via cancel), don't re-resolve.
     if (!state) return;
     const blob = new Blob(state.chunks, { type: mime || 'audio/webm' });
+    lastCaptureInfo = {
+      requested: state.requested || null,
+      applied: state.applied || null,
+      requestedDurationMs: state.durationMs || RECORDING_DURATION_MS,
+      captureMs: state.startedAt ? Math.round(performance.now() - state.startedAt) : null,
+      blobBytes: blob.size,
+      mimeType: blob.type,
+    };
     finish({ value: blob });
   });
 

@@ -315,6 +315,10 @@ function normalizeRec(raw, rank) {
     artUrl,
     sim,
     popularity,
+    // DEPRECATED (Sept 2026): a listener count synthesised from popularity.
+    // No longer displayed or used for ranking - main.js reads `popularity`
+    // directly. Kept only so older library entries and sample rows keep
+    // their shape. Do not present this number to users.
     listeners: popularityToListeners(popularity),
     indie: popularity < INDIE_POPULARITY_THRESHOLD,
     ai: false,

@@ -13,7 +13,7 @@ import {
   setBarHeights,
   resumeBars,
 } from './components/waveform.js';
-import { captureAudio, stopCapture } from './components/audioCapture.js';
+import { captureAudio, getLastCaptureInfo, stopCapture } from './components/audioCapture.js';
 import { renderSonicPortrait, updateSonicPortrait } from './components/sonicPortrait.js';
 import { initDiscoveryDial } from './components/discoveryDial.js';
 import {
@@ -40,6 +40,7 @@ import {
   RECOGNITION_MAX_ATTEMPTS,
 } from './config.js';
 import { IS_DEMO } from './utils/demoMode.js';
+import { recordAttempt, installGlobals as installDiagGlobals } from './utils/diagnostics.js';
 
 /* =====================================================================
    Resonance — main entry.
@@ -115,6 +116,20 @@ const SAMPLE_RECS = RECOMMENDATIONS.map((r, i) => ({
 let currentRecs = SAMPLE_RECS;
 
 /* ---------- Helpers ---------- */
+/**
+ * Display the one popularity metric we actually have. Previously the card
+ * showed "376K listeners" - a number synthesised from popularity by a log
+ * curve and presented as if it were measured telemetry. It was not. Spotify
+ * track popularity (0-100, mirrored by ReccoBeats) is real, so show that,
+ * labelled as what it is.
+ */
+function formatPopularity(p) {
+  const n = Math.round(Number(p) || 0);
+  return `Popularity ${n}`;
+}
+
+// Retained for library rows that still carry a listeners value from sample
+// data. Not used for live recommendations any more.
 function formatListeners(n) {
   if (n >= 1_000_000) return (n / 1_000_000).toFixed(1).replace(/\.0$/, '') + 'M listeners';
   if (n >= 1_000) return Math.round(n / 1_000) + 'K listeners';
@@ -336,9 +351,19 @@ function renderRecs() {
   const simWeight = 1 - popWeight;                          // 0.7 → 0.3
   list = list
     .map((r) => {
-      const logListeners = Math.log10(Math.max(r.listeners, 100));
-      const mainstreamness = Math.min(logListeners / 7, 1); // 0..1
+      // `popularity` is the only REAL popularity signal we have: ReccoBeats
+      // mirrors Spotify's 0-100 track popularity. The old code went through
+      // a `listeners` number that was synthesised FROM popularity via a log
+      // curve and then logged back again - a round trip that added nothing
+      // but the appearance of real listener data. Use the source directly.
+      const mainstreamness = Math.max(0, Math.min(1, (Number(r.popularity) || 0) / 100));
       const pull = (1 - obscurity) * mainstreamness + obscurity * (1 - mainstreamness);
+      // NOTE on `sim`: this is NOT a measured similarity. ReccoBeats does
+      // not expose a score, so `sim` is a rank prior (top item ~0.95,
+      // decaying 0.015 per position) that preserves the provider's own
+      // ordering when the dial sits in the middle. Until a real melodic
+      // signal exists, "similarity" in this formula means "trust the
+      // provider's order". See docs/EVAL.md.
       const score = r.sim * simWeight + pull * popWeight;
       return { ...r, score };
     })
@@ -379,7 +404,7 @@ function renderRecs() {
         <div class="rec-meta">
           ${r.indie ? '<span class="chip chip-indie">◆ Indie</span>' : ''}
           ${r.ai ? '<span class="chip chip-ai">⚠ AI</span>' : ''}
-          <span class="listeners">${formatListeners(r.listeners)}</span>
+          <span class="listeners" title="Spotify track popularity, 0-100, via ReccoBeats">${formatPopularity(r.popularity)}</span>
         </div>
       </div>
       <button class="${playClass}" aria-label="Preview ${escapeAttr(r.t)}"${playTitle}${playDisabled}>
@@ -506,6 +531,7 @@ async function startListen() {
     // it worse), network (the problem isn't the audio), or cancelled (the
     // user asked us to stop).
     let result = null;
+    const tTap = performance.now();
 
     for (let attempt = 1; attempt <= RECOGNITION_MAX_ATTEMPTS; attempt++) {
       const isRetry = attempt > 1;
@@ -531,9 +557,29 @@ async function startListen() {
       resumeBars(waveformSvg);
       document.getElementById('listenPrompt').textContent = 'Recognizing…';
 
+      const tUpload = performance.now();
       recognitionController = new AbortController();
       result = await recognizeSong(blob, { signal: recognitionController.signal });
       recognitionController = null;
+      const tDone = performance.now();
+
+      // Diagnostics: what was applied, how long each stage took, outcome.
+      // Never records audio. See utils/diagnostics.js and docs/EVAL.md.
+      const cap = getLastCaptureInfo() || {};
+      recordAttempt({
+        attempt,
+        outcome: result.kind,
+        matchTitle: result.kind === 'match' ? result.track.title : '',
+        matchArtist: result.kind === 'match' ? result.track.artist : '',
+        requested: cap.requested || null,
+        applied: cap.applied || null,
+        requestedDurationMs: cap.requestedDurationMs || null,
+        captureMs: cap.captureMs ?? null,
+        blobBytes: cap.blobBytes ?? blob.size,
+        mimeType: cap.mimeType || blob.type,
+        uploadAndResponseMs: Math.round(tDone - tUpload),
+        totalMs: Math.round(tDone - tTap),
+      });
 
       // Anything other than a clean no-match is final.
       if (result.kind !== 'no_match') break;
@@ -1369,3 +1415,6 @@ if ('serviceWorker' in navigator && import.meta.env.PROD) {
     navigator.serviceWorker.register('/sw.js').catch(() => {});
   });
 }
+
+// Expose diagnostics readers (window.__resonanceDiag / __resonanceDiagCSV).
+installDiagGlobals();
