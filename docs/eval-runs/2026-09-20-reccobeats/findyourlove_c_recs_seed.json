@@ -1,0 +1,212 @@
+{
+ "_request": "https://resonance-app-two.vercel.app/api/reccobeats?path=/track/recommendation&seeds=18PSaTJMLkFNWnW0NWdOAW&size=20",
+ "_status": 200,
+ "_count": 19,
+ "_note": "Seed only. 19 items, sorted by UUID. Transcribed from WebFetch listing.",
+ "content": [
+  {
+   "id": "0fe14fa9-a90c-4430-a46f-831a29285b4e",
+   "trackTitle": "Плановая",
+   "artists": [
+    "9 Gramm"
+   ],
+   "popularity": 49,
+   "isrc": "TCACX1740134",
+   "href": "https://open.spotify.com/track/6lHszA1UBRnASw3ZoXsBWd"
+  },
+  {
+   "id": "1ef56a56-67e7-4a60-91da-68ed8123237a",
+   "trackTitle": "La Escuela No Me Gustó",
+   "artists": [
+    "Adriel Favela",
+    "Javier Rosas Y Su Artillería Pesada"
+   ],
+   "popularity": 65,
+   "isrc": "QMFLS1800032",
+   "href": "https://open.spotify.com/track/4qArKIA7dnmdushoBlkV94"
+  },
+  {
+   "id": "22782657-c5e2-47f5-8a88-da90b5524173",
+   "trackTitle": "Mi Pasado y Mi Presente",
+   "artists": [
+    "Traviezoz de la Zierra"
+   ],
+   "popularity": 66,
+   "isrc": "USE7D1300078",
+   "href": "https://open.spotify.com/track/588ROs3NuPqlPSYpIuitKS"
+  },
+  {
+   "id": "2488802d-1f7e-43da-a955-6cc07dd0c320",
+   "trackTitle": "Barbade",
+   "artists": [
+    "Lacrim"
+   ],
+   "popularity": 54,
+   "isrc": "FRUM71401647",
+   "href": "https://open.spotify.com/track/3s9uX7JzHD5VdyhK4WKhqE"
+  },
+  {
+   "id": "34c56a7f-d126-4147-b0f4-0f8197091ed6",
+   "trackTitle": "You're Welcome",
+   "artists": [
+    "Carrie Hope Fletcher",
+    "Christopher Chung",
+    "Dominic Andersen",
+    "Original West End Cast of Heathers"
+   ],
+   "popularity": 51,
+   "isrc": "USSK31993187",
+   "href": "https://open.spotify.com/track/25wSBOvczKcXklW0Iub1CE"
+  },
+  {
+   "id": "4ea99a46-aac5-4f9c-a2a8-c8ce2d7bfde7",
+   "trackTitle": "IL MALE CHE MI FAI (feat. Marracash)",
+   "artists": [
+    "Geolier",
+    "Marracash"
+   ],
+   "popularity": 62,
+   "isrc": "ITB002300724",
+   "href": "https://open.spotify.com/track/7Da5kjy5GByLHE5OPQ4tpg"
+  },
+  {
+   "id": "51ae79f0-5a40-477b-b9e3-6215d1e89a59",
+   "trackTitle": "Copilote",
+   "artists": [
+    "Timal"
+   ],
+   "popularity": 51,
+   "isrc": "FRZ042000029",
+   "href": "https://open.spotify.com/track/5m2MUY0tlohYnBqIeZV7DI"
+  },
+  {
+   "id": "56ae4242-e593-4f02-b229-26b93d34d53e",
+   "trackTitle": "Deux frères",
+   "artists": [
+    "PNL"
+   ],
+   "popularity": 65,
+   "isrc": "FR8JU1900060",
+   "href": "https://open.spotify.com/track/6hzi3AGB39FjxFqcjgbWs7"
+  },
+  {
+   "id": "56d5ec71-bf61-4317-bef3-81275d0e50ad",
+   "trackTitle": "I Want It That Way",
+   "artists": [
+    "Backstreet Boys"
+   ],
+   "popularity": 56,
+   "isrc": "USJI19910614",
+   "href": "https://open.spotify.com/track/4DJD4ix6aexcGxoskpMXvS"
+  },
+  {
+   "id": "698a8593-76e0-4fe1-a073-3c47d6364ee0",
+   "trackTitle": "Acordar",
+   "artists": [
+    "Plutonio"
+   ],
+   "popularity": 58,
+   "isrc": "PT9EV2400001",
+   "href": "https://open.spotify.com/track/1M7pnSHpd4i5xFE2nUGq2W"
+  },
+  {
+   "id": "8305a644-8bd3-4a4a-9db3-cf4d14ecbb23",
+   "trackTitle": "Bella",
+   "artists": [
+    "MHD",
+    "Wizkid"
+   ],
+   "popularity": 59,
+   "isrc": "FR3IV1800190",
+   "href": "https://open.spotify.com/track/0O4XHiuVt3dBaOzSI49BtF"
+  },
+  {
+   "id": "9a3b7e20-0361-4a45-acad-1e64e1bb393f",
+   "trackTitle": "Boomerang",
+   "artists": [
+    "Amigo de Artistas",
+    "godie.",
+    "V.I.C"
+   ],
+   "popularity": 52,
+   "isrc": "QZDA72427155",
+   "href": "https://open.spotify.com/track/60d2c47Oz2Wf2h0GnU2m9d"
+  },
+  {
+   "id": "a3ba3e55-068c-4880-9162-82ae262c899a",
+   "trackTitle": "AGENDA",
+   "artists": [
+    "Tisco"
+   ],
+   "popularity": 52,
+   "isrc": "DGA0H2427110",
+   "href": "https://open.spotify.com/track/64ViElhQkzzrmdrs1JxQiE"
+  },
+  {
+   "id": "a70c3c72-a771-4820-b488-7ed5fd671249",
+   "trackTitle": "BADDIE",
+   "artists": [
+    "Luar La L",
+    "Anuel AA"
+   ],
+   "popularity": 52,
+   "isrc": "USWL12500532",
+   "href": "https://open.spotify.com/track/3Rxz1vmjMY0I778UYwrhEN"
+  },
+  {
+   "id": "bb7693a3-d4b5-4ec1-8d6a-caa431ad9cce",
+   "trackTitle": "Lumbre",
+   "artists": [
+    "Santa Fe Klan",
+    "Lefty Gunplay"
+   ],
+   "popularity": 55,
+   "isrc": "QM6MZ2500049",
+   "href": "https://open.spotify.com/track/2axhW4wllSrMM9yRIRjGdE"
+  },
+  {
+   "id": "d7c46433-6d6d-4a99-bcba-e68a1fae7fbf",
+   "trackTitle": "Tu Ritmo",
+   "artists": [
+    "Eladio Carrion"
+   ],
+   "popularity": 59,
+   "isrc": "QMFMG2346940",
+   "href": "https://open.spotify.com/track/7JArcReBGffsbhMaosvQR0"
+  },
+  {
+   "id": "ddd4acce-c96b-41a2-bf18-6eaaf3c2078d",
+   "trackTitle": "Sooner Than Later",
+   "artists": [
+    "Drake",
+    "Drizzy Drake"
+   ],
+   "popularity": 54,
+   "isrc": "USCM51900147",
+   "href": "https://open.spotify.com/track/43iKgGbmfqPLh3mxUlospI"
+  },
+  {
+   "id": "e9ed9df6-ab7a-4284-8dd9-4b55fde8d745",
+   "trackTitle": "Behind Bars - with Brantley Gilbert and Struggle Jennings",
+   "artists": [
+    "Jelly Roll",
+    "Brantley Gilbert",
+    "Struggle Jennings"
+   ],
+   "popularity": 47,
+   "isrc": "QMRSZ2300354",
+   "href": "https://open.spotify.com/track/0Qp78UCmZ9L995MBnlDIiO"
+  },
+  {
+   "id": "fc9b3820-6ba8-43d9-86fa-03e4bec86f53",
+   "trackTitle": "Loneliness",
+   "artists": [
+    "Talha Anjum",
+    "Umair"
+   ],
+   "popularity": 55,
+   "isrc": "QMDA72466914",
+   "href": "https://open.spotify.com/track/4MoLtcLhog3fX3dVjHcEGq"
+  }
+ ]
+}

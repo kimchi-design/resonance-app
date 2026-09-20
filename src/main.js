@@ -33,12 +33,7 @@ import { lookupPreviewUrl } from './services/previewService.js';
 import * as audioPreview from './services/audioPreview.js';
 import * as libraryService from './services/libraryService.js';
 import { fallbackArtClass } from './utils/albumArt.js';
-import {
-  DEFAULT_DISCOVERY,
-  RECORDING_DURATION_MS,
-  RECOGNITION_RETRY_DURATION_MS,
-  RECOGNITION_MAX_ATTEMPTS,
-} from './config.js';
+import { DEFAULT_DISCOVERY, getCaptureProfile, BUILD_ID } from './config.js';
 import { IS_DEMO } from './utils/demoMode.js';
 import { recordAttempt, installGlobals as installDiagGlobals } from './utils/diagnostics.js';
 
@@ -402,7 +397,7 @@ function renderRecs() {
         <div class="rec-artist">${escapeHtml(r.a)}</div>
         <div class="rec-reason">${escapeHtml(r.reason)}</div>
         <div class="rec-meta">
-          ${r.indie ? '<span class="chip chip-indie">◆ Indie</span>' : ''}
+          ${r.indie ? '<span class="chip chip-indie" title="Spotify popularity under 30 — low mainstream reach, not a statement about the artist\'s label or independence">◆ Lesser known</span>' : ''}
           ${r.ai ? '<span class="chip chip-ai">⚠ AI</span>' : ''}
           <span class="listeners" title="Spotify track popularity, 0-100, via ReccoBeats">${formatPopularity(r.popularity)}</span>
         </div>
@@ -516,7 +511,7 @@ async function startListen() {
   if (topbarEl) topbarEl.classList.add('topbar--hidden');
 
   try {
-    // One tap may make up to RECOGNITION_MAX_ATTEMPTS capture attempts.
+    // One tap may make one or two capture attempts, per the active profile.
     //
     // Why retry at all: a clean no-match is frequently a *section* problem
     // rather than a catalogue problem — the listener happened to capture an
@@ -532,8 +527,10 @@ async function startListen() {
     // user asked us to stop).
     let result = null;
     const tTap = performance.now();
+    const profile = getCaptureProfile();
+    const maxAttempts = profile.retry ? 2 : 1;
 
-    for (let attempt = 1; attempt <= RECOGNITION_MAX_ATTEMPTS; attempt++) {
+    for (let attempt = 1; attempt <= maxAttempts; attempt++) {
       const isRetry = attempt > 1;
 
       if (isRetry) {
@@ -546,7 +543,8 @@ async function startListen() {
       // live mic energy into the waveform — bars react to the room.
       const blob = await captureAudio({
         onAmplitudes: (values) => setBarHeights(waveformSvg, values),
-        durationMs: isRetry ? RECOGNITION_RETRY_DURATION_MS : RECORDING_DURATION_MS,
+        durationMs: isRetry ? profile.retryDurationMs : profile.durationMs,
+        rawMic: profile.rawMic,
       });
       if (!blob) return; // cancelled via stopCapture
 
@@ -567,6 +565,8 @@ async function startListen() {
       // Never records audio. See utils/diagnostics.js and docs/EVAL.md.
       const cap = getLastCaptureInfo() || {};
       recordAttempt({
+        buildId: BUILD_ID,
+        profile: profile.id,
         attempt,
         outcome: result.kind,
         matchTitle: result.kind === 'match' ? result.track.title : '',
@@ -584,7 +584,7 @@ async function startListen() {
       // Anything other than a clean no-match is final.
       if (result.kind !== 'no_match') break;
       // A no-match on the final attempt is also final.
-      if (attempt === RECOGNITION_MAX_ATTEMPTS) break;
+      if (attempt === maxAttempts) break;
     }
 
     handleRecognitionResult(result);

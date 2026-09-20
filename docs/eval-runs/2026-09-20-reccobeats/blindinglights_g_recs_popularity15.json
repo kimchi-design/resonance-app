@@ -1,0 +1,213 @@
+{
+ "_request": "https://resonance-app-two.vercel.app/api/reccobeats?path=/track/recommendation&seeds=0VjIjW4GlUZAMYd2vXMi3b&size=20&popularity=15&featureWeight=5",
+ "_status": 200,
+ "_count": 20,
+ "_note": "popularity=15 with featureWeight=5. Returned popularity range 58-77 (popularity target NOT honoured). Exactly 20 items here (size honoured); a different pool from the 44-pool and from the seed-only pool.",
+ "content": [
+  {
+   "id": "01040667-788a-405a-9c0e-4974e63d8242",
+   "trackTitle": "青のすみか",
+   "artists": [
+    "Tatsuya Kitani"
+   ],
+   "popularity": 66,
+   "isrc": "JPU902302107",
+   "href": "https://open.spotify.com/track/3zbKiko8V3u2yn1RcT8xBZ"
+  },
+  {
+   "id": "06884359-9efd-4ca7-b1d3-b342718c9260",
+   "trackTitle": "'Til You Can't",
+   "artists": [
+    "Cody Johnson"
+   ],
+   "popularity": 70,
+   "isrc": "QMCQK1900137",
+   "href": "https://open.spotify.com/track/4k3lPl8YTKuY8c1HelVnm3"
+  },
+  {
+   "id": "173ac1f6-2667-4fb8-b1e3-7ef4ff6374c9",
+   "trackTitle": "Miss Independent",
+   "artists": [
+    "Ne-Yo"
+   ],
+   "popularity": 77,
+   "isrc": "USUM70826981",
+   "href": "https://open.spotify.com/track/34ceTg8ChN5HjrqiIYCn9Q"
+  },
+  {
+   "id": "1b7cc6d0-c5f3-48e7-8f46-eae28122a77e",
+   "trackTitle": "ich such dich",
+   "artists": [
+    "Hava"
+   ],
+   "popularity": 59,
+   "isrc": "FRX452529962",
+   "href": "https://open.spotify.com/track/1YYSs0LZNMLnexELll1ZSE"
+  },
+  {
+   "id": "2219ef25-a07f-4518-903d-422c3d73cde5",
+   "trackTitle": "Rockstar - Extended",
+   "artists": [
+    "LISA"
+   ],
+   "popularity": 62,
+   "isrc": "USRC12401920",
+   "href": "https://open.spotify.com/track/01prGWjCTxKBxJc400zwvQ"
+  },
+  {
+   "id": "3620d45a-606c-4d54-b0a2-632e135e22e4",
+   "trackTitle": "Pop Out (feat. Lil Tjay)",
+   "artists": [
+    "Polo G",
+    "Lil Tjay"
+   ],
+   "popularity": 73,
+   "isrc": "USQX91900309",
+   "href": "https://open.spotify.com/track/6uFn47ACjqYkc0jADwEdj1"
+  },
+  {
+   "id": "4b05b7e6-ca49-46d0-9050-d5c4c04c85dd",
+   "trackTitle": "London Boy",
+   "artists": [
+    "Taylor Swift"
+   ],
+   "popularity": 70,
+   "isrc": "USUG11901481",
+   "href": "https://open.spotify.com/track/1LLXZFeAHK9R4xUramtUKw"
+  },
+  {
+   "id": "4e2be28f-24fc-40bd-b575-aa244672d2e7",
+   "trackTitle": "Magic Shop",
+   "artists": [
+    "BTS"
+   ],
+   "popularity": 66,
+   "isrc": "QM4TX1817917",
+   "href": "https://open.spotify.com/track/5MTGPkmiUuud9NkA0sl2nI"
+  },
+  {
+   "id": "5772df29-a81f-4703-825b-080c7e8f4918",
+   "trackTitle": "whatsapp (wassam)",
+   "artists": [
+    "Gunna"
+   ],
+   "popularity": 60,
+   "isrc": "USAT22403299",
+   "href": "https://open.spotify.com/track/6LAicOLiCrHw0bmaLBDbC8"
+  },
+  {
+   "id": "7576cf9d-1160-4352-ab8e-0aa135ec0717",
+   "trackTitle": "Orbit",
+   "artists": [
+    "Christopher"
+   ],
+   "popularity": 60,
+   "isrc": "DKK7M2502011",
+   "href": "https://open.spotify.com/track/6LBMBIzdGj4RKhJeTcTBjr"
+  },
+  {
+   "id": "89de989a-0001-4836-9a54-f3db706b0a6e",
+   "trackTitle": "I Need Her",
+   "artists": [
+    "Bryson Tiller"
+   ],
+   "popularity": 68,
+   "isrc": "USRC12501590",
+   "href": "https://open.spotify.com/track/6g8YoqKjS1OqW0MXo1DyeL"
+  },
+  {
+   "id": "8bb33596-367a-45cc-9758-677326fb9557",
+   "trackTitle": "Anyways - Acoustic",
+   "artists": [
+    "Zach Bryan"
+   ],
+   "popularity": 61,
+   "isrc": "USWB12600083",
+   "href": "https://open.spotify.com/track/4nS8NHJGzKHJxm7CLrevcp"
+  },
+  {
+   "id": "9484392f-ed2c-476e-9582-01ad23577f75",
+   "trackTitle": "Y, ¿Si fuera ella?",
+   "artists": [
+    "Alejandro Sanz"
+   ],
+   "popularity": 65,
+   "isrc": "ES5159706043",
+   "href": "https://open.spotify.com/track/1DmlUpnkg4N1VWquSoffF1"
+  },
+  {
+   "id": "a4d8198d-1060-4aa3-89ab-a540461211d6",
+   "trackTitle": "Memori",
+   "artists": [
+    "Salma Salsabil"
+   ],
+   "popularity": 58,
+   "isrc": "IDUM72500007",
+   "href": "https://open.spotify.com/track/0kd4JM6NoO7ULWIkH4ny7T"
+  },
+  {
+   "id": "aa9970b3-fa41-4436-8463-26762f26a9b1",
+   "trackTitle": "Metro Spider (with Young Thug)",
+   "artists": [
+    "Metro Boomin",
+    "Young Thug"
+   ],
+   "popularity": 64,
+   "isrc": "USUG12208789",
+   "href": "https://open.spotify.com/track/2VtgzixdB967bHDNu5A1nh"
+  },
+  {
+   "id": "b6cdd6e2-1995-4c74-b35d-0599bf371ea0",
+   "trackTitle": "Ghost",
+   "artists": [
+    "Justin Bieber"
+   ],
+   "popularity": 68,
+   "isrc": "USUM72102635",
+   "href": "https://open.spotify.com/track/5dPz35akJjPqb17yeqNwqH"
+  },
+  {
+   "id": "c7e1427c-a3ae-4182-afe5-9bbf2977736b",
+   "trackTitle": "LEFT RIGHT",
+   "artists": [
+    "XG"
+   ],
+   "popularity": 66,
+   "isrc": "JPB602300033",
+   "href": "https://open.spotify.com/track/3v5o91PrUtf0nmO6j8J7dZ"
+  },
+  {
+   "id": "cfcf1bbe-5014-4f50-8719-60d4592e3099",
+   "trackTitle": "Nos Extraño (En Vivo)",
+   "artists": [
+    "Carin Leon",
+    "Banda MS de Sergio Lizárraga"
+   ],
+   "popularity": 62,
+   "isrc": "QZQMB2106541",
+   "href": "https://open.spotify.com/track/0mCdGgntnPIE6RWueVSwyV"
+  },
+  {
+   "id": "d65b598f-a6c0-4edb-a364-1049204a0114",
+   "trackTitle": "Endless Fashion (feat. Nicki Minaj)",
+   "artists": [
+    "Lil Uzi Vert",
+    "Nicki Minaj"
+   ],
+   "popularity": 58,
+   "isrc": "USAT22306857",
+   "href": "https://open.spotify.com/track/41bmnQZoDMQdDh5zyomtW7"
+  },
+  {
+   "id": "dceda9df-0bf1-4353-babc-0db034b791e3",
+   "trackTitle": "PRAISES (remix)",
+   "artists": [
+    "ELEVATION RHYTHM",
+    "Forrest Frank"
+   ],
+   "popularity": 63,
+   "isrc": "USPJT2300038",
+   "href": "https://open.spotify.com/track/1JlDJFcBJ3BSiyuokxOA1l"
+  }
+ ]
+}

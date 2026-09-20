@@ -1,7 +1,7 @@
 # Resonance — Research & Audit Reconciliation
 
 *Dated findings on providers, models, audio permissions, and language data.
-Every claim is labelled. Last updated 2026-09-19.*
+Every claim is labelled. Last updated 2026-09-20.*
 
 Labels: **VERIFIED-CODE** (read in the repo) · **MEASURED** (observed at
 runtime, with the query) · **DOCUMENTED** (official provider docs/paper, URL
@@ -9,6 +9,27 @@ given) · **HYPOTHESIS** (plausible, untested) · **UNVERIFIED** (could not
 confirm).
 
 ---
+
+## 0. Objective revision (2026-09-20) and what it changes
+
+Andrew's reference groups (see `docs/ANCHORS.md`) broaden the target from
+"melodic similarity" to an **audible, specific musical connection** carried
+by melody/phrasing *or* by a distinctive combination of rhythm,
+instrumentation, production texture and bass. Generic genre/era/mood/
+popularity overlap is still insufficient.
+
+Consequences for the findings below:
+- Cyanite's documented model inputs — "rhythm, harmony, instruments, timbre,
+  and movement" — were a weak fit for melody-first and are a **plausible fit**
+  for the revised objective. It moves from "worth a trial" to the lead
+  candidate for retrieval. Fit is still unproven until Andrew listens.
+- Version-identification models (Discogs-VINet) lose priority: they are
+  built to ignore timbre and instrumentation, which the revised objective
+  treats as legitimate routes to similarity. Reconsider only if hosted
+  retrieval fails.
+- The evaluation records a *dominant connection* per result rather than a
+  melody score, and imposes no fixed feature weights before listening.
+- The three groups are development examples, not holdouts.
 
 ## 1. Reconciliation of earlier claims
 
@@ -51,6 +72,19 @@ Queries via the live proxy `https://resonance-app-two.vercel.app/api/reccobeats`
   construction. It is a mood/energy neighbour finder, not a music-similarity
   engine. **Decision (per the §6 rule): retrieval is the bottleneck; do not
   build a re-ranker on this pool.**
+- **Bounded verification (2026-09-20, MEASURED; files in
+  `docs/eval-runs/2026-09-20-reccobeats/`).** Seed identity confirmed via
+  `/track?ids=` for all three anchors. Invalid or missing seed → HTTP 400
+  (no silent fallback). Seed-only results are **deterministic** (cache-busted
+  repeats identical, 17–19 items for size=20) and are returned sorted by
+  ReccoBeats UUID — no relevance order is exposed. Pools track the seed's
+  popularity band (seed pop 55 → results 47–66; 76 → 59–91; 87 → 55–77) with
+  no detectable musical affinity; no known positive reference appeared for
+  any anchor. With the anchor's own features at `featureWeight=5`, **all
+  three anchors returned the same 44-track pool** and `size` was ignored;
+  `popularity=15` was not honoured. ID→track mapping verified on 9/9 Spotify
+  links. **Conclusion: poor relevance in every tested configuration.**
+  Retrieval from ReccoBeats is set aside; audio-features lookups stay.
 - ToS: free for commercial use; metadata originates from Spotify and
   compliance with Spotify's terms is on us; may be shut down at any time.
   https://reccobeats.com/docs/documentation/terms-of-service
@@ -86,10 +120,20 @@ audio-access problem for retrieval.
   Per-search price UNVERIFIED. Free test environment on request.
 - Independent quality evaluations: none found.
 
-### MusicAtlas (musicatlas.ai)
-- `POST /similar_tracks {artist, track}` over a hosted corpus; ≤20 matches;
-  no ISRC/Spotify-ID input, no segment search, no scores. Free 100 req/day;
-  Pro $179/month for 10,000/day. Quality UNVERIFIED. Cheapest trial.
+### MusicAtlas (musicatlas.ai) — DOCUMENTED 2026-09-20
+- `POST https://musicatlas.ai/api/similar_tracks` with `{artist, track}`;
+  Bearer key, self-serve at musicatlas.ai/developer/request-key. Optional
+  `embed=1` **skips validation/resolution — do not use** for evaluation.
+  Response: `source_track` (with `in_catalog`, "did you mean" suggestion)
+  and matches with `artist, title, platform_ids {spotify, youtube,
+  apple_music, deezer}, platform_urls`. No scores, no language field, no
+  segment search.
+- Tiers: Free 100 req/day; Builder $49/mo (1,000/day); Pro $199/mo
+  (10,000/day); rolling 24-h window.
+- Terms page is skeletal: prohibits scraping and redistribution "without
+  permission"; silent on end-user display, caching, attribution. Needs a
+  written answer before production use.
+- Quality UNVERIFIED. Cheapest trial; blocked only on a key.
 
 ### Ruled out
 - **Musiio** — API shut down Feb 2026. **AIMS** — searches *your* catalogue

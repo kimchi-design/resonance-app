@@ -11,25 +11,49 @@ export const APP_NAME = 'Resonance';
 export const APP_VERSION = '0.0.1';
 
 // ----- Audio capture (used in P-09) -----
-// Capture length was raised from 5s to 10s (Sept 2026). AudD's own guidance
-// is that it analyses up to roughly 12 seconds and that, within that range,
-// more audio generally helps accuracy; ACRCloud's SDKs default to 10s and its
-// docs state clips under 15s are generally better. A 5-second clip was
-// therefore well under what the provider would actually use, which is the
-// most likely cause of both the wrong matches and the specific failures on
-// intros and instrumental passages (low-information audio needs more of it).
-// The cost is perceived latency, which the "Recognizing…" state absorbs.
-export const RECORDING_DURATION_MS = 10000;
+//
+// Capture behaviour is selected by a PROFILE so that the live baseline and
+// the experimental variants can run on the SAME build with the SAME
+// diagnostics, and be compared one variable at a time (docs/EVAL.md, Test A).
+//
+//   ?cap=baseline  browser-default mic processing, 5 s, no retry   <- live behaviour, DEFAULT
+//   ?cap=raw5      mic processing off (EC/NS/AGC), 5 s, no retry   <- isolates mic processing
+//   ?cap=raw10     mic processing off, 10 s, no retry              <- isolates capture length
+//   ?cap=raw10r    mic processing off, 10 s, retry once at 12 s    <- the full experimental set
+//
+// The default is deliberately the baseline: nothing about recognition
+// changes for a normal visitor until a variant has measured better.
+// Rationale for the variants is documented in docs/RESEARCH.md §6 and
+// docs/EVAL.md; none of it is proven yet.
+export const CAPTURE_PROFILES = {
+  baseline: { id: 'baseline', rawMic: false, durationMs: 5000,  retry: false, retryDurationMs: 0 },
+  raw5:     { id: 'raw5',     rawMic: true,  durationMs: 5000,  retry: false, retryDurationMs: 0 },
+  raw10:    { id: 'raw10',    rawMic: true,  durationMs: 10000, retry: false, retryDurationMs: 0 },
+  raw10r:   { id: 'raw10r',   rawMic: true,  durationMs: 10000, retry: true,  retryDurationMs: 12000 },
+};
+export const DEFAULT_CAPTURE_PROFILE = 'baseline';
 
-// Second-attempt capture length. On a clean no-match we listen once more with
-// a longer window rather than immediately telling the user we failed — a
-// different part of the song is very likely playing by then, which is the
-// cheapest available fix for section-dependent misses. Costs one extra
-// provider request only on the recognitions that would otherwise have failed.
-export const RECOGNITION_RETRY_DURATION_MS = 12000;
+/** Resolve the active capture profile from `?cap=`; falls back to the default
+ *  for unknown values. Read once per page load. */
+export function getCaptureProfile() {
+  let id = DEFAULT_CAPTURE_PROFILE;
+  try {
+    if (typeof window !== 'undefined') {
+      const q = new URLSearchParams(window.location.search).get('cap');
+      if (q && CAPTURE_PROFILES[q]) id = q;
+    }
+  } catch { /* ignore */ }
+  return CAPTURE_PROFILES[id];
+}
 
-// How many total capture attempts a single tap may make (1 = no retry).
-export const RECOGNITION_MAX_ATTEMPTS = 2;
+// Kept for modules that only need the default length (demo capture, waveform
+// timing). Real captures read the profile above.
+export const RECORDING_DURATION_MS = CAPTURE_PROFILES[DEFAULT_CAPTURE_PROFILE].durationMs;
+
+// Build identifier injected by vite.config.js (git SHA on Vercel, 'dev'
+// locally). Recorded in every diagnostics entry so an exported CSV says
+// which build produced it.
+export const BUILD_ID = typeof __BUILD_ID__ !== 'undefined' ? __BUILD_ID__ : 'dev';
 
 export const TARGET_SAMPLE_RATE = 44100;
 export const WAVEFORM_BAR_COUNT = 32; // breathing waveform on home screen

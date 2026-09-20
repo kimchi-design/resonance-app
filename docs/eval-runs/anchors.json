@@ -1,0 +1,5 @@
+[
+  { "id": "A-01", "artist": "Chris Brown", "title": "With You", "spotifyId": "5Lgcn7u07bHuqbOtXkN62u", "group": "A", "note": "Reference group A: acoustic-guitar-driven pop/R&B, melodic singing, rhythmic production. Positives (not seeds): Ne-Yo — Go On Girl; Jordin Sparks — Tattoo." },
+  { "id": "A-02", "artist": "Drake", "title": "Find Your Love", "spotifyId": "18PSaTJMLkFNWnW0NWdOAW", "group": "B", "note": "Reference group B: electronic drum-machine textures, rhythmic punch, melodic vocal delivery, emotionally cool production. Positive: Kanye West — Heartless." },
+  { "id": "A-03", "artist": "The Weeknd", "title": "Blinding Lights", "spotifyId": "0VjIjW4GlUZAMYd2vXMi3b", "group": "C", "note": "Reference group C: energetic synth production, strong pulse, prominent bass, urgent melodic delivery. Positive: Dua Lipa — Physical." }
+]

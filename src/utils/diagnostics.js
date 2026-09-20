@@ -90,7 +90,7 @@ export function describeStream(stream) {
 }
 
 const COLUMNS = [
-  'ts', 'attempt', 'outcome', 'matchTitle', 'matchArtist',
+  'ts', 'buildId', 'profile', 'attempt', 'outcome', 'matchTitle', 'matchArtist',
   'captureMs', 'requestedDurationMs', 'blobBytes', 'mimeType',
   'uploadAndResponseMs', 'totalMs',
   'applied.echoCancellation', 'applied.noiseSuppression', 'applied.autoGainControl',

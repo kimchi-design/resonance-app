@@ -1,0 +1,9 @@
+{
+  "_request": "https://resonance-app-two.vercel.app/api/reccobeats?path=/track&ids=7ByfFjT83MNmisdzhZ50Fv,5Lgcn7u07bHuqbOtXkN62u,18PSaTJMLkFNWnW0NWdOAW,0VjIjW4GlUZAMYd2vXMi3b",
+  "_note": "7ByfFjT83MNmisdzhZ50Fv returned nothing (not in ReccoBeats); 5Lgcn7u07bHuqbOtXkN62u is the studio With You (ISRC USJI10700711). availableCountries truncated for brevity; Find Your Love lacks US/CA/MX (Int'l version).",
+  "content": [
+    {"id": "bb76677e-9631-4da0-827b-47f4a1c8a001", "trackTitle": "With You", "artists": [{"id": "9e44141e-b441-442e-b69a-5b95fd06bcfb", "name": "Chris Brown", "href": "https://open.spotify.com/artist/7bXgB6jMjp9ATFy66eO08Z"}], "durationMs": 252120, "isrc": "USJI10700711", "href": "https://open.spotify.com/track/5Lgcn7u07bHuqbOtXkN62u", "popularity": 76},
+    {"id": "1ab75fbb-dc53-4a52-bfa1-4fd1e16f9741", "trackTitle": "Find Your Love", "artists": [{"id": "44a4e4a3-0088-4987-8684-680814fcfa85", "name": "Drake", "href": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"}, {"id": "26ac2fca-3a6b-4bae-8b16-f18c9883dc40", "name": "Noel Burgess", "href": "https://open.spotify.com/artist/7rdn4VEGzSRmNbafqVP4oQ"}], "durationMs": 208946, "isrc": "USCM51000166", "href": "https://open.spotify.com/track/18PSaTJMLkFNWnW0NWdOAW", "popularity": 55},
+    {"id": "25c8ca63-5895-4572-84eb-a7040bc08c4d", "trackTitle": "Blinding Lights", "artists": [{"id": "9451b6b2-8746-4d43-abd7-c355ed1e3048", "name": "The Weeknd", "href": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"}], "durationMs": 200040, "isrc": "USUG11904206", "href": "https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b", "popularity": 87}
+  ]
+}

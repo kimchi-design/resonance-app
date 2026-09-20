@@ -1,0 +1,472 @@
+{
+ "_request": "https://resonance-app-two.vercel.app/api/reccobeats?path=/track/recommendation&seeds=18PSaTJMLkFNWnW0NWdOAW&size=20&acousticness=0.0209&danceability=0.625&energy=0.613&instrumentalness=0.0&liveness=0.0286&speechiness=0.173&valence=0.738&tempo=96.033&key=6&mode=0&featureWeight=5",
+ "_status": 200,
+ "_count": 44,
+ "_note": "Seed + own features, featureWeight=5. RETURNED THE SAME 44 TRACKS (same UUID order) AS withyou_e despite different seed and different feature targets; only diff: Shy Glizzy 'White Girl' popularity 67 here vs 65 there. size=20 not honoured. WebFetch's stated total was 43; 44 lines were listed.",
+ "content": [
+  {
+   "id": "058b9a08-0a52-4dad-99dd-f2af247c6d14",
+   "trackTitle": "La Intención",
+   "artists": [
+    "Christian Nodal",
+    "Peso Pluma"
+   ],
+   "popularity": 68,
+   "isrc": "QZQPC2100130",
+   "href": "https://open.spotify.com/track/05tGmdz9dVZ4yGqz4YJdPK"
+  },
+  {
+   "id": "0e0a5b58-2702-42db-8600-7036d93ac505",
+   "trackTitle": "Beat Of Your Heart",
+   "artists": [
+    "Purple Disco Machine",
+    "ÁSDÍS"
+   ],
+   "popularity": 61,
+   "isrc": "DEE862301861",
+   "href": "https://open.spotify.com/track/4luohviQijMNU3yWu8xUMr"
+  },
+  {
+   "id": "1311758b-65d6-493f-a0ea-f7f9dd3827c0",
+   "trackTitle": "Esperanzas",
+   "artists": [
+    "Montez de Durango"
+   ],
+   "popularity": 51,
+   "isrc": "USDS10600184",
+   "href": "https://open.spotify.com/track/51ZHYoHvttRMggmb6M4KUV"
+  },
+  {
+   "id": "14ccd3a7-8b28-4af9-b8f8-ab1c449534cc",
+   "trackTitle": "Si Mijo Si",
+   "artists": [
+    "Hades66",
+    "Ovi",
+    "LA M RECORDS"
+   ],
+   "popularity": 62,
+   "isrc": "QM4TW2658715",
+   "href": "https://open.spotify.com/track/1Q3oSUiZWUVF1cMwr0GGXH"
+  },
+  {
+   "id": "161799b7-51aa-4596-970b-bc11dd5699a3",
+   "trackTitle": "Mortal Kombat",
+   "artists": [
+    "UZI",
+    "Motive",
+    "JEYJEY"
+   ],
+   "popularity": 73,
+   "isrc": "QZTPX2653719",
+   "href": "https://open.spotify.com/track/1fHfEGLvswpChuTEJKbLAA"
+  },
+  {
+   "id": "238ec3e2-49c9-4686-8efc-b5c59fbabf14",
+   "trackTitle": "Secrets",
+   "artists": [
+    "OneRepublic"
+   ],
+   "popularity": 74,
+   "isrc": "USUM70985644",
+   "href": "https://open.spotify.com/track/1NhPKVLsHhFUHIOZ32QnS2"
+  },
+  {
+   "id": "2495dcd5-2db9-4501-8208-420c7c8c036d",
+   "trackTitle": "La Buena y la Mala",
+   "artists": [
+    "Banda Tierra Sagrada"
+   ],
+   "popularity": 64,
+   "isrc": "QMDA71358404",
+   "href": "https://open.spotify.com/track/4y0n8xKuEKE0J2sThzswhg"
+  },
+  {
+   "id": "2f4bada2-c2b3-4cb4-8cea-8635ae07c953",
+   "trackTitle": "Cannibal",
+   "artists": [
+    "Kesha"
+   ],
+   "popularity": 67,
+   "isrc": "USRC11000876",
+   "href": "https://open.spotify.com/track/3JTMWdhcJPiegDSe7SvZS3"
+  },
+  {
+   "id": "30c23dda-5aa5-448c-85d6-313aa10ed800",
+   "trackTitle": "Circus Circus Free$tyle",
+   "artists": [
+    "Baby Keem"
+   ],
+   "popularity": 76,
+   "isrc": "USSM12600449",
+   "href": "https://open.spotify.com/track/5waTXjl4V7YBw1Bo4CsjlM"
+  },
+  {
+   "id": "30caa076-ed16-4124-b12a-c7f88b4892c6",
+   "trackTitle": "Psycho",
+   "artists": [
+    "Puddle Of Mudd"
+   ],
+   "popularity": 63,
+   "isrc": "USUM70741373",
+   "href": "https://open.spotify.com/track/3e2KBwxibC1rq4bA5TNKW2"
+  },
+  {
+   "id": "31e08160-940c-454e-88ce-d3c5d68c92d4",
+   "trackTitle": "Otra vez",
+   "artists": [
+    "Carin Leon"
+   ],
+   "popularity": 59,
+   "isrc": "USA2P2432315",
+   "href": "https://open.spotify.com/track/5ayBbdkJqR4HNueyongutW"
+  },
+  {
+   "id": "4b69703e-ec9e-40fa-b355-e88feb5d8a5d",
+   "trackTitle": "Hypnotized (feat. Ellie Goulding) - John Summit Remix",
+   "artists": [
+    "Anyma",
+    "Ellie Goulding",
+    "John Summit"
+   ],
+   "popularity": 66,
+   "isrc": "USUG12500915",
+   "href": "https://open.spotify.com/track/1VAVEYZlzBp7d8UlWJvaDD"
+  },
+  {
+   "id": "545ae779-1c46-415a-a492-b068bdd80aaf",
+   "trackTitle": "Vazou Na Braquiara - Ao Vivo",
+   "artists": [
+    "Hugo & Guilherme"
+   ],
+   "popularity": 63,
+   "isrc": "BKSGS2300005",
+   "href": "https://open.spotify.com/track/2RX89Di479sc53wkaNgt9E"
+  },
+  {
+   "id": "55af2347-dc7d-4754-a2cc-c172271eea6d",
+   "trackTitle": "You Can't Stop This",
+   "artists": [
+    "Alex Warren"
+   ],
+   "popularity": 72,
+   "isrc": "USAT22503784",
+   "href": "https://open.spotify.com/track/15ugBBMTmevxMc2WSbRULC"
+  },
+  {
+   "id": "57f2f834-de8a-453a-bdbe-28c81e828ddf",
+   "trackTitle": "Shut Up And Drive",
+   "artists": [
+    "Rihanna"
+   ],
+   "popularity": 68,
+   "isrc": "USUM70734703",
+   "href": "https://open.spotify.com/track/4Tn2llBm1g0UlWctmgPL8Z"
+  },
+  {
+   "id": "5d893c83-8128-4583-964d-da70b61dc5e9",
+   "trackTitle": "Game Over",
+   "artists": [
+    "Machine Head"
+   ],
+   "popularity": 50,
+   "isrc": "DED831400961",
+   "href": "https://open.spotify.com/track/27oqpECc2wygxRAIBCgxHa"
+  },
+  {
+   "id": "5e1dfbdd-f4be-4108-99a7-bd09971dc0a0",
+   "trackTitle": "Candy Cane Lane",
+   "artists": [
+    "Sia"
+   ],
+   "popularity": 67,
+   "isrc": "USAT21704211",
+   "href": "https://open.spotify.com/track/4KevTcBXEIYxXVyPE78XXm"
+  },
+  {
+   "id": "663b8ff0-e19c-463c-9eab-ff801447f903",
+   "trackTitle": "Luck Ra: Bzrp Music Sessions, Vol. 61",
+   "artists": [
+    "Bizarrap",
+    "Luck Ra"
+   ],
+   "popularity": 80,
+   "isrc": "UYB282456801",
+   "href": "https://open.spotify.com/track/5AGnkbWCiF9u4ra54N9X1a"
+  },
+  {
+   "id": "6675f980-a7e2-4ce7-8732-9507cbf0d595",
+   "trackTitle": "collage",
+   "artists": [
+    "Gunna"
+   ],
+   "popularity": 65,
+   "isrc": "USAT22403436",
+   "href": "https://open.spotify.com/track/41TXadM22OIJY04xSW9iuv"
+  },
+  {
+   "id": "79990b76-5d67-4f31-bfc2-2d39c45e2367",
+   "trackTitle": "Brooklyn Bridge To Chorus",
+   "artists": [
+    "The Strokes"
+   ],
+   "popularity": 60,
+   "isrc": "USRC11902728",
+   "href": "https://open.spotify.com/track/2mDYYGaGd9uXKkK2YhDA3i"
+  },
+  {
+   "id": "7b51ee66-b5e3-4236-bd43-6401c5c096c7",
+   "trackTitle": "California Gurls",
+   "artists": [
+    "Katy Perry",
+    "Snoop Dogg"
+   ],
+   "popularity": 64,
+   "isrc": "USCA21001135",
+   "href": "https://open.spotify.com/track/3f7gYMirBEKuc57218BjOY"
+  },
+  {
+   "id": "7c641afa-b39e-4b77-90b2-fca52386269a",
+   "trackTitle": "Munni Badnaam",
+   "artists": [
+    "Mamta Sharma",
+    "Aishwarya",
+    "Mamta Sharma & Aishwariya",
+    "Lalit Pandit"
+   ],
+   "popularity": 64,
+   "isrc": "INS181007459",
+   "href": "https://open.spotify.com/track/6fORBVECjNDJ1gdq5uuoAz"
+  },
+  {
+   "id": "7f3ea601-86a4-430c-a957-d3a150060099",
+   "trackTitle": "Texas",
+   "artists": [
+    "BigXthaPlug"
+   ],
+   "popularity": 73,
+   "isrc": "QZNMY2226814",
+   "href": "https://open.spotify.com/track/7j7ud2oFTJ8BjmeI8bjkQm"
+  },
+  {
+   "id": "7fe3940e-4f42-46ef-b3fc-8b4c716288da",
+   "trackTitle": "You're My Heart, You're My Soul '98",
+   "artists": [
+    "Modern Talking"
+   ],
+   "popularity": 61,
+   "isrc": "DEC739800156",
+   "href": "https://open.spotify.com/track/1bNYIF1HZlWJe8ZKmTIFfT"
+  },
+  {
+   "id": "844c7474-5f6f-4d32-adb4-8fcf819bf1f5",
+   "trackTitle": "Amargo Adiós",
+   "artists": [
+    "Inspector"
+   ],
+   "popularity": 71,
+   "isrc": "MXF110200231",
+   "href": "https://open.spotify.com/track/0zCOT028cU3DeCqN1G18wE"
+  },
+  {
+   "id": "8497b1cb-7e30-4503-9446-88ed0278ebc5",
+   "trackTitle": "check",
+   "artists": [
+    "bbno$"
+   ],
+   "popularity": 68,
+   "isrc": "QM24S2407381",
+   "href": "https://open.spotify.com/track/1Fm2XQcm6PCa8FWfeR2HOZ"
+  },
+  {
+   "id": "9385ee0b-6b78-41e8-b5cb-7c862006e048",
+   "trackTitle": "モニタリング",
+   "artists": [
+    "DECO*27"
+   ],
+   "popularity": 66,
+   "isrc": "JP92Q2400634",
+   "href": "https://open.spotify.com/track/1iywVk6Xx1XmJwd0rExYI3"
+  },
+  {
+   "id": "a0b30b6c-3b7c-443f-9e18-57bbb4367e4f",
+   "trackTitle": "We Paid (feat. 42 Dugg)",
+   "artists": [
+    "Lil Baby",
+    "42 Dugg"
+   ],
+   "popularity": 70,
+   "isrc": "USUG12000092",
+   "href": "https://open.spotify.com/track/6gxKUmycQX7uyMwJcweFjp"
+  },
+  {
+   "id": "a3b235a4-8aae-4219-ba6a-6b368d7cac84",
+   "trackTitle": "Love Songs (feat. Kosmo Kint)",
+   "artists": [
+    "Prospa",
+    "Kosmo Kint"
+   ],
+   "popularity": 65,
+   "isrc": "QMFME2560980",
+   "href": "https://open.spotify.com/track/0aNPB23MLFcGGYaMNN7DCf"
+  },
+  {
+   "id": "a713266b-a016-4f3e-a2ea-3ff6ceaa8226",
+   "trackTitle": "Made To Kill",
+   "artists": [
+    "Megadeth"
+   ],
+   "popularity": 63,
+   "isrc": "ITG272600077",
+   "href": "https://open.spotify.com/track/3Fe8aHkMgdG4fjoo1Oa3XF"
+  },
+  {
+   "id": "ac1d1bd9-632b-43d3-860d-23acf9c442c4",
+   "trackTitle": "AUTOMOTIVO BAYSIDE 2.0",
+   "artists": [
+    "TOKYOPHILE"
+   ],
+   "popularity": 66,
+   "isrc": "GBKQU2435282",
+   "href": "https://open.spotify.com/track/0CGXJUeyomMxr5vdGKFxh8"
+  },
+  {
+   "id": "b11fa6c2-a313-4598-b94b-7f96a1471ee3",
+   "trackTitle": "Tem Café",
+   "artists": [
+    "Henry Freitas",
+    "Andrezin Araújo",
+    "Dj Kevin Oficial"
+   ],
+   "popularity": 69,
+   "isrc": "QZW9L2332437",
+   "href": "https://open.spotify.com/track/6XvFnICxXsVc8OK4eh1E9b"
+  },
+  {
+   "id": "b18d7ecd-905f-4bdd-806a-3b86e9b905e1",
+   "trackTitle": "What a Feeling",
+   "artists": [
+    "One Direction"
+   ],
+   "popularity": 63,
+   "isrc": "GBHMU1500111",
+   "href": "https://open.spotify.com/track/0iSWAT0EL8TwmzcgBjKMh6"
+  },
+  {
+   "id": "b48d4dea-2780-4bce-9589-6c89dedabe5e",
+   "trackTitle": "THE LONELIEST",
+   "artists": [
+    "Måneskin"
+   ],
+   "popularity": 67,
+   "isrc": "ITB002200745",
+   "href": "https://open.spotify.com/track/7exHT4swWOKL5addPeqkLP"
+  },
+  {
+   "id": "baa0dc56-2f71-4b70-aa4e-55094148ffd9",
+   "trackTitle": "Mother",
+   "artists": [
+    "Tyler",
+    "The Creator"
+   ],
+   "popularity": 66,
+   "isrc": "USQX92501660",
+   "href": "https://open.spotify.com/track/5goc5XgGhACpIurZUOe9eM"
+  },
+  {
+   "id": "bdb8e958-a3cb-412d-9b9e-618397981077",
+   "trackTitle": "Nothing's Gonna Change My Love for You",
+   "artists": [
+    "George Benson"
+   ],
+   "popularity": 70,
+   "isrc": "USWB19903292",
+   "href": "https://open.spotify.com/track/0vB4Vd6PtkJSEnWsmqATnZ"
+  },
+  {
+   "id": "c2389c31-98e4-426b-b8fb-6626fa3981ba",
+   "trackTitle": "shadeson (with 2hollis)",
+   "artists": [
+    "Ken Carson",
+    "2hollis"
+   ],
+   "popularity": 74,
+   "isrc": "USUM72605357",
+   "href": "https://open.spotify.com/track/7155NVwKKJjtQtssuaqgJ9"
+  },
+  {
+   "id": "ceb02ed8-aa21-493e-a792-ee32dff6c89c",
+   "trackTitle": "Good Love",
+   "artists": [
+    "Hannah Laing",
+    "RoRo"
+   ],
+   "popularity": 70,
+   "isrc": "GBUM72304092",
+   "href": "https://open.spotify.com/track/0ZVjgfaC2Ptrod9v6p9KFP"
+  },
+  {
+   "id": "d4f4f132-ff8e-4d61-8312-b545df4a28f2",
+   "trackTitle": "crystallized (feat. Inéz) - Subtronics Remix",
+   "artists": [
+    "John Summit",
+    "Subtronics",
+    "Inéz"
+   ],
+   "popularity": 68,
+   "isrc": "CBEFB2501800",
+   "href": "https://open.spotify.com/track/0nRYjxQQCzMVyjgpTtKjLt"
+  },
+  {
+   "id": "e09566d5-3974-4f52-a270-7c31dbf2347b",
+   "trackTitle": "Read My Mind",
+   "artists": [
+    "The Killers"
+   ],
+   "popularity": 68,
+   "isrc": "USUM70605406",
+   "href": "https://open.spotify.com/track/7cX4PJz1old9fyFI8RlfgW"
+  },
+  {
+   "id": "e23793e1-7d12-4bc9-9d8c-d5e88991705a",
+   "trackTitle": "Explícale (feat. Bad Bunny)",
+   "artists": [
+    "Yandel",
+    "Bad Bunny"
+   ],
+   "popularity": 65,
+   "isrc": "USSD11700390",
+   "href": "https://open.spotify.com/track/1LszjjoVwDDZcWUQbzeDLG"
+  },
+  {
+   "id": "e2a7ccb4-f65a-4e7d-adf6-9f271c2abc36",
+   "trackTitle": "Would You Fall in Love with Me Again",
+   "artists": [
+    "Jorge Rivera-Herrans",
+    "Anna Lea"
+   ],
+   "popularity": 76,
+   "isrc": "QZZ7X2453616",
+   "href": "https://open.spotify.com/track/3iYeXCdD3d0zlex2v0CpVt"
+  },
+  {
+   "id": "e4343d8f-bccd-4a7d-93a5-b81656910bbb",
+   "trackTitle": "Se t'innamori muori",
+   "artists": [
+    "Noemi"
+   ],
+   "popularity": 68,
+   "isrc": "ITB002500004",
+   "href": "https://open.spotify.com/track/6MlIhakM4I7fZa2iLpijrr"
+  },
+  {
+   "id": "e8b04bd3-6619-47f2-94da-3489bff25442",
+   "trackTitle": "White Girl",
+   "artists": [
+    "Shy Glizzy"
+   ],
+   "popularity": 67,
+   "isrc": "TCABW1475167",
+   "href": "https://open.spotify.com/track/0f2dXUIZ7Y2HcLIme52spz"
+  }
+ ]
+}

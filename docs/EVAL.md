@@ -110,54 +110,50 @@ change should be reconsidered rather than defended.
 
 ---
 
-## Test B — Melodic similarity (the one that actually decides the product)
+## Test B — Recommendation quality (the one that decides the product)
+
+Objective revised 2026-09-20: an **audible, specific musical connection**,
+by any route — melody/phrasing, groove, instrumentation, production texture,
+or a combination. See `docs/ANCHORS.md` for the definition and the three
+reference groups.
 
 ### Why automated scores can't settle this
+No published benchmark measures "different song, convincing musical
+connection." The instrument is a human ear, and it has to be Andrew's,
+because the product promise is his taste.
 
-No published benchmark measures "different song, recognisably similar hook."
-Cover-song datasets measure *the same* song across performances. So the only
-valid instrument here is a human ear, and it has to be yours, because the
-product promise is your taste.
+### Protocol
+1. Query each anchor **alone** on each available provider; keep up to 20
+   results per provider in original order with identifiers.
+2. Build a **blind** listening queue of the top 5 per anchor per provider:
+   provider hidden, scores hidden, captions hidden. Deduplicate across
+   providers for listening; keep each provider's ranks for analysis. Flag
+   covers / remixes / alternate versions separately.
+3. Andrew rates each: connection 0–3, resembles-group, appeal 0–3, and a
+   free-text "what sounds related."
+4. Then reveal the caption and rate explanation accuracy.
+5. Inspect ranks 6–20 only if it decides whether retrieval or ranking is
+   failing.
 
-### Build the labelled set
+### Metrics
+- **Convincing @5**: results with connection ≥ 2 in the top five, per anchor.
+- **Group resemblance rate** among convincing results.
+- **Known-positive present** (evidence, not a requirement) and **catalogue
+  availability** of the positives, recorded separately.
+- **Duplicate / alternate-version rate.**
+- **Explanation accuracy** (true / vague / false), scored after listening.
+- **Language metadata availability** on results, per provider.
+- Latency, request count, and cost per anchor.
 
-For **10 anchor songs** (reuse tracks 1–10 above), collect the current top 10
-recommendations. That's 100 pairs. For each pair, rate melodic connection:
+### Success criteria (product targets, not research thresholds)
+A provider is worth expanding to new anchors if it reaches **≥ 3 of 5
+convincing** on at least two of the three anchors, with duplicate rate low
+enough not to dominate the list. Provisional; set before results are seen.
 
-| Score | Meaning |
-|---|---|
-| **3** | Shares a recognisable melodic idea — contour, phrasing, or hook shape |
-| **2** | Musically related; harmony or phrasing rhymes, melody doesn't |
-| **1** | Same general vibe or production only |
-| **0** | No musical relationship. Genre or popularity match at best |
-
-**Primary metric: proportion of recommendations scoring 2 or 3.** Call it
-*melodic precision @10*. Everything else is secondary.
-
-Also log, per pair:
-- Was the displayed caption ("Slower pace", "Brighter mood") *accurate*?
-- Did the caption describe something you could actually hear?
-
-Caption accuracy is measured separately from similarity on purpose. The current
-system generates captions from scalar features *after* selection, so a caption
-can be technically correct about a recommendation that is musically irrelevant.
-Conflating the two hides that.
-
-### Baseline prediction
-
-Based on the observed Metro Boomin → Coldplay / The Offspring / Melanie
-Martinez result, and on a live probe where The Weeknd's "Blinding Lights"
-returned Gunna and Ken Carson, I expect current melodic precision @10 to land
-**low — plausibly under 0.2**. Record the real number before building anything,
-so the eventual comparison is against fact rather than against my guess.
-
-### Side-by-side format
-
-For each anchor, a two-column sheet: current top 10 on the left, candidate-system
-top 10 on the right, **with system labels hidden** while rating. Blind matters
-more than it sounds — knowing which column is "the new one" will move scores.
-
----
+### Baseline
+Current live output (ReccoBeats, seed-only) for these anchors was verified
+2026-09-20: poor relevance in the tested configuration; no known positive
+present for any anchor. Files: `docs/eval-runs/2026-09-20-reccobeats/`.
 
 ## Test C — Language filter
 

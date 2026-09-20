@@ -92,7 +92,7 @@ export function stopCapture() {
 /**
  * Start a recording session. See module header for the full contract.
  */
-export function captureAudio({ onAmplitudes = null, durationMs = RECORDING_DURATION_MS } = {}) {
+export function captureAudio({ onAmplitudes = null, durationMs = RECORDING_DURATION_MS, rawMic = false } = {}) {
   if (state) {
     return Promise.reject(new Error('Capture already in progress'));
   }
@@ -118,6 +118,7 @@ export function captureAudio({ onAmplitudes = null, durationMs = RECORDING_DURAT
       stopTimer: 0,
       mimeType: '',
       durationMs,
+      rawMic,
       onAmplitudes,
       resolve,
       reject,
@@ -160,9 +161,14 @@ async function setup() {
     },
   };
 
+  // Profile switch: the baseline profile keeps the browser's default
+  // processing so it can be compared against the raw-mic variants on the
+  // same build (see CAPTURE_PROFILES in config.js).
+  const constraints = state && state.rawMic ? AUDIO_CONSTRAINTS : { audio: true };
+
   let stream;
   try {
-    stream = await navigator.mediaDevices.getUserMedia(AUDIO_CONSTRAINTS);
+    stream = await navigator.mediaDevices.getUserMedia(constraints);
   } catch (err) {
     // A browser that rejects the constraint object outright (rather than
     // ignoring unsupported keys) should still get a working mic — fall back
@@ -176,7 +182,7 @@ async function setup() {
   }
   if (!state) return; // cancelled while waiting for permission
   state.stream = stream;
-  state.requested = AUDIO_CONSTRAINTS.audio;
+  state.requested = constraints.audio === true ? 'browser-default' : constraints.audio;
   state.applied = describeStream(stream);
   state.startedAt = performance.now();
 
@@ -308,7 +314,7 @@ async function setup() {
 
   // 5. Auto-stop after this attempt's recording duration. recorder.stop()
   // fires its 'stop' event asynchronously, which resolves the promise.
-  // Duration is per-attempt (see RECOGNITION_RETRY_DURATION_MS) rather than
+  // Duration is per-attempt (see CAPTURE_PROFILES in config.js) rather than
   // a module constant, so a retry can listen for longer than the first try.
   state.stopTimer = setTimeout(() => {
     if (state && state.recorder && state.recorder.state === 'recording') {
