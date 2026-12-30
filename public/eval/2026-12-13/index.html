@@ -1,252 +1,323 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Resonance — Listening Test</title>
-<meta name="robots" content="noindex">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap">
+<title>Resonance — Listening Study</title><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter:wght@400;500;600&display=swap">
 <style>
 :root{--bg:#0a0a14;--fg:#fff;--dim:rgba(255,255,255,.55);--line:rgba(255,255,255,.08);--acc:#6258c8;--glow:#b7afff;--warm:#c9ad7a}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 Inter,system-ui,sans-serif;padding:28px 16px 110px;max-width:720px;margin-inline:auto}
-h1{font:400 34px/1.1 "Cormorant Garamond",serif;margin:0 0 6px;letter-spacing:.02em}
-h2{font:500 24px/1.2 "Cormorant Garamond",serif;margin:44px 0 6px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 Inter,system-ui,sans-serif;padding:28px 16px 120px;max-width:760px;margin-inline:auto}
+h1{font:400 34px/1.1 "Cormorant Garamond",serif;margin:0 0 6px}
+h2{font:500 26px/1.2 "Cormorant Garamond",serif;margin:46px 0 4px}
+h3{font:600 13px/1.3 Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--glow);margin:0 0 8px}
 .lead{color:var(--dim);margin:0 0 14px}
-.how{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:18px 0 8px;color:var(--dim)}
-.how b{color:var(--fg);font-weight:600}
-.anchor{border:1px solid rgba(183,175,255,.35);border-radius:14px;padding:14px 16px;margin:10px 0 18px;background:rgba(98,88,200,.08)}
-.tag{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--glow)}
-.item{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
-.item.done{border-color:rgba(201,173,122,.45)}
-.title{font-weight:600}.by{color:var(--dim)}
-.flags{color:var(--warm);font-size:12px;margin-top:2px}
-.sp{border-radius:12px;margin:10px 0 6px;display:block;border:0}
-.alt{font-size:13px;color:var(--dim);margin:8px 0}.alt a{color:var(--glow)}
-.q{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:8px 0}
-.q .l{min-width:100%;color:var(--dim);font-size:13px}
-@media(min-width:520px){.q .l{min-width:190px}}
-.r{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;cursor:pointer;user-select:none}
+.how{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:18px 0 8px;color:var(--dim)}.how b{color:var(--fg);font-weight:600}
+.cmp{border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
+.cmp.done{border-color:rgba(201,173,122,.5)}
+.pair{display:grid;gap:12px;grid-template-columns:1fr}@media(min-width:620px){.pair{grid-template-columns:1fr 1fr}}
+.lab{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-bottom:4px}
+.lab.ref{color:var(--glow)}
+.sp{border-radius:12px;display:block;border:0}
+.noplayer{height:80px;border:1px dashed var(--line);border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--dim);font-size:13px}
+.alt{font-size:12px;color:var(--dim);margin-top:4px}.alt a{color:var(--glow)}
+.q{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin:10px 0 2px}
+.q .l{flex-basis:100%;color:var(--dim);font-size:13px}
+.r{display:inline-flex;align-items:center;padding:7px 12px;border:1px solid var(--line);border-radius:999px;cursor:pointer;user-select:none;font-size:14px;position:relative}
 .r:has(input:checked){background:var(--acc);border-color:var(--acc)}
 .r input{position:absolute;opacity:0;pointer-events:none}
-input[type=text]{width:100%;background:transparent;color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:9px 11px;font:inherit}
+input[type=text]{width:100%;background:transparent;color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:9px 11px;font:inherit;margin-top:6px}
+.setq{border:1px solid rgba(183,175,255,.35);background:rgba(98,88,200,.08);border-radius:16px;padding:16px;margin:18px 0 8px}
 .bar{position:fixed;left:0;right:0;bottom:0;background:rgba(10,10,20,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:12px 16px}
-.barin{max-width:720px;margin:0 auto;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.barin{max-width:760px;margin:0 auto;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .prog{color:var(--dim);font-size:13px;flex:1}
-button,.btn{background:var(--acc);color:#fff;border:0;border-radius:999px;padding:10px 18px;font:inherit;font-weight:500;cursor:pointer;text-decoration:none;display:inline-block}
-button.ghost{background:transparent;border:1px solid var(--line)}
-.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--acc);color:#fff;padding:8px 14px;border-radius:999px;font-size:13px;opacity:0;transition:opacity .2s}
-.toast.show{opacity:1}
-textarea.out{width:100%;height:120px;background:#0f0f1c;color:var(--dim);border:1px solid var(--line);border-radius:10px;padding:10px;font:12px/1.4 ui-monospace,monospace;display:none}
+button{background:var(--acc);color:#fff;border:0;border-radius:999px;padding:10px 18px;font:inherit;font-weight:500;cursor:pointer}
+button.ghost{background:transparent;border:1px solid var(--line)}button[disabled]{opacity:.5;cursor:default}
+.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--acc);color:#fff;padding:8px 14px;border-radius:999px;font-size:13px;opacity:0;transition:opacity .2s;pointer-events:none}.toast.show{opacity:1}
+.thanks{display:none;border:1px solid rgba(201,173,122,.5);border-radius:16px;padding:18px;margin:20px 0}
+textarea.out{width:100%;height:110px;background:#0f0f1c;color:var(--dim);border:1px solid var(--line);border-radius:10px;padding:10px;font:12px/1.4 ui-monospace,monospace;display:none;margin-top:10px}
 </style></head><body>
-<h1>Resonance — Listening Test</h1>
-<p class="lead">About 15 minutes. Three sets. No right answers — your ear is the point.</p>
+<h1>Resonance — Listening Study</h1>
+<p class="lead">18 short comparisons in three sets. About 20 minutes. There are no right answers.</p>
 <div class="how">
-  <b>How it works.</b> Each set starts with a <b>reference song</b>. Play 20–30 seconds of it, then play each song below it and answer two quick questions. You're judging whether the song has an <b>audible musical connection</b> to the reference — a shared groove, instrumentation, texture, melody or phrasing — not whether it's the same genre or era, and not whether you like it (that's the second question).
-  <div style="margin-top:8px">Players show a 30-second preview; sign in to Spotify in the player for the full track. If a player won't load, use the YouTube link under it.</div>
+  <b>How it works.</b> Each comparison has two players: the <b>Reference</b> (the same song throughout a set) and a <b>Candidate</b>. Play 20–30 seconds of each, then answer three quick questions. The first is about the <b>tune</b> — the part you could hum. The second is about everything else musical: groove, instruments, texture, feel. The third is simply whether you'd want them together in a playlist.
+  <div style="margin-top:8px">Players give a 30-second preview; sign in to Spotify inside the player for the full track. Your progress saves on this device; tap <b>Submit</b> at the end.</div>
 </div>
-<div class="q"><span class="l">Your name or initials</span><input type="text" id="who" placeholder="so Andrew knows whose ears these are"></div>
+<div class="q"><span class="l">Your name or initials</span><input type="text" id="who" placeholder="so we know whose ears these are"></div>
 
-
+<section data-set="1">
 <h2>Set 1</h2>
-<div class="anchor"><div class="tag">Reference song</div><div class="title">With You</div><div class="by">Chris Brown</div><iframe class="sp" src="https://open.spotify.com/embed/track/5Lgcn7u07bHuqbOtXkN62u?theme=0" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe><div class="alt"><a href="https://music.youtube.com/search?q=With%20You%20Chris%20Brown" target="_blank" rel="noopener">Open on YouTube Music ↗</a></div></div>
+<p class="lead">6 comparisons. The reference is the same song in every one.</p>
+<div id="set-1-items">
 
-<div class="item" data-id="S1-1">
-  <div class="title">Tears in the Ocean</div><div class="by">Jay Sean</div>
-  
-  <iframe class="sp" src="https://open.spotify.com/embed/track/2toi2bDuwE2RkId1h0ZzTo?theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe>
-  <div class="alt"><a href="https://music.youtube.com/search?q=Tears%20in%20the%20Ocean%20Jay%20Sean" target="_blank" rel="noopener">YouTube Music ↗</a></div>
-  <div class="q"><span class="l">Musical connection to the reference</span>
-    <label class="r"><input type="radio" name="c-S1-1" value="0">0 · None</label><label class="r"><input type="radio" name="c-S1-1" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S1-1" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S1-1" value="3">3 · Strong</label></div>
-  <div class="q"><span class="l">Would you want this in a playlist with the reference?</span>
-    <label class="r"><input type="radio" name="a-S1-1" value="0">0 · No</label><label class="r"><input type="radio" name="a-S1-1" value="1">1 · Maybe</label><label class="r"><input type="radio" name="a-S1-1" value="2">2 · Yes</label><label class="r"><input type="radio" name="a-S1-1" value="3">3 · Definitely</label></div>
-  <div class="q"><span class="l">What sounds related, if anything? (optional)</span><input type="text" name="w-S1-1" placeholder="e.g. same guitar feel, similar drums, the vocal rhythm…"></div>
+<div class="cmp" data-id="S1-1">
+  <h3>Set 1 · Comparison <span class="num">1</span> of 6</h3>
+  <div class="pair">
+    <div><div class="lab ref">Reference</div><iframe class="sp" src="https://open.spotify.com/embed/track/5Lgcn7u07bHuqbOtXkN62u?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+    <div><div class="lab">Candidate</div><iframe class="sp" src="https://open.spotify.com/embed/track/5WphWTUIfRe7x8NZss79cY?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+  </div>
+  <div class="q"><span class="l">1 · How similar are the tunes you could hum?</span><label class="r"><input type="radio" name="m-S1-1" value="0">0 · None</label><label class="r"><input type="radio" name="m-S1-1" value="1">1 · Faint</label><label class="r"><input type="radio" name="m-S1-1" value="2">2 · Clear</label><label class="r"><input type="radio" name="m-S1-1" value="3">3 · Strong</label><label class="r"><input type="radio" name="m-S1-1" value="x">Can't tell</label></div>
+  <div class="q"><span class="l">2 · Overall musical connection — groove, instruments, texture, feel</span><label class="r"><input type="radio" name="c-S1-1" value="0">0 · None</label><label class="r"><input type="radio" name="c-S1-1" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S1-1" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S1-1" value="3">3 · Strong</label></div>
+  <div class="q"><span class="l">3 · Would you put it in a playlist next to the reference?</span><label class="r"><input type="radio" name="f-S1-1" value="0">0 · No</label><label class="r"><input type="radio" name="f-S1-1" value="1">1 · Maybe</label><label class="r"><input type="radio" name="f-S1-1" value="2">2 · Yes</label><label class="r"><input type="radio" name="f-S1-1" value="3">3 · Definitely</label></div>
+  <div class="q"><span class="l">Optional · What did you hear that most influenced your melody score?</span><input type="text" name="w-S1-1" placeholder="a phrase, the chorus tune, the beat, the guitar…"></div>
 </div>
-<div class="item" data-id="S1-2">
-  <div class="title">Down On Love</div><div class="by">Kelly Rowland</div>
-  
-  <iframe class="sp" src="https://open.spotify.com/embed/track/45HnJ4yAtSS8pup5w4sDGg?theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe>
-  <div class="alt"><a href="https://music.youtube.com/search?q=Down%20On%20Love%20Kelly%20Rowland" target="_blank" rel="noopener">YouTube Music ↗</a></div>
-  <div class="q"><span class="l">Musical connection to the reference</span>
-    <label class="r"><input type="radio" name="c-S1-2" value="0">0 · None</label><label class="r"><input type="radio" name="c-S1-2" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S1-2" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S1-2" value="3">3 · Strong</label></div>
-  <div class="q"><span class="l">Would you want this in a playlist with the reference?</span>
-    <label class="r"><input type="radio" name="a-S1-2" value="0">0 · No</label><label class="r"><input type="radio" name="a-S1-2" value="1">1 · Maybe</label><label class="r"><input type="radio" name="a-S1-2" value="2">2 · Yes</label><label class="r"><input type="radio" name="a-S1-2" value="3">3 · Definitely</label></div>
-  <div class="q"><span class="l">What sounds related, if anything? (optional)</span><input type="text" name="w-S1-2" placeholder="e.g. same guitar feel, similar drums, the vocal rhythm…"></div>
+<div class="cmp" data-id="S1-2">
+  <h3>Set 1 · Comparison <span class="num">2</span> of 6</h3>
+  <div class="pair">
+    <div><div class="lab ref">Reference</div><iframe class="sp" src="https://open.spotify.com/embed/track/5Lgcn7u07bHuqbOtXkN62u?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+    <div><div class="lab">Candidate</div><iframe class="sp" src="https://open.spotify.com/embed/track/3QE7ObGjkt1kYnhLvZPRUy?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+  </div>
+  <div class="q"><span class="l">1 · How similar are the tunes you could hum?</span><label class="r"><input type="radio" name="m-S1-2" value="0">0 · None</label><label class="r"><input type="radio" name="m-S1-2" value="1">1 · Faint</label><label class="r"><input type="radio" name="m-S1-2" value="2">2 · Clear</label><label class="r"><input type="radio" name="m-S1-2" value="3">3 · Strong</label><label class="r"><input type="radio" name="m-S1-2" value="x">Can't tell</label></div>
+  <div class="q"><span class="l">2 · Overall musical connection — groove, instruments, texture, feel</span><label class="r"><input type="radio" name="c-S1-2" value="0">0 · None</label><label class="r"><input type="radio" name="c-S1-2" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S1-2" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S1-2" value="3">3 · Strong</label></div>
+  <div class="q"><span class="l">3 · Would you put it in a playlist next to the reference?</span><label class="r"><input type="radio" name="f-S1-2" value="0">0 · No</label><label class="r"><input type="radio" name="f-S1-2" value="1">1 · Maybe</label><label class="r"><input type="radio" name="f-S1-2" value="2">2 · Yes</label><label class="r"><input type="radio" name="f-S1-2" value="3">3 · Definitely</label></div>
+  <div class="q"><span class="l">Optional · What did you hear that most influenced your melody score?</span><input type="text" name="w-S1-2" placeholder="a phrase, the chorus tune, the beat, the guitar…"></div>
 </div>
-<div class="item" data-id="S1-3">
-  <div class="title">Let Me Love You</div><div class="by">Mario</div>
-  
-  <iframe class="sp" src="https://open.spotify.com/embed/track/5WphWTUIfRe7x8NZss79cY?theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe>
-  <div class="alt"><a href="https://music.youtube.com/search?q=Let%20Me%20Love%20You%20Mario" target="_blank" rel="noopener">YouTube Music ↗</a></div>
-  <div class="q"><span class="l">Musical connection to the reference</span>
-    <label class="r"><input type="radio" name="c-S1-3" value="0">0 · None</label><label class="r"><input type="radio" name="c-S1-3" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S1-3" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S1-3" value="3">3 · Strong</label></div>
-  <div class="q"><span class="l">Would you want this in a playlist with the reference?</span>
-    <label class="r"><input type="radio" name="a-S1-3" value="0">0 · No</label><label class="r"><input type="radio" name="a-S1-3" value="1">1 · Maybe</label><label class="r"><input type="radio" name="a-S1-3" value="2">2 · Yes</label><label class="r"><input type="radio" name="a-S1-3" value="3">3 · Definitely</label></div>
-  <div class="q"><span class="l">What sounds related, if anything? (optional)</span><input type="text" name="w-S1-3" placeholder="e.g. same guitar feel, similar drums, the vocal rhythm…"></div>
+<div class="cmp" data-id="S1-3">
+  <h3>Set 1 · Comparison <span class="num">3</span> of 6</h3>
+  <div class="pair">
+    <div><div class="lab ref">Reference</div><iframe class="sp" src="https://open.spotify.com/embed/track/5Lgcn7u07bHuqbOtXkN62u?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+    <div><div class="lab">Candidate</div><iframe class="sp" src="https://open.spotify.com/embed/track/45HnJ4yAtSS8pup5w4sDGg?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+  </div>
+  <div class="q"><span class="l">1 · How similar are the tunes you could hum?</span><label class="r"><input type="radio" name="m-S1-3" value="0">0 · None</label><label class="r"><input type="radio" name="m-S1-3" value="1">1 · Faint</label><label class="r"><input type="radio" name="m-S1-3" value="2">2 · Clear</label><label class="r"><input type="radio" name="m-S1-3" value="3">3 · Strong</label><label class="r"><input type="radio" name="m-S1-3" value="x">Can't tell</label></div>
+  <div class="q"><span class="l">2 · Overall musical connection — groove, instruments, texture, feel</span><label class="r"><input type="radio" name="c-S1-3" value="0">0 · None</label><label class="r"><input type="radio" name="c-S1-3" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S1-3" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S1-3" value="3">3 · Strong</label></div>
+  <div class="q"><span class="l">3 · Would you put it in a playlist next to the reference?</span><label class="r"><input type="radio" name="f-S1-3" value="0">0 · No</label><label class="r"><input type="radio" name="f-S1-3" value="1">1 · Maybe</label><label class="r"><input type="radio" name="f-S1-3" value="2">2 · Yes</label><label class="r"><input type="radio" name="f-S1-3" value="3">3 · Definitely</label></div>
+  <div class="q"><span class="l">Optional · What did you hear that most influenced your melody score?</span><input type="text" name="w-S1-3" placeholder="a phrase, the chorus tune, the beat, the guitar…"></div>
 </div>
-<div class="item" data-id="S1-4">
-  <div class="title">Go On Girl</div><div class="by">Ne-Yo</div>
-  
-  <iframe class="sp" src="https://open.spotify.com/embed/track/3QE7ObGjkt1kYnhLvZPRUy?theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe>
-  <div class="alt"><a href="https://music.youtube.com/search?q=Go%20On%20Girl%20Ne-Yo" target="_blank" rel="noopener">YouTube Music ↗</a></div>
-  <div class="q"><span class="l">Musical connection to the reference</span>
-    <label class="r"><input type="radio" name="c-S1-4" value="0">0 · None</label><label class="r"><input type="radio" name="c-S1-4" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S1-4" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S1-4" value="3">3 · Strong</label></div>
-  <div class="q"><span class="l">Would you want this in a playlist with the reference?</span>
-    <label class="r"><input type="radio" name="a-S1-4" value="0">0 · No</label><label class="r"><input type="radio" name="a-S1-4" value="1">1 · Maybe</label><label class="r"><input type="radio" name="a-S1-4" value="2">2 · Yes</label><label class="r"><input type="radio" name="a-S1-4" value="3">3 · Definitely</label></div>
-  <div class="q"><span class="l">What sounds related, if anything? (optional)</span><input type="text" name="w-S1-4" placeholder="e.g. same guitar feel, similar drums, the vocal rhythm…"></div>
+<div class="cmp" data-id="S1-4">
+  <h3>Set 1 · Comparison <span class="num">4</span> of 6</h3>
+  <div class="pair">
+    <div><div class="lab ref">Reference</div><iframe class="sp" src="https://open.spotify.com/embed/track/5Lgcn7u07bHuqbOtXkN62u?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+    <div><div class="lab">Candidate</div><iframe class="sp" src="https://open.spotify.com/embed/track/2toi2bDuwE2RkId1h0ZzTo?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+  </div>
+  <div class="q"><span class="l">1 · How similar are the tunes you could hum?</span><label class="r"><input type="radio" name="m-S1-4" value="0">0 · None</label><label class="r"><input type="radio" name="m-S1-4" value="1">1 · Faint</label><label class="r"><input type="radio" name="m-S1-4" value="2">2 · Clear</label><label class="r"><input type="radio" name="m-S1-4" value="3">3 · Strong</label><label class="r"><input type="radio" name="m-S1-4" value="x">Can't tell</label></div>
+  <div class="q"><span class="l">2 · Overall musical connection — groove, instruments, texture, feel</span><label class="r"><input type="radio" name="c-S1-4" value="0">0 · None</label><label class="r"><input type="radio" name="c-S1-4" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S1-4" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S1-4" value="3">3 · Strong</label></div>
+  <div class="q"><span class="l">3 · Would you put it in a playlist next to the reference?</span><label class="r"><input type="radio" name="f-S1-4" value="0">0 · No</label><label class="r"><input type="radio" name="f-S1-4" value="1">1 · Maybe</label><label class="r"><input type="radio" name="f-S1-4" value="2">2 · Yes</label><label class="r"><input type="radio" name="f-S1-4" value="3">3 · Definitely</label></div>
+  <div class="q"><span class="l">Optional · What did you hear that most influenced your melody score?</span><input type="text" name="w-S1-4" placeholder="a phrase, the chorus tune, the beat, the guitar…"></div>
 </div>
-<div class="item" data-id="S1-5">
-  <div class="title">War Album Version</div><div class="by">Jay Sean</div>
-  <div class="flags">alternate version?</div>
-  
-  <div class="alt">No Spotify player for this one — <a href="https://music.youtube.com/search?q=War%20Album%20Version%20Jay%20Sean" target="_blank" rel="noopener">YouTube Music ↗</a></div>
-  <div class="q"><span class="l">Musical connection to the reference</span>
-    <label class="r"><input type="radio" name="c-S1-5" value="0">0 · None</label><label class="r"><input type="radio" name="c-S1-5" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S1-5" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S1-5" value="3">3 · Strong</label></div>
-  <div class="q"><span class="l">Would you want this in a playlist with the reference?</span>
-    <label class="r"><input type="radio" name="a-S1-5" value="0">0 · No</label><label class="r"><input type="radio" name="a-S1-5" value="1">1 · Maybe</label><label class="r"><input type="radio" name="a-S1-5" value="2">2 · Yes</label><label class="r"><input type="radio" name="a-S1-5" value="3">3 · Definitely</label></div>
-  <div class="q"><span class="l">What sounds related, if anything? (optional)</span><input type="text" name="w-S1-5" placeholder="e.g. same guitar feel, similar drums, the vocal rhythm…"></div>
+<div class="cmp" data-id="S1-5">
+  <h3>Set 1 · Comparison <span class="num">5</span> of 6</h3>
+  <div class="pair">
+    <div><div class="lab ref">Reference</div><iframe class="sp" src="https://open.spotify.com/embed/track/5Lgcn7u07bHuqbOtXkN62u?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+    <div><div class="lab">Candidate</div><iframe class="sp" src="https://open.spotify.com/embed/track/3Ui2jdyxbZQrZohfM0NOgG?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+  </div>
+  <div class="q"><span class="l">1 · How similar are the tunes you could hum?</span><label class="r"><input type="radio" name="m-S1-5" value="0">0 · None</label><label class="r"><input type="radio" name="m-S1-5" value="1">1 · Faint</label><label class="r"><input type="radio" name="m-S1-5" value="2">2 · Clear</label><label class="r"><input type="radio" name="m-S1-5" value="3">3 · Strong</label><label class="r"><input type="radio" name="m-S1-5" value="x">Can't tell</label></div>
+  <div class="q"><span class="l">2 · Overall musical connection — groove, instruments, texture, feel</span><label class="r"><input type="radio" name="c-S1-5" value="0">0 · None</label><label class="r"><input type="radio" name="c-S1-5" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S1-5" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S1-5" value="3">3 · Strong</label></div>
+  <div class="q"><span class="l">3 · Would you put it in a playlist next to the reference?</span><label class="r"><input type="radio" name="f-S1-5" value="0">0 · No</label><label class="r"><input type="radio" name="f-S1-5" value="1">1 · Maybe</label><label class="r"><input type="radio" name="f-S1-5" value="2">2 · Yes</label><label class="r"><input type="radio" name="f-S1-5" value="3">3 · Definitely</label></div>
+  <div class="q"><span class="l">Optional · What did you hear that most influenced your melody score?</span><input type="text" name="w-S1-5" placeholder="a phrase, the chorus tune, the beat, the guitar…"></div>
 </div>
-
+<div class="cmp" data-id="S1-6">
+  <h3>Set 1 · Comparison <span class="num">6</span> of 6</h3>
+  <div class="pair">
+    <div><div class="lab ref">Reference</div><iframe class="sp" src="https://open.spotify.com/embed/track/5Lgcn7u07bHuqbOtXkN62u?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+    <div><div class="lab">Candidate</div><div class="noplayer">No player available for this one</div><div class="alt"><a href="https://music.youtube.com/search?q=War%20Album%20Version%20Jay%20Sean" target="_blank" rel="noopener">Listen on YouTube Music ↗</a></div></div>
+  </div>
+  <div class="q"><span class="l">1 · How similar are the tunes you could hum?</span><label class="r"><input type="radio" name="m-S1-6" value="0">0 · None</label><label class="r"><input type="radio" name="m-S1-6" value="1">1 · Faint</label><label class="r"><input type="radio" name="m-S1-6" value="2">2 · Clear</label><label class="r"><input type="radio" name="m-S1-6" value="3">3 · Strong</label><label class="r"><input type="radio" name="m-S1-6" value="x">Can't tell</label></div>
+  <div class="q"><span class="l">2 · Overall musical connection — groove, instruments, texture, feel</span><label class="r"><input type="radio" name="c-S1-6" value="0">0 · None</label><label class="r"><input type="radio" name="c-S1-6" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S1-6" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S1-6" value="3">3 · Strong</label></div>
+  <div class="q"><span class="l">3 · Would you put it in a playlist next to the reference?</span><label class="r"><input type="radio" name="f-S1-6" value="0">0 · No</label><label class="r"><input type="radio" name="f-S1-6" value="1">1 · Maybe</label><label class="r"><input type="radio" name="f-S1-6" value="2">2 · Yes</label><label class="r"><input type="radio" name="f-S1-6" value="3">3 · Definitely</label></div>
+  <div class="q"><span class="l">Optional · What did you hear that most influenced your melody score?</span><input type="text" name="w-S1-6" placeholder="a phrase, the chorus tune, the beat, the guitar…"></div>
+</div>
+</div>
+<div class="setq">
+  <h3>End of Set 1</h3>
+  <div class="q"><span class="l">Which candidate had the closest melody to the reference?</span>
+    <span id="set-1-picks"><label class="r" data-pick="S1-1"><input type="radio" name="p-1" value="S1-1">Comparison <span class="num">1</span></label><label class="r" data-pick="S1-2"><input type="radio" name="p-1" value="S1-2">Comparison <span class="num">2</span></label><label class="r" data-pick="S1-3"><input type="radio" name="p-1" value="S1-3">Comparison <span class="num">3</span></label><label class="r" data-pick="S1-4"><input type="radio" name="p-1" value="S1-4">Comparison <span class="num">4</span></label><label class="r" data-pick="S1-5"><input type="radio" name="p-1" value="S1-5">Comparison <span class="num">5</span></label><label class="r" data-pick="S1-6"><input type="radio" name="p-1" value="S1-6">Comparison <span class="num">6</span></label></span>
+    <label class="r"><input type="radio" name="p-1" value="tie">Tie</label>
+    <label class="r"><input type="radio" name="p-1" value="none">None</label>
+  </div>
+</div>
+</section>
+<section data-set="2">
 <h2>Set 2</h2>
-<div class="anchor"><div class="tag">Reference song</div><div class="title">Find Your Love</div><div class="by">Drake</div><iframe class="sp" src="https://open.spotify.com/embed/track/18PSaTJMLkFNWnW0NWdOAW?theme=0" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe><div class="alt"><a href="https://music.youtube.com/search?q=Find%20Your%20Love%20Drake" target="_blank" rel="noopener">Open on YouTube Music ↗</a></div></div>
+<p class="lead">6 comparisons. The reference is the same song in every one.</p>
+<div id="set-2-items">
 
-<div class="item" data-id="S2-1">
-  <div class="title">Zzz</div><div class="by">EDEN</div>
-  
-  <iframe class="sp" src="https://open.spotify.com/embed/track/5BCXGO9A5Tumq2t4uDWfjG?theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe>
-  <div class="alt"><a href="https://music.youtube.com/search?q=Zzz%20EDEN" target="_blank" rel="noopener">YouTube Music ↗</a></div>
-  <div class="q"><span class="l">Musical connection to the reference</span>
-    <label class="r"><input type="radio" name="c-S2-1" value="0">0 · None</label><label class="r"><input type="radio" name="c-S2-1" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S2-1" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S2-1" value="3">3 · Strong</label></div>
-  <div class="q"><span class="l">Would you want this in a playlist with the reference?</span>
-    <label class="r"><input type="radio" name="a-S2-1" value="0">0 · No</label><label class="r"><input type="radio" name="a-S2-1" value="1">1 · Maybe</label><label class="r"><input type="radio" name="a-S2-1" value="2">2 · Yes</label><label class="r"><input type="radio" name="a-S2-1" value="3">3 · Definitely</label></div>
-  <div class="q"><span class="l">What sounds related, if anything? (optional)</span><input type="text" name="w-S2-1" placeholder="e.g. same guitar feel, similar drums, the vocal rhythm…"></div>
+<div class="cmp" data-id="S2-1">
+  <h3>Set 2 · Comparison <span class="num">1</span> of 6</h3>
+  <div class="pair">
+    <div><div class="lab ref">Reference</div><iframe class="sp" src="https://open.spotify.com/embed/track/18PSaTJMLkFNWnW0NWdOAW?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+    <div><div class="lab">Candidate</div><iframe class="sp" src="https://open.spotify.com/embed/track/1V4M6wZyVXdxbVDFncQRSj?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+  </div>
+  <div class="q"><span class="l">1 · How similar are the tunes you could hum?</span><label class="r"><input type="radio" name="m-S2-1" value="0">0 · None</label><label class="r"><input type="radio" name="m-S2-1" value="1">1 · Faint</label><label class="r"><input type="radio" name="m-S2-1" value="2">2 · Clear</label><label class="r"><input type="radio" name="m-S2-1" value="3">3 · Strong</label><label class="r"><input type="radio" name="m-S2-1" value="x">Can't tell</label></div>
+  <div class="q"><span class="l">2 · Overall musical connection — groove, instruments, texture, feel</span><label class="r"><input type="radio" name="c-S2-1" value="0">0 · None</label><label class="r"><input type="radio" name="c-S2-1" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S2-1" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S2-1" value="3">3 · Strong</label></div>
+  <div class="q"><span class="l">3 · Would you put it in a playlist next to the reference?</span><label class="r"><input type="radio" name="f-S2-1" value="0">0 · No</label><label class="r"><input type="radio" name="f-S2-1" value="1">1 · Maybe</label><label class="r"><input type="radio" name="f-S2-1" value="2">2 · Yes</label><label class="r"><input type="radio" name="f-S2-1" value="3">3 · Definitely</label></div>
+  <div class="q"><span class="l">Optional · What did you hear that most influenced your melody score?</span><input type="text" name="w-S2-1" placeholder="a phrase, the chorus tune, the beat, the guitar…"></div>
 </div>
-<div class="item" data-id="S2-2">
-  <div class="title">Arent You Excited</div><div class="by">Matt Champion</div>
-  
-  <iframe class="sp" src="https://open.spotify.com/embed/track/4Oj4qULxcXM9dM3BF9vj8r?theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe>
-  <div class="alt"><a href="https://music.youtube.com/search?q=Arent%20You%20Excited%20Matt%20Champion" target="_blank" rel="noopener">YouTube Music ↗</a></div>
-  <div class="q"><span class="l">Musical connection to the reference</span>
-    <label class="r"><input type="radio" name="c-S2-2" value="0">0 · None</label><label class="r"><input type="radio" name="c-S2-2" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S2-2" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S2-2" value="3">3 · Strong</label></div>
-  <div class="q"><span class="l">Would you want this in a playlist with the reference?</span>
-    <label class="r"><input type="radio" name="a-S2-2" value="0">0 · No</label><label class="r"><input type="radio" name="a-S2-2" value="1">1 · Maybe</label><label class="r"><input type="radio" name="a-S2-2" value="2">2 · Yes</label><label class="r"><input type="radio" name="a-S2-2" value="3">3 · Definitely</label></div>
-  <div class="q"><span class="l">What sounds related, if anything? (optional)</span><input type="text" name="w-S2-2" placeholder="e.g. same guitar feel, similar drums, the vocal rhythm…"></div>
+<div class="cmp" data-id="S2-2">
+  <h3>Set 2 · Comparison <span class="num">2</span> of 6</h3>
+  <div class="pair">
+    <div><div class="lab ref">Reference</div><iframe class="sp" src="https://open.spotify.com/embed/track/18PSaTJMLkFNWnW0NWdOAW?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+    <div><div class="lab">Candidate</div><iframe class="sp" src="https://open.spotify.com/embed/track/4EWCNWgDS8707fNSZ1oaA5?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+  </div>
+  <div class="q"><span class="l">1 · How similar are the tunes you could hum?</span><label class="r"><input type="radio" name="m-S2-2" value="0">0 · None</label><label class="r"><input type="radio" name="m-S2-2" value="1">1 · Faint</label><label class="r"><input type="radio" name="m-S2-2" value="2">2 · Clear</label><label class="r"><input type="radio" name="m-S2-2" value="3">3 · Strong</label><label class="r"><input type="radio" name="m-S2-2" value="x">Can't tell</label></div>
+  <div class="q"><span class="l">2 · Overall musical connection — groove, instruments, texture, feel</span><label class="r"><input type="radio" name="c-S2-2" value="0">0 · None</label><label class="r"><input type="radio" name="c-S2-2" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S2-2" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S2-2" value="3">3 · Strong</label></div>
+  <div class="q"><span class="l">3 · Would you put it in a playlist next to the reference?</span><label class="r"><input type="radio" name="f-S2-2" value="0">0 · No</label><label class="r"><input type="radio" name="f-S2-2" value="1">1 · Maybe</label><label class="r"><input type="radio" name="f-S2-2" value="2">2 · Yes</label><label class="r"><input type="radio" name="f-S2-2" value="3">3 · Definitely</label></div>
+  <div class="q"><span class="l">Optional · What did you hear that most influenced your melody score?</span><input type="text" name="w-S2-2" placeholder="a phrase, the chorus tune, the beat, the guitar…"></div>
 </div>
-<div class="item" data-id="S2-3">
-  <div class="title">I Am The Party</div><div class="by">USHER</div>
-  
-  <iframe class="sp" src="https://open.spotify.com/embed/track/1V4M6wZyVXdxbVDFncQRSj?theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe>
-  <div class="alt"><a href="https://music.youtube.com/search?q=I%20Am%20The%20Party%20USHER" target="_blank" rel="noopener">YouTube Music ↗</a></div>
-  <div class="q"><span class="l">Musical connection to the reference</span>
-    <label class="r"><input type="radio" name="c-S2-3" value="0">0 · None</label><label class="r"><input type="radio" name="c-S2-3" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S2-3" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S2-3" value="3">3 · Strong</label></div>
-  <div class="q"><span class="l">Would you want this in a playlist with the reference?</span>
-    <label class="r"><input type="radio" name="a-S2-3" value="0">0 · No</label><label class="r"><input type="radio" name="a-S2-3" value="1">1 · Maybe</label><label class="r"><input type="radio" name="a-S2-3" value="2">2 · Yes</label><label class="r"><input type="radio" name="a-S2-3" value="3">3 · Definitely</label></div>
-  <div class="q"><span class="l">What sounds related, if anything? (optional)</span><input type="text" name="w-S2-3" placeholder="e.g. same guitar feel, similar drums, the vocal rhythm…"></div>
+<div class="cmp" data-id="S2-3">
+  <h3>Set 2 · Comparison <span class="num">3</span> of 6</h3>
+  <div class="pair">
+    <div><div class="lab ref">Reference</div><iframe class="sp" src="https://open.spotify.com/embed/track/18PSaTJMLkFNWnW0NWdOAW?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+    <div><div class="lab">Candidate</div><iframe class="sp" src="https://open.spotify.com/embed/track/2mhcjwH9pXT8yxWITcu4id?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+  </div>
+  <div class="q"><span class="l">1 · How similar are the tunes you could hum?</span><label class="r"><input type="radio" name="m-S2-3" value="0">0 · None</label><label class="r"><input type="radio" name="m-S2-3" value="1">1 · Faint</label><label class="r"><input type="radio" name="m-S2-3" value="2">2 · Clear</label><label class="r"><input type="radio" name="m-S2-3" value="3">3 · Strong</label><label class="r"><input type="radio" name="m-S2-3" value="x">Can't tell</label></div>
+  <div class="q"><span class="l">2 · Overall musical connection — groove, instruments, texture, feel</span><label class="r"><input type="radio" name="c-S2-3" value="0">0 · None</label><label class="r"><input type="radio" name="c-S2-3" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S2-3" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S2-3" value="3">3 · Strong</label></div>
+  <div class="q"><span class="l">3 · Would you put it in a playlist next to the reference?</span><label class="r"><input type="radio" name="f-S2-3" value="0">0 · No</label><label class="r"><input type="radio" name="f-S2-3" value="1">1 · Maybe</label><label class="r"><input type="radio" name="f-S2-3" value="2">2 · Yes</label><label class="r"><input type="radio" name="f-S2-3" value="3">3 · Definitely</label></div>
+  <div class="q"><span class="l">Optional · What did you hear that most influenced your melody score?</span><input type="text" name="w-S2-3" placeholder="a phrase, the chorus tune, the beat, the guitar…"></div>
 </div>
-<div class="item" data-id="S2-4">
-  <div class="title">Dream Girl</div><div class="by">Sean Paul</div>
-  
-  <iframe class="sp" src="https://open.spotify.com/embed/track/2mhcjwH9pXT8yxWITcu4id?theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe>
-  <div class="alt"><a href="https://music.youtube.com/search?q=Dream%20Girl%20Sean%20Paul" target="_blank" rel="noopener">YouTube Music ↗</a></div>
-  <div class="q"><span class="l">Musical connection to the reference</span>
-    <label class="r"><input type="radio" name="c-S2-4" value="0">0 · None</label><label class="r"><input type="radio" name="c-S2-4" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S2-4" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S2-4" value="3">3 · Strong</label></div>
-  <div class="q"><span class="l">Would you want this in a playlist with the reference?</span>
-    <label class="r"><input type="radio" name="a-S2-4" value="0">0 · No</label><label class="r"><input type="radio" name="a-S2-4" value="1">1 · Maybe</label><label class="r"><input type="radio" name="a-S2-4" value="2">2 · Yes</label><label class="r"><input type="radio" name="a-S2-4" value="3">3 · Definitely</label></div>
-  <div class="q"><span class="l">What sounds related, if anything? (optional)</span><input type="text" name="w-S2-4" placeholder="e.g. same guitar feel, similar drums, the vocal rhythm…"></div>
+<div class="cmp" data-id="S2-4">
+  <h3>Set 2 · Comparison <span class="num">4</span> of 6</h3>
+  <div class="pair">
+    <div><div class="lab ref">Reference</div><iframe class="sp" src="https://open.spotify.com/embed/track/18PSaTJMLkFNWnW0NWdOAW?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+    <div><div class="lab">Candidate</div><iframe class="sp" src="https://open.spotify.com/embed/track/4Oj4qULxcXM9dM3BF9vj8r?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+  </div>
+  <div class="q"><span class="l">1 · How similar are the tunes you could hum?</span><label class="r"><input type="radio" name="m-S2-4" value="0">0 · None</label><label class="r"><input type="radio" name="m-S2-4" value="1">1 · Faint</label><label class="r"><input type="radio" name="m-S2-4" value="2">2 · Clear</label><label class="r"><input type="radio" name="m-S2-4" value="3">3 · Strong</label><label class="r"><input type="radio" name="m-S2-4" value="x">Can't tell</label></div>
+  <div class="q"><span class="l">2 · Overall musical connection — groove, instruments, texture, feel</span><label class="r"><input type="radio" name="c-S2-4" value="0">0 · None</label><label class="r"><input type="radio" name="c-S2-4" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S2-4" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S2-4" value="3">3 · Strong</label></div>
+  <div class="q"><span class="l">3 · Would you put it in a playlist next to the reference?</span><label class="r"><input type="radio" name="f-S2-4" value="0">0 · No</label><label class="r"><input type="radio" name="f-S2-4" value="1">1 · Maybe</label><label class="r"><input type="radio" name="f-S2-4" value="2">2 · Yes</label><label class="r"><input type="radio" name="f-S2-4" value="3">3 · Definitely</label></div>
+  <div class="q"><span class="l">Optional · What did you hear that most influenced your melody score?</span><input type="text" name="w-S2-4" placeholder="a phrase, the chorus tune, the beat, the guitar…"></div>
 </div>
-<div class="item" data-id="S2-5">
-  <div class="title">moonchild</div><div class="by">Rm</div>
-  
-  <iframe class="sp" src="https://open.spotify.com/embed/track/6BnciRM9jyEP9cEjvoN5eI?theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe>
-  <div class="alt"><a href="https://music.youtube.com/search?q=moonchild%20Rm" target="_blank" rel="noopener">YouTube Music ↗</a></div>
-  <div class="q"><span class="l">Musical connection to the reference</span>
-    <label class="r"><input type="radio" name="c-S2-5" value="0">0 · None</label><label class="r"><input type="radio" name="c-S2-5" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S2-5" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S2-5" value="3">3 · Strong</label></div>
-  <div class="q"><span class="l">Would you want this in a playlist with the reference?</span>
-    <label class="r"><input type="radio" name="a-S2-5" value="0">0 · No</label><label class="r"><input type="radio" name="a-S2-5" value="1">1 · Maybe</label><label class="r"><input type="radio" name="a-S2-5" value="2">2 · Yes</label><label class="r"><input type="radio" name="a-S2-5" value="3">3 · Definitely</label></div>
-  <div class="q"><span class="l">What sounds related, if anything? (optional)</span><input type="text" name="w-S2-5" placeholder="e.g. same guitar feel, similar drums, the vocal rhythm…"></div>
+<div class="cmp" data-id="S2-5">
+  <h3>Set 2 · Comparison <span class="num">5</span> of 6</h3>
+  <div class="pair">
+    <div><div class="lab ref">Reference</div><iframe class="sp" src="https://open.spotify.com/embed/track/18PSaTJMLkFNWnW0NWdOAW?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+    <div><div class="lab">Candidate</div><iframe class="sp" src="https://open.spotify.com/embed/track/6BnciRM9jyEP9cEjvoN5eI?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+  </div>
+  <div class="q"><span class="l">1 · How similar are the tunes you could hum?</span><label class="r"><input type="radio" name="m-S2-5" value="0">0 · None</label><label class="r"><input type="radio" name="m-S2-5" value="1">1 · Faint</label><label class="r"><input type="radio" name="m-S2-5" value="2">2 · Clear</label><label class="r"><input type="radio" name="m-S2-5" value="3">3 · Strong</label><label class="r"><input type="radio" name="m-S2-5" value="x">Can't tell</label></div>
+  <div class="q"><span class="l">2 · Overall musical connection — groove, instruments, texture, feel</span><label class="r"><input type="radio" name="c-S2-5" value="0">0 · None</label><label class="r"><input type="radio" name="c-S2-5" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S2-5" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S2-5" value="3">3 · Strong</label></div>
+  <div class="q"><span class="l">3 · Would you put it in a playlist next to the reference?</span><label class="r"><input type="radio" name="f-S2-5" value="0">0 · No</label><label class="r"><input type="radio" name="f-S2-5" value="1">1 · Maybe</label><label class="r"><input type="radio" name="f-S2-5" value="2">2 · Yes</label><label class="r"><input type="radio" name="f-S2-5" value="3">3 · Definitely</label></div>
+  <div class="q"><span class="l">Optional · What did you hear that most influenced your melody score?</span><input type="text" name="w-S2-5" placeholder="a phrase, the chorus tune, the beat, the guitar…"></div>
 </div>
-
+<div class="cmp" data-id="S2-6">
+  <h3>Set 2 · Comparison <span class="num">6</span> of 6</h3>
+  <div class="pair">
+    <div><div class="lab ref">Reference</div><iframe class="sp" src="https://open.spotify.com/embed/track/18PSaTJMLkFNWnW0NWdOAW?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+    <div><div class="lab">Candidate</div><iframe class="sp" src="https://open.spotify.com/embed/track/5BCXGO9A5Tumq2t4uDWfjG?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+  </div>
+  <div class="q"><span class="l">1 · How similar are the tunes you could hum?</span><label class="r"><input type="radio" name="m-S2-6" value="0">0 · None</label><label class="r"><input type="radio" name="m-S2-6" value="1">1 · Faint</label><label class="r"><input type="radio" name="m-S2-6" value="2">2 · Clear</label><label class="r"><input type="radio" name="m-S2-6" value="3">3 · Strong</label><label class="r"><input type="radio" name="m-S2-6" value="x">Can't tell</label></div>
+  <div class="q"><span class="l">2 · Overall musical connection — groove, instruments, texture, feel</span><label class="r"><input type="radio" name="c-S2-6" value="0">0 · None</label><label class="r"><input type="radio" name="c-S2-6" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S2-6" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S2-6" value="3">3 · Strong</label></div>
+  <div class="q"><span class="l">3 · Would you put it in a playlist next to the reference?</span><label class="r"><input type="radio" name="f-S2-6" value="0">0 · No</label><label class="r"><input type="radio" name="f-S2-6" value="1">1 · Maybe</label><label class="r"><input type="radio" name="f-S2-6" value="2">2 · Yes</label><label class="r"><input type="radio" name="f-S2-6" value="3">3 · Definitely</label></div>
+  <div class="q"><span class="l">Optional · What did you hear that most influenced your melody score?</span><input type="text" name="w-S2-6" placeholder="a phrase, the chorus tune, the beat, the guitar…"></div>
+</div>
+</div>
+<div class="setq">
+  <h3>End of Set 2</h3>
+  <div class="q"><span class="l">Which candidate had the closest melody to the reference?</span>
+    <span id="set-2-picks"><label class="r" data-pick="S2-1"><input type="radio" name="p-2" value="S2-1">Comparison <span class="num">1</span></label><label class="r" data-pick="S2-2"><input type="radio" name="p-2" value="S2-2">Comparison <span class="num">2</span></label><label class="r" data-pick="S2-3"><input type="radio" name="p-2" value="S2-3">Comparison <span class="num">3</span></label><label class="r" data-pick="S2-4"><input type="radio" name="p-2" value="S2-4">Comparison <span class="num">4</span></label><label class="r" data-pick="S2-5"><input type="radio" name="p-2" value="S2-5">Comparison <span class="num">5</span></label><label class="r" data-pick="S2-6"><input type="radio" name="p-2" value="S2-6">Comparison <span class="num">6</span></label></span>
+    <label class="r"><input type="radio" name="p-2" value="tie">Tie</label>
+    <label class="r"><input type="radio" name="p-2" value="none">None</label>
+  </div>
+</div>
+</section>
+<section data-set="3">
 <h2>Set 3</h2>
-<div class="anchor"><div class="tag">Reference song</div><div class="title">Blinding Lights</div><div class="by">The Weeknd</div><iframe class="sp" src="https://open.spotify.com/embed/track/0VjIjW4GlUZAMYd2vXMi3b?theme=0" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe><div class="alt"><a href="https://music.youtube.com/search?q=Blinding%20Lights%20The%20Weeknd" target="_blank" rel="noopener">Open on YouTube Music ↗</a></div></div>
+<p class="lead">6 comparisons. The reference is the same song in every one.</p>
+<div id="set-3-items">
 
-<div class="item" data-id="S3-1">
-  <div class="title">Play Your Part</div><div class="by">French Horn Rebellion</div>
-  
-  <iframe class="sp" src="https://open.spotify.com/embed/track/0ji3ixUGH6gSdwuaAWCboc?theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe>
-  <div class="alt"><a href="https://music.youtube.com/search?q=Play%20Your%20Part%20French%20Horn%20Rebellion" target="_blank" rel="noopener">YouTube Music ↗</a></div>
-  <div class="q"><span class="l">Musical connection to the reference</span>
-    <label class="r"><input type="radio" name="c-S3-1" value="0">0 · None</label><label class="r"><input type="radio" name="c-S3-1" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S3-1" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S3-1" value="3">3 · Strong</label></div>
-  <div class="q"><span class="l">Would you want this in a playlist with the reference?</span>
-    <label class="r"><input type="radio" name="a-S3-1" value="0">0 · No</label><label class="r"><input type="radio" name="a-S3-1" value="1">1 · Maybe</label><label class="r"><input type="radio" name="a-S3-1" value="2">2 · Yes</label><label class="r"><input type="radio" name="a-S3-1" value="3">3 · Definitely</label></div>
-  <div class="q"><span class="l">What sounds related, if anything? (optional)</span><input type="text" name="w-S3-1" placeholder="e.g. same guitar feel, similar drums, the vocal rhythm…"></div>
+<div class="cmp" data-id="S3-1">
+  <h3>Set 3 · Comparison <span class="num">1</span> of 6</h3>
+  <div class="pair">
+    <div><div class="lab ref">Reference</div><iframe class="sp" src="https://open.spotify.com/embed/track/0VjIjW4GlUZAMYd2vXMi3b?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+    <div><div class="lab">Candidate</div><iframe class="sp" src="https://open.spotify.com/embed/track/369jIZuoHlOHr3C80QvaW3?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+  </div>
+  <div class="q"><span class="l">1 · How similar are the tunes you could hum?</span><label class="r"><input type="radio" name="m-S3-1" value="0">0 · None</label><label class="r"><input type="radio" name="m-S3-1" value="1">1 · Faint</label><label class="r"><input type="radio" name="m-S3-1" value="2">2 · Clear</label><label class="r"><input type="radio" name="m-S3-1" value="3">3 · Strong</label><label class="r"><input type="radio" name="m-S3-1" value="x">Can't tell</label></div>
+  <div class="q"><span class="l">2 · Overall musical connection — groove, instruments, texture, feel</span><label class="r"><input type="radio" name="c-S3-1" value="0">0 · None</label><label class="r"><input type="radio" name="c-S3-1" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S3-1" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S3-1" value="3">3 · Strong</label></div>
+  <div class="q"><span class="l">3 · Would you put it in a playlist next to the reference?</span><label class="r"><input type="radio" name="f-S3-1" value="0">0 · No</label><label class="r"><input type="radio" name="f-S3-1" value="1">1 · Maybe</label><label class="r"><input type="radio" name="f-S3-1" value="2">2 · Yes</label><label class="r"><input type="radio" name="f-S3-1" value="3">3 · Definitely</label></div>
+  <div class="q"><span class="l">Optional · What did you hear that most influenced your melody score?</span><input type="text" name="w-S3-1" placeholder="a phrase, the chorus tune, the beat, the guitar…"></div>
 </div>
-<div class="item" data-id="S3-2">
-  <div class="title">American Dreamer</div><div class="by">Kyd the Band</div>
-  
-  <iframe class="sp" src="https://open.spotify.com/embed/track/0UfYmrq68ojmGGhBdLMG4M?theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe>
-  <div class="alt"><a href="https://music.youtube.com/search?q=American%20Dreamer%20Kyd%20the%20Band" target="_blank" rel="noopener">YouTube Music ↗</a></div>
-  <div class="q"><span class="l">Musical connection to the reference</span>
-    <label class="r"><input type="radio" name="c-S3-2" value="0">0 · None</label><label class="r"><input type="radio" name="c-S3-2" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S3-2" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S3-2" value="3">3 · Strong</label></div>
-  <div class="q"><span class="l">Would you want this in a playlist with the reference?</span>
-    <label class="r"><input type="radio" name="a-S3-2" value="0">0 · No</label><label class="r"><input type="radio" name="a-S3-2" value="1">1 · Maybe</label><label class="r"><input type="radio" name="a-S3-2" value="2">2 · Yes</label><label class="r"><input type="radio" name="a-S3-2" value="3">3 · Definitely</label></div>
-  <div class="q"><span class="l">What sounds related, if anything? (optional)</span><input type="text" name="w-S3-2" placeholder="e.g. same guitar feel, similar drums, the vocal rhythm…"></div>
+<div class="cmp" data-id="S3-2">
+  <h3>Set 3 · Comparison <span class="num">2</span> of 6</h3>
+  <div class="pair">
+    <div><div class="lab ref">Reference</div><iframe class="sp" src="https://open.spotify.com/embed/track/0VjIjW4GlUZAMYd2vXMi3b?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+    <div><div class="lab">Candidate</div><iframe class="sp" src="https://open.spotify.com/embed/track/3AzjcOeAmA57TIOr9zF1ZW?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+  </div>
+  <div class="q"><span class="l">1 · How similar are the tunes you could hum?</span><label class="r"><input type="radio" name="m-S3-2" value="0">0 · None</label><label class="r"><input type="radio" name="m-S3-2" value="1">1 · Faint</label><label class="r"><input type="radio" name="m-S3-2" value="2">2 · Clear</label><label class="r"><input type="radio" name="m-S3-2" value="3">3 · Strong</label><label class="r"><input type="radio" name="m-S3-2" value="x">Can't tell</label></div>
+  <div class="q"><span class="l">2 · Overall musical connection — groove, instruments, texture, feel</span><label class="r"><input type="radio" name="c-S3-2" value="0">0 · None</label><label class="r"><input type="radio" name="c-S3-2" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S3-2" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S3-2" value="3">3 · Strong</label></div>
+  <div class="q"><span class="l">3 · Would you put it in a playlist next to the reference?</span><label class="r"><input type="radio" name="f-S3-2" value="0">0 · No</label><label class="r"><input type="radio" name="f-S3-2" value="1">1 · Maybe</label><label class="r"><input type="radio" name="f-S3-2" value="2">2 · Yes</label><label class="r"><input type="radio" name="f-S3-2" value="3">3 · Definitely</label></div>
+  <div class="q"><span class="l">Optional · What did you hear that most influenced your melody score?</span><input type="text" name="w-S3-2" placeholder="a phrase, the chorus tune, the beat, the guitar…"></div>
 </div>
-<div class="item" data-id="S3-3">
-  <div class="title">Defeated</div><div class="by">Bad Suns</div>
-  
-  <iframe class="sp" src="https://open.spotify.com/embed/track/369jIZuoHlOHr3C80QvaW3?theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe>
-  <div class="alt"><a href="https://music.youtube.com/search?q=Defeated%20Bad%20Suns" target="_blank" rel="noopener">YouTube Music ↗</a></div>
-  <div class="q"><span class="l">Musical connection to the reference</span>
-    <label class="r"><input type="radio" name="c-S3-3" value="0">0 · None</label><label class="r"><input type="radio" name="c-S3-3" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S3-3" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S3-3" value="3">3 · Strong</label></div>
-  <div class="q"><span class="l">Would you want this in a playlist with the reference?</span>
-    <label class="r"><input type="radio" name="a-S3-3" value="0">0 · No</label><label class="r"><input type="radio" name="a-S3-3" value="1">1 · Maybe</label><label class="r"><input type="radio" name="a-S3-3" value="2">2 · Yes</label><label class="r"><input type="radio" name="a-S3-3" value="3">3 · Definitely</label></div>
-  <div class="q"><span class="l">What sounds related, if anything? (optional)</span><input type="text" name="w-S3-3" placeholder="e.g. same guitar feel, similar drums, the vocal rhythm…"></div>
+<div class="cmp" data-id="S3-3">
+  <h3>Set 3 · Comparison <span class="num">3</span> of 6</h3>
+  <div class="pair">
+    <div><div class="lab ref">Reference</div><iframe class="sp" src="https://open.spotify.com/embed/track/0VjIjW4GlUZAMYd2vXMi3b?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+    <div><div class="lab">Candidate</div><iframe class="sp" src="https://open.spotify.com/embed/track/0UfYmrq68ojmGGhBdLMG4M?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+  </div>
+  <div class="q"><span class="l">1 · How similar are the tunes you could hum?</span><label class="r"><input type="radio" name="m-S3-3" value="0">0 · None</label><label class="r"><input type="radio" name="m-S3-3" value="1">1 · Faint</label><label class="r"><input type="radio" name="m-S3-3" value="2">2 · Clear</label><label class="r"><input type="radio" name="m-S3-3" value="3">3 · Strong</label><label class="r"><input type="radio" name="m-S3-3" value="x">Can't tell</label></div>
+  <div class="q"><span class="l">2 · Overall musical connection — groove, instruments, texture, feel</span><label class="r"><input type="radio" name="c-S3-3" value="0">0 · None</label><label class="r"><input type="radio" name="c-S3-3" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S3-3" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S3-3" value="3">3 · Strong</label></div>
+  <div class="q"><span class="l">3 · Would you put it in a playlist next to the reference?</span><label class="r"><input type="radio" name="f-S3-3" value="0">0 · No</label><label class="r"><input type="radio" name="f-S3-3" value="1">1 · Maybe</label><label class="r"><input type="radio" name="f-S3-3" value="2">2 · Yes</label><label class="r"><input type="radio" name="f-S3-3" value="3">3 · Definitely</label></div>
+  <div class="q"><span class="l">Optional · What did you hear that most influenced your melody score?</span><input type="text" name="w-S3-3" placeholder="a phrase, the chorus tune, the beat, the guitar…"></div>
 </div>
-<div class="item" data-id="S3-4">
-  <div class="title">Machine</div><div class="by">GRMLN</div>
-  
-  <iframe class="sp" src="https://open.spotify.com/embed/track/6366YrlMuNVNvGxP2ZGC7x?theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe>
-  <div class="alt"><a href="https://music.youtube.com/search?q=Machine%20GRMLN" target="_blank" rel="noopener">YouTube Music ↗</a></div>
-  <div class="q"><span class="l">Musical connection to the reference</span>
-    <label class="r"><input type="radio" name="c-S3-4" value="0">0 · None</label><label class="r"><input type="radio" name="c-S3-4" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S3-4" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S3-4" value="3">3 · Strong</label></div>
-  <div class="q"><span class="l">Would you want this in a playlist with the reference?</span>
-    <label class="r"><input type="radio" name="a-S3-4" value="0">0 · No</label><label class="r"><input type="radio" name="a-S3-4" value="1">1 · Maybe</label><label class="r"><input type="radio" name="a-S3-4" value="2">2 · Yes</label><label class="r"><input type="radio" name="a-S3-4" value="3">3 · Definitely</label></div>
-  <div class="q"><span class="l">What sounds related, if anything? (optional)</span><input type="text" name="w-S3-4" placeholder="e.g. same guitar feel, similar drums, the vocal rhythm…"></div>
+<div class="cmp" data-id="S3-4">
+  <h3>Set 3 · Comparison <span class="num">4</span> of 6</h3>
+  <div class="pair">
+    <div><div class="lab ref">Reference</div><iframe class="sp" src="https://open.spotify.com/embed/track/0VjIjW4GlUZAMYd2vXMi3b?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+    <div><div class="lab">Candidate</div><iframe class="sp" src="https://open.spotify.com/embed/track/6366YrlMuNVNvGxP2ZGC7x?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+  </div>
+  <div class="q"><span class="l">1 · How similar are the tunes you could hum?</span><label class="r"><input type="radio" name="m-S3-4" value="0">0 · None</label><label class="r"><input type="radio" name="m-S3-4" value="1">1 · Faint</label><label class="r"><input type="radio" name="m-S3-4" value="2">2 · Clear</label><label class="r"><input type="radio" name="m-S3-4" value="3">3 · Strong</label><label class="r"><input type="radio" name="m-S3-4" value="x">Can't tell</label></div>
+  <div class="q"><span class="l">2 · Overall musical connection — groove, instruments, texture, feel</span><label class="r"><input type="radio" name="c-S3-4" value="0">0 · None</label><label class="r"><input type="radio" name="c-S3-4" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S3-4" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S3-4" value="3">3 · Strong</label></div>
+  <div class="q"><span class="l">3 · Would you put it in a playlist next to the reference?</span><label class="r"><input type="radio" name="f-S3-4" value="0">0 · No</label><label class="r"><input type="radio" name="f-S3-4" value="1">1 · Maybe</label><label class="r"><input type="radio" name="f-S3-4" value="2">2 · Yes</label><label class="r"><input type="radio" name="f-S3-4" value="3">3 · Definitely</label></div>
+  <div class="q"><span class="l">Optional · What did you hear that most influenced your melody score?</span><input type="text" name="w-S3-4" placeholder="a phrase, the chorus tune, the beat, the guitar…"></div>
 </div>
-<div class="item" data-id="S3-5">
-  <div class="title">Just A Kid</div><div class="by">Sara Bareilles</div>
-  
-  <iframe class="sp" src="https://open.spotify.com/embed/track/5vcqxDn2p49rvIeTgRWZwJ?theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe>
-  <div class="alt"><a href="https://music.youtube.com/search?q=Just%20A%20Kid%20Sara%20Bareilles" target="_blank" rel="noopener">YouTube Music ↗</a></div>
-  <div class="q"><span class="l">Musical connection to the reference</span>
-    <label class="r"><input type="radio" name="c-S3-5" value="0">0 · None</label><label class="r"><input type="radio" name="c-S3-5" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S3-5" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S3-5" value="3">3 · Strong</label></div>
-  <div class="q"><span class="l">Would you want this in a playlist with the reference?</span>
-    <label class="r"><input type="radio" name="a-S3-5" value="0">0 · No</label><label class="r"><input type="radio" name="a-S3-5" value="1">1 · Maybe</label><label class="r"><input type="radio" name="a-S3-5" value="2">2 · Yes</label><label class="r"><input type="radio" name="a-S3-5" value="3">3 · Definitely</label></div>
-  <div class="q"><span class="l">What sounds related, if anything? (optional)</span><input type="text" name="w-S3-5" placeholder="e.g. same guitar feel, similar drums, the vocal rhythm…"></div>
+<div class="cmp" data-id="S3-5">
+  <h3>Set 3 · Comparison <span class="num">5</span> of 6</h3>
+  <div class="pair">
+    <div><div class="lab ref">Reference</div><iframe class="sp" src="https://open.spotify.com/embed/track/0VjIjW4GlUZAMYd2vXMi3b?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+    <div><div class="lab">Candidate</div><iframe class="sp" src="https://open.spotify.com/embed/track/0ji3ixUGH6gSdwuaAWCboc?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+  </div>
+  <div class="q"><span class="l">1 · How similar are the tunes you could hum?</span><label class="r"><input type="radio" name="m-S3-5" value="0">0 · None</label><label class="r"><input type="radio" name="m-S3-5" value="1">1 · Faint</label><label class="r"><input type="radio" name="m-S3-5" value="2">2 · Clear</label><label class="r"><input type="radio" name="m-S3-5" value="3">3 · Strong</label><label class="r"><input type="radio" name="m-S3-5" value="x">Can't tell</label></div>
+  <div class="q"><span class="l">2 · Overall musical connection — groove, instruments, texture, feel</span><label class="r"><input type="radio" name="c-S3-5" value="0">0 · None</label><label class="r"><input type="radio" name="c-S3-5" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S3-5" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S3-5" value="3">3 · Strong</label></div>
+  <div class="q"><span class="l">3 · Would you put it in a playlist next to the reference?</span><label class="r"><input type="radio" name="f-S3-5" value="0">0 · No</label><label class="r"><input type="radio" name="f-S3-5" value="1">1 · Maybe</label><label class="r"><input type="radio" name="f-S3-5" value="2">2 · Yes</label><label class="r"><input type="radio" name="f-S3-5" value="3">3 · Definitely</label></div>
+  <div class="q"><span class="l">Optional · What did you hear that most influenced your melody score?</span><input type="text" name="w-S3-5" placeholder="a phrase, the chorus tune, the beat, the guitar…"></div>
 </div>
-
-
-<h2>Send your answers</h2>
-<p class="lead">Tap <b>Copy results</b> and paste them to Andrew, or use the email button if it appears.</p>
+<div class="cmp" data-id="S3-6">
+  <h3>Set 3 · Comparison <span class="num">6</span> of 6</h3>
+  <div class="pair">
+    <div><div class="lab ref">Reference</div><iframe class="sp" src="https://open.spotify.com/embed/track/0VjIjW4GlUZAMYd2vXMi3b?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+    <div><div class="lab">Candidate</div><iframe class="sp" src="https://open.spotify.com/embed/track/5vcqxDn2p49rvIeTgRWZwJ?theme=0" height="80" width="100%" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify player"></iframe></div>
+  </div>
+  <div class="q"><span class="l">1 · How similar are the tunes you could hum?</span><label class="r"><input type="radio" name="m-S3-6" value="0">0 · None</label><label class="r"><input type="radio" name="m-S3-6" value="1">1 · Faint</label><label class="r"><input type="radio" name="m-S3-6" value="2">2 · Clear</label><label class="r"><input type="radio" name="m-S3-6" value="3">3 · Strong</label><label class="r"><input type="radio" name="m-S3-6" value="x">Can't tell</label></div>
+  <div class="q"><span class="l">2 · Overall musical connection — groove, instruments, texture, feel</span><label class="r"><input type="radio" name="c-S3-6" value="0">0 · None</label><label class="r"><input type="radio" name="c-S3-6" value="1">1 · Faint</label><label class="r"><input type="radio" name="c-S3-6" value="2">2 · Clear</label><label class="r"><input type="radio" name="c-S3-6" value="3">3 · Strong</label></div>
+  <div class="q"><span class="l">3 · Would you put it in a playlist next to the reference?</span><label class="r"><input type="radio" name="f-S3-6" value="0">0 · No</label><label class="r"><input type="radio" name="f-S3-6" value="1">1 · Maybe</label><label class="r"><input type="radio" name="f-S3-6" value="2">2 · Yes</label><label class="r"><input type="radio" name="f-S3-6" value="3">3 · Definitely</label></div>
+  <div class="q"><span class="l">Optional · What did you hear that most influenced your melody score?</span><input type="text" name="w-S3-6" placeholder="a phrase, the chorus tune, the beat, the guitar…"></div>
+</div>
+</div>
+<div class="setq">
+  <h3>End of Set 3</h3>
+  <div class="q"><span class="l">Which candidate had the closest melody to the reference?</span>
+    <span id="set-3-picks"><label class="r" data-pick="S3-1"><input type="radio" name="p-3" value="S3-1">Comparison <span class="num">1</span></label><label class="r" data-pick="S3-2"><input type="radio" name="p-3" value="S3-2">Comparison <span class="num">2</span></label><label class="r" data-pick="S3-3"><input type="radio" name="p-3" value="S3-3">Comparison <span class="num">3</span></label><label class="r" data-pick="S3-4"><input type="radio" name="p-3" value="S3-4">Comparison <span class="num">4</span></label><label class="r" data-pick="S3-5"><input type="radio" name="p-3" value="S3-5">Comparison <span class="num">5</span></label><label class="r" data-pick="S3-6"><input type="radio" name="p-3" value="S3-6">Comparison <span class="num">6</span></label></span>
+    <label class="r"><input type="radio" name="p-3" value="tie">Tie</label>
+    <label class="r"><input type="radio" name="p-3" value="none">None</label>
+  </div>
+</div>
+</section>
+<h2>Submit</h2>
+<p class="lead">Your answers are sent to the study directly. If that fails, a Copy button appears.</p>
+<div class="thanks" id="thanks"><b>Thank you.</b> Your answers are in. You can close this page.</div>
 <textarea class="out" id="out" readonly></textarea>
-
-<div class="bar"><div class="barin">
-  <span class="prog" id="prog"></span>
-  <button class="ghost" id="show">Show results</button>
-  <button id="copy">Copy results</button>
-  <a class="btn" id="mail" style="display:none">Email results</a>
-</div></div>
-<div class="toast" id="toast">Copied</div>
-
+<div class="bar"><div class="barin"><span class="prog" id="prog"></span><button class="ghost" id="copy" style="display:none">Copy results</button><button id="submit">Submit</button></div></div>
+<div class="toast" id="toast"></div>
 <script>
-const KEY='resonance.listen.2026-12-13';
-const ids=["S1-1","S1-2","S1-3","S1-4","S1-5","S2-1","S2-2","S2-3","S2-4","S2-5","S3-1","S3-2","S3-3","S3-4","S3-5"];
+const TEST='2026-12-13', KEY='resonance.study.'+TEST;
+const SETS=[{"n":1,"ids":["S1-1","S1-2","S1-3","S1-4","S1-5","S1-6"]},{"n":2,"ids":["S2-1","S2-2","S2-3","S2-4","S2-5","S2-6"]},{"n":3,"ids":["S3-1","S3-2","S3-3","S3-4","S3-5","S3-6"]}];
 let st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
+// Per-listener session + order. Seeded by the session id so a reload keeps the same order.
+if(!st.sessionId){st.sessionId=Math.random().toString(36).slice(2,10);save()}
+function rng(seed){let h=2166136261;for(const c of seed){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return()=>{h+=0x6D2B79F5;let t=Math.imul(h^(h>>>15),1|h);t^=t+Math.imul(t^(t>>>7),61|t);return((t^(t>>>14))>>>0)/4294967296}}
+st.order={};
+for(const s of SETS){const ids=[...s.ids];const r=rng(st.sessionId+':'+s.n);for(let i=ids.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[ids[i],ids[j]]=[ids[j],ids[i]]}
+  st.order[s.n]=ids;const host=document.getElementById('set-'+s.n+'-items');const picks=document.getElementById('set-'+s.n+'-picks');
+  ids.forEach((id,i)=>{const el=host.querySelector('[data-id="'+id+'"]');el.querySelector('.num').textContent=i+1;host.appendChild(el);const p=picks.querySelector('[data-pick="'+id+'"]');p.querySelector('.num').textContent=i+1;picks.appendChild(p)})}
+save();
 const who=document.getElementById('who');who.value=st.who||'';who.addEventListener('input',()=>{st.who=who.value;save()});
 for(const el of document.querySelectorAll('[name]')){const k=el.name;if(el.type==='radio'){if(st[k]===el.value)el.checked=true;el.addEventListener('change',()=>{st[k]=el.value;save();prog()})}else{if(k in st)el.value=st[k];el.addEventListener('input',()=>{st[k]=el.value;save()})}}
-function prog(){let n=0;for(const id of ids){const d=st['c-'+id]!=null&&st['a-'+id]!=null;document.querySelector('[data-id="'+id+'"]').classList.toggle('done',d);if(d)n++}document.getElementById('prog').textContent=n+' of '+ids.length+' rated'}
+const ALL=SETS.flatMap(s=>s.ids);
+function prog(){let n=0;for(const id of ALL){const d=['m','c','f'].every(q=>st[q+'-'+id]!=null);document.querySelector('[data-id="'+id+'"]').classList.toggle('done',d);if(d)n++}document.getElementById('prog').textContent=n+' of '+ALL.length+' rated'}
 prog();
-function payload(){const r={};for(const id of ids){r[id]={connection:st['c-'+id]??null,appeal:st['a-'+id]??null,related:st['w-'+id]||''}}return {test:'2026-12-13',listener:st.who||'',submitted:new Date().toISOString(),ratings:r}}
-function text(){return JSON.stringify(payload())}
-document.getElementById('show').onclick=()=>{const o=document.getElementById('out');o.value=text();o.style.display='block';o.scrollIntoView({behavior:'smooth',block:'center'})};
-document.getElementById('copy').onclick=async()=>{const t=text();try{await navigator.clipboard.writeText(t)}catch{const o=document.getElementById('out');o.value=t;o.style.display='block';o.select()}const el=document.getElementById('toast');el.classList.add('show');setTimeout(()=>el.classList.remove('show'),1500)};
-// Recipient comes from ?to= so no address is stored in the page or repo.
-const to=new URLSearchParams(location.search).get('to');
-if(to){const m=document.getElementById('mail');m.style.display='inline-block';m.onclick=()=>{m.href='mailto:'+encodeURIComponent(to)+'?subject='+encodeURIComponent('Resonance listening test — '+(st.who||'results'))+'&body='+encodeURIComponent(text())}}
+function payload(){const ratings={};for(const id of ALL)ratings[id]={melody:st['m-'+id]??null,connection:st['c-'+id]??null,fit:st['f-'+id]??null,influence:st['w-'+id]||''};
+  const setPicks={};for(const s of SETS)setPicks[s.n]=st['p-'+s.n]??null;
+  return{test:TEST,listener:st.who||'',sessionId:st.sessionId,order:st.order,ratings,setPicks,submittedAt:new Date().toISOString()}}
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1800)}
+const btn=document.getElementById('submit'),copy=document.getElementById('copy');
+btn.onclick=async()=>{const rated=ALL.filter(id=>st['m-'+id]!=null).length;if(rated<ALL.length&&!st.confirmPartial){st.confirmPartial=1;save();toast('Only '+rated+' of '+ALL.length+' rated — tap Submit again to send anyway');return}
+  btn.disabled=true;btn.textContent='Sending…';
+  try{const r=await fetch('/api/ratings',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(payload())});const j=await r.json().catch(()=>({}));if(!r.ok||!j.ok)throw new Error(j.error||('HTTP '+r.status));
+    st.submitted=j.id;save();document.getElementById('thanks').style.display='block';document.getElementById('thanks').scrollIntoView({behavior:'smooth'});btn.textContent='Submitted';toast('Sent — thank you')}
+  catch(e){btn.disabled=false;btn.textContent='Retry submit';copy.style.display='inline-block';toast('Could not send ('+e.message+'). Use Copy results.')}};
+copy.onclick=async()=>{const t=JSON.stringify(payload());try{await navigator.clipboard.writeText(t);toast('Copied — paste it to Andrew')}catch{const o=document.getElementById('out');o.value=t;o.style.display='block';o.select()}};
+if(st.submitted){btn.textContent='Submitted';btn.disabled=true;document.getElementById('thanks').style.display='block'}
 </script></body></html>

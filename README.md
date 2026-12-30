@@ -83,7 +83,7 @@ reorders live on the client; no refetch.
 | Motion | CSS keyframes + Web Animations API — no animation library |
 | Hosting | Vercel free tier |
 
-Total runtime dependencies: **zero.** The only `devDependency` is Vite.
+The browser bundle has **zero runtime dependencies**; the only `devDependency` is Vite. The serverless side has one: `@vercel/blob`, used solely by the listening-study endpoint (`api/ratings.js`).
 
 ---
 

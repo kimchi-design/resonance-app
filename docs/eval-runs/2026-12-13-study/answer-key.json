@@ -1,0 +1,300 @@
+{
+  "test": "2026-12-13",
+  "runs": [
+    "2026-12-13-musicatlas"
+  ],
+  "generated": "2026-12-30T23:43:46.480Z",
+  "note": "PRIVATE. Candidate numbering here is the canonical (ballot) order; the live page shuffles per listener and reports its order in each submission.",
+  "sets": [
+    {
+      "set": 1,
+      "anchor": {
+        "id": "A-01",
+        "title": "With You",
+        "artist": "Chris Brown",
+        "spotifyId": "5Lgcn7u07bHuqbOtXkN62u"
+      },
+      "items": [
+        {
+          "id": "S1-1",
+          "title": "Let Me Love You",
+          "artist": "Mario",
+          "spotifyId": "5WphWTUIfRe7x8NZss79cY",
+          "control": false,
+          "benchmark": null,
+          "providers": [
+            {
+              "prov": "musicatlas",
+              "rank": 3
+            }
+          ],
+          "flags": []
+        },
+        {
+          "id": "S1-2",
+          "title": "Go On Girl",
+          "artist": "Ne-Yo",
+          "spotifyId": "3QE7ObGjkt1kYnhLvZPRUy",
+          "control": true,
+          "benchmark": "retrieved-by-provider",
+          "providers": [
+            {
+              "prov": "musicatlas",
+              "rank": 5
+            }
+          ],
+          "flags": []
+        },
+        {
+          "id": "S1-3",
+          "title": "Down On Love",
+          "artist": "Kelly Rowland",
+          "spotifyId": "45HnJ4yAtSS8pup5w4sDGg",
+          "control": false,
+          "benchmark": null,
+          "providers": [
+            {
+              "prov": "musicatlas",
+              "rank": 2
+            }
+          ],
+          "flags": []
+        },
+        {
+          "id": "S1-4",
+          "title": "Tears in the Ocean",
+          "artist": "Jay Sean",
+          "spotifyId": "2toi2bDuwE2RkId1h0ZzTo",
+          "control": false,
+          "benchmark": null,
+          "providers": [
+            {
+              "prov": "musicatlas",
+              "rank": 4
+            }
+          ],
+          "flags": []
+        },
+        {
+          "id": "S1-5",
+          "title": "Tattoo",
+          "artist": "Jordin Sparks",
+          "spotifyId": "3Ui2jdyxbZQrZohfM0NOgG",
+          "control": true,
+          "benchmark": "added",
+          "providers": [],
+          "flags": []
+        },
+        {
+          "id": "S1-6",
+          "title": "War Album Version",
+          "artist": "Jay Sean",
+          "spotifyId": null,
+          "control": false,
+          "benchmark": null,
+          "providers": [
+            {
+              "prov": "musicatlas",
+              "rank": 1
+            }
+          ],
+          "flags": [
+            "alternate version?"
+          ]
+        }
+      ]
+    },
+    {
+      "set": 2,
+      "anchor": {
+        "id": "A-02",
+        "title": "Find Your Love",
+        "artist": "Drake",
+        "spotifyId": "18PSaTJMLkFNWnW0NWdOAW"
+      },
+      "items": [
+        {
+          "id": "S2-1",
+          "title": "I Am The Party",
+          "artist": "USHER",
+          "spotifyId": "1V4M6wZyVXdxbVDFncQRSj",
+          "control": false,
+          "benchmark": null,
+          "providers": [
+            {
+              "prov": "musicatlas",
+              "rank": 1
+            }
+          ],
+          "flags": []
+        },
+        {
+          "id": "S2-2",
+          "title": "Heartless",
+          "artist": "Kanye West",
+          "spotifyId": "4EWCNWgDS8707fNSZ1oaA5",
+          "control": true,
+          "benchmark": "added",
+          "providers": [],
+          "flags": []
+        },
+        {
+          "id": "S2-3",
+          "title": "Dream Girl",
+          "artist": "Sean Paul",
+          "spotifyId": "2mhcjwH9pXT8yxWITcu4id",
+          "control": false,
+          "benchmark": null,
+          "providers": [
+            {
+              "prov": "musicatlas",
+              "rank": 3
+            }
+          ],
+          "flags": []
+        },
+        {
+          "id": "S2-4",
+          "title": "Arent You Excited",
+          "artist": "Matt Champion",
+          "spotifyId": "4Oj4qULxcXM9dM3BF9vj8r",
+          "control": false,
+          "benchmark": null,
+          "providers": [
+            {
+              "prov": "musicatlas",
+              "rank": 2
+            }
+          ],
+          "flags": []
+        },
+        {
+          "id": "S2-5",
+          "title": "moonchild",
+          "artist": "Rm",
+          "spotifyId": "6BnciRM9jyEP9cEjvoN5eI",
+          "control": false,
+          "benchmark": null,
+          "providers": [
+            {
+              "prov": "musicatlas",
+              "rank": 4
+            }
+          ],
+          "flags": []
+        },
+        {
+          "id": "S2-6",
+          "title": "Zzz",
+          "artist": "EDEN",
+          "spotifyId": "5BCXGO9A5Tumq2t4uDWfjG",
+          "control": false,
+          "benchmark": null,
+          "providers": [
+            {
+              "prov": "musicatlas",
+              "rank": 5
+            }
+          ],
+          "flags": []
+        }
+      ]
+    },
+    {
+      "set": 3,
+      "anchor": {
+        "id": "A-03",
+        "title": "Blinding Lights",
+        "artist": "The Weeknd",
+        "spotifyId": "0VjIjW4GlUZAMYd2vXMi3b"
+      },
+      "items": [
+        {
+          "id": "S3-1",
+          "title": "Defeated",
+          "artist": "Bad Suns",
+          "spotifyId": "369jIZuoHlOHr3C80QvaW3",
+          "control": false,
+          "benchmark": null,
+          "providers": [
+            {
+              "prov": "musicatlas",
+              "rank": 3
+            }
+          ],
+          "flags": []
+        },
+        {
+          "id": "S3-2",
+          "title": "Physical",
+          "artist": "Dua Lipa",
+          "spotifyId": "3AzjcOeAmA57TIOr9zF1ZW",
+          "control": true,
+          "benchmark": "added",
+          "providers": [],
+          "flags": []
+        },
+        {
+          "id": "S3-3",
+          "title": "American Dreamer",
+          "artist": "Kyd the Band",
+          "spotifyId": "0UfYmrq68ojmGGhBdLMG4M",
+          "control": false,
+          "benchmark": null,
+          "providers": [
+            {
+              "prov": "musicatlas",
+              "rank": 1
+            }
+          ],
+          "flags": []
+        },
+        {
+          "id": "S3-4",
+          "title": "Machine",
+          "artist": "GRMLN",
+          "spotifyId": "6366YrlMuNVNvGxP2ZGC7x",
+          "control": false,
+          "benchmark": null,
+          "providers": [
+            {
+              "prov": "musicatlas",
+              "rank": 4
+            }
+          ],
+          "flags": []
+        },
+        {
+          "id": "S3-5",
+          "title": "Play Your Part",
+          "artist": "French Horn Rebellion",
+          "spotifyId": "0ji3ixUGH6gSdwuaAWCboc",
+          "control": false,
+          "benchmark": null,
+          "providers": [
+            {
+              "prov": "musicatlas",
+              "rank": 5
+            }
+          ],
+          "flags": []
+        },
+        {
+          "id": "S3-6",
+          "title": "Just A Kid",
+          "artist": "Sara Bareilles",
+          "spotifyId": "5vcqxDn2p49rvIeTgRWZwJ",
+          "control": false,
+          "benchmark": null,
+          "providers": [
+            {
+              "prov": "musicatlas",
+              "rank": 2
+            }
+          ],
+          "flags": []
+        }
+      ]
+    }
+  ]
+}

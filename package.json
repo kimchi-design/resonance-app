@@ -2,13 +2,15 @@
   "name": "resonance-app",
   "private": true,
   "version": "0.0.1",
-  "license": "UNLICENSED",
   "type": "module",
   "description": "Resonance — music discovery web app. Vite + vanilla JS, deployed on Vercel.",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vercel/blob": "^1.1.1"
   },
   "devDependencies": {
     "vite": "^5.4.10"

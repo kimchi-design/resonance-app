@@ -150,6 +150,15 @@ A provider is worth expanding to new anchors if it reaches **≥ 3 of 5
 convincing** on at least two of the three anchors, with duplicate rate low
 enough not to dominate the list. Provisional; set before results are seen.
 
+### Live study (2026-12-30)
+Built by `tools/eval/study.mjs` from the 2026-12-13 MusicAtlas run: 18
+comparisons (provider top 5 per set + Andrew's four benchmarks as hidden
+controls; Go On Girl counts once, provider rank 5). Melody asked first with a
+"Can't tell" option, then connection and playlist fit, then per-set closest
+melody. Candidate order varies per listener; submissions store to Vercel
+Blob via `api/ratings.js`; `tools/eval/tally.mjs` aggregates. Private key,
+passage sheet, tally sheet and analysis plan: `docs/eval-runs/2026-12-13-study/`.
+
 ### Baseline
 Current live output (ReccoBeats, seed-only) for these anchors was verified
 2026-09-20: poor relevance in the tested configuration; no known positive
