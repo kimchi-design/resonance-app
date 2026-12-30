@@ -1,0 +1,46 @@
+{
+  "provider": "musicatlas",
+  "date": "2026-12-13",
+  "requests": 3,
+  "anchors": [
+    {
+      "id": "A-01",
+      "status": 200,
+      "latencyMs": 6250,
+      "results": 20,
+      "sourceResolved": {
+        "title": "With You",
+        "artist": "Chris Brown",
+        "inCatalog": true,
+        "suggestion": null
+      },
+      "error": null
+    },
+    {
+      "id": "A-02",
+      "status": 200,
+      "latencyMs": 4514,
+      "results": 20,
+      "sourceResolved": {
+        "title": "Find Your Love",
+        "artist": "Drake",
+        "inCatalog": true,
+        "suggestion": null
+      },
+      "error": null
+    },
+    {
+      "id": "A-03",
+      "status": 200,
+      "latencyMs": 5529,
+      "results": 20,
+      "sourceResolved": {
+        "title": "Blinding Lights",
+        "artist": "The Weeknd",
+        "inCatalog": true,
+        "suggestion": null
+      },
+      "error": null
+    }
+  ]
+}

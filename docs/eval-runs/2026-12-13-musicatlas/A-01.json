@@ -1,0 +1,556 @@
+{
+  "anchor": {
+    "id": "A-01",
+    "artist": "Chris Brown",
+    "title": "With You",
+    "spotifyId": "5Lgcn7u07bHuqbOtXkN62u",
+    "group": "A",
+    "note": "Reference group A: acoustic-guitar-driven pop/R&B, melodic singing, rhythmic production. Positives (not seeds): Ne-Yo — Go On Girl; Jordin Sparks — Tattoo."
+  },
+  "provider": "musicatlas",
+  "date": "2026-12-13",
+  "status": 200,
+  "latencyMs": 6250,
+  "sourceResolved": {
+    "title": "With You",
+    "artist": "Chris Brown",
+    "inCatalog": true,
+    "suggestion": null
+  },
+  "results": [
+    {
+      "rank": 1,
+      "title": "War Album Version",
+      "artist": "Jay Sean",
+      "spotifyId": null,
+      "deezerId": "5060112",
+      "appleId": null,
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 2,
+      "title": "Down On Love",
+      "artist": "Kelly Rowland",
+      "spotifyId": "45HnJ4yAtSS8pup5w4sDGg",
+      "deezerId": "67842055",
+      "appleId": "1443473159",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 3,
+      "title": "Let Me Love You",
+      "artist": "Mario",
+      "spotifyId": "5WphWTUIfRe7x8NZss79cY",
+      "deezerId": "597166",
+      "appleId": "257524515",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 4,
+      "title": "Tears in the Ocean",
+      "artist": "Jay Sean",
+      "spotifyId": "2toi2bDuwE2RkId1h0ZzTo",
+      "deezerId": "2323651345",
+      "appleId": null,
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 5,
+      "title": "Go On Girl",
+      "artist": "Ne-Yo",
+      "spotifyId": "3QE7ObGjkt1kYnhLvZPRUy",
+      "deezerId": "1102977",
+      "appleId": "1051949626",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 6,
+      "title": "Mad",
+      "artist": "Ne-Yo",
+      "spotifyId": "6Hn9Uc1mMNfqChXU3txNke",
+      "deezerId": "1761389637",
+      "appleId": "1051949629",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 7,
+      "title": "No Scrubs TLC Version",
+      "artist": "TLC",
+      "spotifyId": "1EjFv6fAhqcL8mAgd1H72R",
+      "deezerId": "2003658487",
+      "appleId": "1653040216",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 8,
+      "title": "I Need a Girl",
+      "artist": "Trey Songz",
+      "spotifyId": "2PUe9iZxLfLZ3uNnUGjcSf",
+      "deezerId": "4134356",
+      "appleId": "328449267",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 9,
+      "title": "Good Love",
+      "artist": "City Girls",
+      "spotifyId": "4v0vAEM9YNLNdGCBClrsVD",
+      "deezerId": "2501768061",
+      "appleId": null,
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 10,
+      "title": "Heard It All Before",
+      "artist": "Dinah Jane",
+      "spotifyId": "7rmL8dmUbJgwsaQzBu8ddF",
+      "deezerId": "2501451221",
+      "appleId": "1712207887",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 11,
+      "title": "Irreplaceable",
+      "artist": "Beyonce",
+      "spotifyId": "6RX5iL93VZ5fKmyvNXvF1r",
+      "deezerId": "13131048",
+      "appleId": "261707067",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 12,
+      "title": "Reminder",
+      "artist": "The Weeknd",
+      "spotifyId": "37F0uwRSrdzkBiuj0D5UHI",
+      "deezerId": "136889406",
+      "appleId": "1440870378",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 13,
+      "title": "Good Girl Gone Bad",
+      "artist": "Rihanna",
+      "spotifyId": "6g1B0hd6rlT3xP3mERUnz8",
+      "deezerId": "584133282",
+      "appleId": "1441154570",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 14,
+      "title": "Run Into My Arms",
+      "artist": "J Holiday",
+      "spotifyId": "4JwsayyQvln8RscclRU8Mz",
+      "deezerId": "3169417",
+      "appleId": "715849025",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 15,
+      "title": "Thanx 4 Nothin",
+      "artist": "Mariah Carey",
+      "spotifyId": "7qbyb4fYXKt7MTL1UC5How",
+      "deezerId": "1225539542",
+      "appleId": "1550209341",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 16,
+      "title": "Aaja We Mahiya",
+      "artist": "Imran Khan",
+      "spotifyId": "5MoJ3MVKGGf25LxrFoxDSK",
+      "deezerId": "102567484",
+      "appleId": "324549165",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 17,
+      "title": "Bye Bye",
+      "artist": "Mariah Carey",
+      "spotifyId": "7q587HLz90L2PFrhKZjIYa",
+      "deezerId": "1225539572",
+      "appleId": "1550209350",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 18,
+      "title": "One Word",
+      "artist": "Elliott Yamin",
+      "spotifyId": null,
+      "deezerId": "96549160",
+      "appleId": "970850513",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 19,
+      "title": "Angel",
+      "artist": "Leona Lewis",
+      "spotifyId": "3JEaf6tUL8AV3uc4ZJwm5L",
+      "deezerId": "2485002",
+      "appleId": "275871434",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 20,
+      "title": "Do U Wanna",
+      "artist": "Donell Jones",
+      "spotifyId": "2AWJyLujBXg9wvlVoRLdpT",
+      "deezerId": "13160996",
+      "appleId": "286588640",
+      "urls": null,
+      "language": null,
+      "score": null
+    }
+  ],
+  "raw": {
+    "success": true,
+    "matches": [
+      {
+        "artist": "Jay Sean",
+        "title": "War Album Version",
+        "map_path": "/map/jay-sean/war-album-version",
+        "artist_path": "/map/jay-sean",
+        "platform_ids": {
+          "deezer": "5060112"
+        },
+        "coverart_filename": "Jay Sean-464048.jpg",
+        "audio_path": "Jay Sean - War Album Version.mp3"
+      },
+      {
+        "artist": "Kelly Rowland",
+        "title": "Down On Love",
+        "map_path": "/map/kelly-rowland/down-on-love",
+        "artist_path": "/map/kelly-rowland",
+        "platform_ids": {
+          "deezer": "67842055",
+          "spotify": "45HnJ4yAtSS8pup5w4sDGg",
+          "youtube": "Uie9oUmvo0E",
+          "apple_music": "1443473159",
+          "qobuz": "9798582"
+        },
+        "coverart_filename": "Kelly Rowland-6642276.jpg",
+        "audio_path": "Kelly Rowland - Down On Love.mp3"
+      },
+      {
+        "artist": "Mario",
+        "title": "Let Me Love You",
+        "map_path": "/map/mario/let-me-love-you",
+        "artist_path": "/map/mario",
+        "platform_ids": {
+          "spotify": "5WphWTUIfRe7x8NZss79cY",
+          "youtube": "H64QG4UsrGI",
+          "apple_music": "257524515",
+          "deezer": "597166",
+          "qobuz": "203643"
+        },
+        "coverart_filename": "mario-76228.jpg",
+        "audio_path": "Mario - let me love you.mp3"
+      },
+      {
+        "artist": "Jay Sean",
+        "title": "Tears in the Ocean",
+        "map_path": "/map/jay-sean/tears-in-the-ocean",
+        "artist_path": "/map/jay-sean",
+        "platform_ids": {
+          "spotify": "2toi2bDuwE2RkId1h0ZzTo",
+          "youtube": "ShwkrGk6eKo",
+          "qobuz": "314074436",
+          "deezer": "2323651345"
+        },
+        "coverart_filename": "Jay Sean-452215565.jpg",
+        "audio_path": "Jay Sean - Tears in the Ocean.mp3"
+      },
+      {
+        "artist": "Ne-Yo",
+        "title": "Go On Girl",
+        "map_path": "/map/ne-yo/go-on-girl",
+        "artist_path": "/map/ne-yo",
+        "platform_ids": {
+          "spotify": "3QE7ObGjkt1kYnhLvZPRUy",
+          "youtube": "I8T3IlxJB54",
+          "apple_music": "1051949626",
+          "deezer": "1102977",
+          "qobuz": "3889438"
+        },
+        "coverart_filename": "Ne-Yo-118918.jpg",
+        "audio_path": "Ne-Yo - Go On Girl.mp3"
+      },
+      {
+        "artist": "Ne-Yo",
+        "title": "Mad",
+        "map_path": "/map/ne-yo/mad",
+        "artist_path": "/map/ne-yo",
+        "platform_ids": {
+          "spotify": "6Hn9Uc1mMNfqChXU3txNke",
+          "youtube": "sAYuOc7_TKg",
+          "apple_music": "1051949629",
+          "deezer": "1761389637",
+          "qobuz": "54888141"
+        },
+        "coverart_filename": "ne-yo-320925247.jpg",
+        "audio_path": "Ne-Yo - mad.mp3"
+      },
+      {
+        "artist": "TLC",
+        "title": "No Scrubs TLC Version",
+        "map_path": "/map/tlc/no-scrubs-tlc-version",
+        "artist_path": "/map/tlc",
+        "platform_ids": {
+          "spotify": "1EjFv6fAhqcL8mAgd1H72R",
+          "youtube": "pf79jLMrXQc",
+          "apple_music": "1653040216",
+          "deezer": "2003658487"
+        },
+        "coverart_filename": "TLC-373178187.jpg",
+        "audio_path": "TLC - No Scrubs TLC Version.mp3"
+      },
+      {
+        "artist": "Trey Songz",
+        "title": "I Need a Girl",
+        "map_path": "/map/trey-songz/i-need-a-girl",
+        "artist_path": "/map/trey-songz",
+        "platform_ids": {
+          "deezer": "4134356",
+          "spotify": "2PUe9iZxLfLZ3uNnUGjcSf",
+          "apple_music": "328449267",
+          "qobuz": "43502660"
+        },
+        "coverart_filename": "Trey Songz-385089.jpg",
+        "audio_path": "Trey Songz - I Need a Girl.mp3"
+      },
+      {
+        "artist": "City Girls",
+        "title": "Good Love",
+        "map_path": "/map/city-girls/good-love",
+        "artist_path": "/map/city-girls",
+        "platform_ids": {
+          "deezer": "2501768061",
+          "spotify": "4v0vAEM9YNLNdGCBClrsVD",
+          "youtube": "ruq-VkCAe-4",
+          "qobuz": "163783980"
+        },
+        "coverart_filename": "City Girls-501153661.jpg",
+        "audio_path": "City Girls - Good Love.mp3"
+      },
+      {
+        "artist": "Dinah Jane",
+        "title": "Heard It All Before",
+        "map_path": "/map/dinah-jane/heard-it-all-before",
+        "artist_path": "/map/dinah-jane",
+        "platform_ids": {
+          "spotify": "7rmL8dmUbJgwsaQzBu8ddF",
+          "youtube": "vmBcEZ-ruAc",
+          "apple_music": "1712207887",
+          "deezer": "2501451221",
+          "qobuz": "232570218"
+        },
+        "coverart_filename": "Dinah Jane-501072111.jpg",
+        "audio_path": "Dinah Jane - Heard It All Before.mp3"
+      },
+      {
+        "artist": "Beyonce",
+        "title": "Irreplaceable",
+        "map_path": "/map/beyonce/irreplaceable",
+        "artist_path": "/map/beyonce",
+        "platform_ids": {
+          "spotify": "6RX5iL93VZ5fKmyvNXvF1r",
+          "youtube": "2EwViQxSJJQ",
+          "apple_music": "261707067",
+          "deezer": "13131048"
+        },
+        "coverart_filename": "beyonce-1205244.jpg",
+        "audio_path": "Beyonce - irreplaceable.mp3"
+      },
+      {
+        "artist": "The Weeknd",
+        "title": "Reminder",
+        "map_path": "/map/the-weeknd/reminder",
+        "artist_path": "/map/the-weeknd",
+        "platform_ids": {
+          "spotify": "37F0uwRSrdzkBiuj0D5UHI",
+          "youtube": "JZjAg6fK-BQ",
+          "apple_music": "1440870378",
+          "deezer": "136889406",
+          "qobuz": "251714448"
+        },
+        "coverart_filename": "The Weeknd-14652356.jpg",
+        "audio_path": "The Weeknd - Reminder.mp3"
+      },
+      {
+        "artist": "Rihanna",
+        "title": "Good Girl Gone Bad",
+        "map_path": "/map/rihanna/good-girl-gone-bad",
+        "artist_path": "/map/rihanna",
+        "platform_ids": {
+          "deezer": "584133282",
+          "spotify": "6g1B0hd6rlT3xP3mERUnz8",
+          "youtube": "GIrrLGJKXtA",
+          "apple_music": "1441154570",
+          "qobuz": "742817"
+        },
+        "coverart_filename": "Rihanna-78393422.jpg",
+        "audio_path": "Rihanna - Good Girl Gone Bad.mp3"
+      },
+      {
+        "artist": "J Holiday",
+        "title": "Run Into My Arms",
+        "map_path": "/map/j-holiday/run-into-my-arms",
+        "artist_path": "/map/j-holiday",
+        "platform_ids": {
+          "spotify": "4JwsayyQvln8RscclRU8Mz",
+          "youtube": "dZI7qmtPFMc",
+          "apple_music": "715849025",
+          "qobuz": "1782341",
+          "deezer": "3169417"
+        },
+        "coverart_filename": "J Holiday-304305.jpg",
+        "audio_path": "J Holiday - Run Into My Arms.mp3"
+      },
+      {
+        "artist": "Mariah Carey",
+        "title": "Thanx 4 Nothin",
+        "map_path": "/map/mariah-carey/thanx-4-nothin",
+        "artist_path": "/map/mariah-carey",
+        "platform_ids": {
+          "deezer": "1225539542",
+          "spotify": "7qbyb4fYXKt7MTL1UC5How",
+          "youtube": "23U0v3AqHzA",
+          "apple_music": "1550209341",
+          "qobuz": "114088143"
+        },
+        "coverart_filename": "Mariah Carey-203592792.jpg",
+        "audio_path": "Mariah Carey - Thanx 4 Nothin.mp3"
+      },
+      {
+        "artist": "Imran Khan",
+        "title": "Aaja We Mahiya",
+        "map_path": "/map/imran-khan/aaja-we-mahiya",
+        "artist_path": "/map/imran-khan",
+        "platform_ids": {
+          "spotify": "5MoJ3MVKGGf25LxrFoxDSK",
+          "youtube": "NDecL8qqJn4",
+          "apple_music": "324549165",
+          "deezer": "102567484"
+        },
+        "coverart_filename": "Imran Khan-10656018.jpg",
+        "audio_path": "Imran Khan - Aaja We Mahiya.mp3"
+      },
+      {
+        "artist": "Mariah Carey",
+        "title": "Bye Bye",
+        "map_path": "/map/mariah-carey/bye-bye",
+        "artist_path": "/map/mariah-carey",
+        "platform_ids": {
+          "deezer": "1225539572",
+          "spotify": "7q587HLz90L2PFrhKZjIYa",
+          "youtube": "UqfLVDIZcP8",
+          "apple_music": "1550209350",
+          "qobuz": "114088146"
+        },
+        "coverart_filename": "Mariah Carey-203592792.jpg",
+        "audio_path": "Mariah Carey - Bye Bye.mp3"
+      },
+      {
+        "artist": "Elliott Yamin",
+        "title": "One Word",
+        "map_path": "/map/elliott-yamin/one-word",
+        "artist_path": "/map/elliott-yamin",
+        "platform_ids": {
+          "deezer": "96549160",
+          "youtube": "_1VsthoCrRs",
+          "apple_music": "970850513",
+          "qobuz": "77196280"
+        },
+        "coverart_filename": "Elliott Yamin-9825434.jpg",
+        "audio_path": "Elliott Yamin - One Word.mp3"
+      },
+      {
+        "artist": "Leona Lewis",
+        "title": "Angel",
+        "map_path": "/map/leona-lewis/angel",
+        "artist_path": "/map/leona-lewis",
+        "platform_ids": {
+          "spotify": "3JEaf6tUL8AV3uc4ZJwm5L",
+          "youtube": "FiTw2l8Y1oY",
+          "apple_music": "275871434",
+          "deezer": "2485002",
+          "qobuz": "12798132"
+        },
+        "coverart_filename": "Leona Lewis-244214.jpg",
+        "audio_path": "Leona Lewis - Angel.mp3"
+      },
+      {
+        "artist": "Donell Jones",
+        "title": "Do U Wanna",
+        "map_path": "/map/donell-jones/do-u-wanna",
+        "artist_path": "/map/donell-jones",
+        "platform_ids": {
+          "deezer": "13160996",
+          "spotify": "2AWJyLujBXg9wvlVoRLdpT",
+          "youtube": "qU89wNqhnlY",
+          "apple_music": "286588640",
+          "qobuz": "409702"
+        },
+        "coverart_filename": "Donell Jones-1207350.jpg",
+        "audio_path": "Donell Jones - Do U Wanna.mp3"
+      }
+    ],
+    "hashtags": [
+      "#pop",
+      "#rnb",
+      "#soul"
+    ],
+    "source_track": {
+      "artist": "Chris Brown",
+      "title": "With You",
+      "map_path": "/map/chris-brown/with-you",
+      "artist_path": "/map/chris-brown",
+      "platform_ids": {
+        "spotify": "5Lgcn7u07bHuqbOtXkN62u",
+        "youtube": "nmjdaBaZe8Y",
+        "apple_music": "975383103",
+        "deezer": "15042720",
+        "qobuz": "4846754"
+      },
+      "coverart_filename": "chris_brown-1387254.jpg",
+      "audio_path": "Chris Brown - with you.mp3"
+    }
+  }
+}

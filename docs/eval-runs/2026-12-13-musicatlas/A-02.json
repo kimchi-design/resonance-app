@@ -1,0 +1,556 @@
+{
+  "anchor": {
+    "id": "A-02",
+    "artist": "Drake",
+    "title": "Find Your Love",
+    "spotifyId": "18PSaTJMLkFNWnW0NWdOAW",
+    "group": "B",
+    "note": "Reference group B: electronic drum-machine textures, rhythmic punch, melodic vocal delivery, emotionally cool production. Positive: Kanye West — Heartless."
+  },
+  "provider": "musicatlas",
+  "date": "2026-12-13",
+  "status": 200,
+  "latencyMs": 4514,
+  "sourceResolved": {
+    "title": "Find Your Love",
+    "artist": "Drake",
+    "inCatalog": true,
+    "suggestion": null
+  },
+  "results": [
+    {
+      "rank": 1,
+      "title": "I Am The Party",
+      "artist": "USHER",
+      "spotifyId": "1V4M6wZyVXdxbVDFncQRSj",
+      "deezerId": "2617445272",
+      "appleId": "1732061570",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 2,
+      "title": "Arent You Excited",
+      "artist": "Matt Champion",
+      "spotifyId": "4Oj4qULxcXM9dM3BF9vj8r",
+      "deezerId": "2710405602",
+      "appleId": "1734480148",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 3,
+      "title": "Dream Girl",
+      "artist": "Sean Paul",
+      "spotifyId": "2mhcjwH9pXT8yxWITcu4id",
+      "deezerId": "59965121",
+      "appleId": "559565552",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 4,
+      "title": "moonchild",
+      "artist": "Rm",
+      "spotifyId": "6BnciRM9jyEP9cEjvoN5eI",
+      "deezerId": "2040344357",
+      "appleId": "1655388793",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 5,
+      "title": "Zzz",
+      "artist": "EDEN",
+      "spotifyId": "5BCXGO9A5Tumq2t4uDWfjG",
+      "deezerId": "3607947172",
+      "appleId": "1804962519",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 6,
+      "title": "007 feat Syd",
+      "artist": "TABBER",
+      "spotifyId": "6FqOUCihYYu3OisVBpoEp3",
+      "deezerId": "2377909425",
+      "appleId": "1698676940",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 7,
+      "title": "Never Ever All Star Remix",
+      "artist": "All Saints",
+      "spotifyId": "3xNjTd6taK6TpWLhYKT6ed",
+      "deezerId": "805954",
+      "appleId": "83436880",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 8,
+      "title": "100 Million",
+      "artist": "Audio Bullys",
+      "spotifyId": "6RfGjhl4fZQ3I1BUzj0xmL",
+      "deezerId": "2100043517",
+      "appleId": "1663661839",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 9,
+      "title": "RUDE GIRL",
+      "artist": "Dro Kenji",
+      "spotifyId": "1rLNKzFlpGstNKmG9XQXOx",
+      "deezerId": "3412224541",
+      "appleId": null,
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 10,
+      "title": "CANZONE DAMORE",
+      "artist": "Geolier",
+      "spotifyId": "4oAmcoWAsnEKF47gYNryAc",
+      "deezerId": "3777077832",
+      "appleId": "1861451990",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 11,
+      "title": "Miss You a Little feat lovelytheband UTAH Remix",
+      "artist": "Bryce Vine",
+      "spotifyId": "0Gu4JkqglBWGE0mZ4nQSWt",
+      "deezerId": "1496276402",
+      "appleId": "1586218981",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 12,
+      "title": "Grace",
+      "artist": "Surfaces",
+      "spotifyId": "2kr2Gxj9OjU1yLiG5PnenB",
+      "deezerId": "2493802791",
+      "appleId": "1711402494",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 13,
+      "title": "Dulcera",
+      "artist": "Maria Magdalena",
+      "spotifyId": "3PKSYphNJYVsc0A3b7onTG",
+      "deezerId": "479484822",
+      "appleId": "1366254532",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 14,
+      "title": "Sitting In Fire",
+      "artist": "MASN",
+      "spotifyId": "6oXgRfFIvzWe83K5la8oI9",
+      "deezerId": "1140782852",
+      "appleId": "1540176776",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 15,
+      "title": "Cuoreapezzi feat Guè  Joshua",
+      "artist": "Neffa",
+      "spotifyId": "4wmeK5aN19UyYwz1eEvUzh",
+      "deezerId": "3530489161",
+      "appleId": "1827214760",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 16,
+      "title": "Begin Again",
+      "artist": "Angie Stone Dave Hollister",
+      "spotifyId": "6zxd52EqlO7BBsaUNC1LsV",
+      "deezerId": "1349453002",
+      "appleId": "1563950903",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 17,
+      "title": "The Internet",
+      "artist": "Alexander 23",
+      "spotifyId": "0vHHGEdUWa1zgKfsOvMAu1",
+      "deezerId": "780618962",
+      "appleId": "1483152458",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 18,
+      "title": "Emergency",
+      "artist": "TQ",
+      "spotifyId": "5WHg2TtX1yAAyNsOINBYCq",
+      "deezerId": "619618212",
+      "appleId": null,
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 19,
+      "title": "I Like That",
+      "artist": "Bazzi",
+      "spotifyId": "0kWQn0wLok1lawHAkGSMW9",
+      "deezerId": "1905892617",
+      "appleId": null,
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 20,
+      "title": "Underdogs",
+      "artist": "Tom MacDonald",
+      "spotifyId": "2xnR3ycnWLbCm8OzFcpwUN",
+      "deezerId": "3894821731",
+      "appleId": "1883154662",
+      "urls": null,
+      "language": null,
+      "score": null
+    }
+  ],
+  "raw": {
+    "success": true,
+    "matches": [
+      {
+        "artist": "USHER",
+        "title": "I Am The Party",
+        "map_path": "/map/usher/i-am-the-party",
+        "artist_path": "/map/usher",
+        "platform_ids": {
+          "deezer": "2617445272",
+          "spotify": "1V4M6wZyVXdxbVDFncQRSj",
+          "youtube": "p6uKC67fJuI",
+          "apple_music": "1732061570",
+          "qobuz": "247254307"
+        },
+        "coverart_filename": "USHER-533954052.jpg",
+        "audio_path": "USHER - I Am The Party.mp3"
+      },
+      {
+        "artist": "Matt Champion",
+        "title": "Arent You Excited",
+        "map_path": "/map/matt-champion/arent-you-excited",
+        "artist_path": "/map/matt-champion",
+        "platform_ids": {
+          "spotify": "4Oj4qULxcXM9dM3BF9vj8r",
+          "youtube": "VHmPotGh6R8",
+          "apple_music": "1734480148",
+          "deezer": "2710405602",
+          "qobuz": "255699934"
+        },
+        "coverart_filename": "matt_champion-561875092.jpg",
+        "audio_path": "Matt Champion - Arent You Excited.mp3"
+      },
+      {
+        "artist": "Sean Paul",
+        "title": "Dream Girl",
+        "map_path": "/map/sean-paul/dream-girl",
+        "artist_path": "/map/sean-paul",
+        "platform_ids": {
+          "deezer": "59965121",
+          "spotify": "2mhcjwH9pXT8yxWITcu4id",
+          "youtube": "IZNe15_or8Q",
+          "apple_music": "559565552",
+          "qobuz": "44367873"
+        },
+        "coverart_filename": "Sean Paul-5862481.jpg",
+        "audio_path": "Sean Paul - Dream Girl.mp3"
+      },
+      {
+        "artist": "Rm",
+        "title": "moonchild",
+        "map_path": "/map/rm/moonchild",
+        "artist_path": "/map/rm",
+        "platform_ids": {
+          "spotify": "6BnciRM9jyEP9cEjvoN5eI",
+          "youtube": "G9ntaxClfrA",
+          "apple_music": "1655388793",
+          "deezer": "2040344357"
+        },
+        "coverart_filename": "RM-381196387.jpg",
+        "audio_path": "RM - moonchild.mp3"
+      },
+      {
+        "artist": "EDEN",
+        "title": "Zzz",
+        "map_path": "/map/eden/zzz",
+        "artist_path": "/map/eden",
+        "platform_ids": {
+          "spotify": "5BCXGO9A5Tumq2t4uDWfjG",
+          "youtube": "Uipz6ZHBBCA",
+          "apple_music": "1804962519",
+          "deezer": "3607947172"
+        },
+        "coverart_filename": "EDEN-839938472.jpg",
+        "audio_path": "EDEN - Zzz.mp3"
+      },
+      {
+        "artist": "TABBER",
+        "title": "007 feat Syd",
+        "map_path": "/map/tabber/007-feat-syd",
+        "artist_path": "/map/tabber",
+        "platform_ids": {
+          "spotify": "6FqOUCihYYu3OisVBpoEp3",
+          "youtube": "Ru5UFC3cs8M",
+          "apple_music": "1698676940",
+          "deezer": "2377909425",
+          "qobuz": "220003903"
+        },
+        "coverart_filename": "TABBER-467153645.jpg",
+        "audio_path": "TABBER - 007 feat Syd.mp3"
+      },
+      {
+        "artist": "All Saints",
+        "title": "Never Ever All Star Remix",
+        "map_path": "/map/all-saints/never-ever-all-star-remix",
+        "artist_path": "/map/all-saints",
+        "platform_ids": {
+          "deezer": "805954",
+          "spotify": "3xNjTd6taK6TpWLhYKT6ed",
+          "youtube": "zpt4nUMGTk8",
+          "apple_music": "83436880",
+          "qobuz": "7782295"
+        },
+        "coverart_filename": "All Saints-93844.jpg",
+        "audio_path": "All Saints - Never Ever All Star Remix.mp3"
+      },
+      {
+        "artist": "Audio Bullys",
+        "title": "100 Million",
+        "map_path": "/map/audio-bullys/100-million",
+        "artist_path": "/map/audio-bullys",
+        "platform_ids": {
+          "spotify": "6RfGjhl4fZQ3I1BUzj0xmL",
+          "youtube": "apzIKwbc2n4",
+          "apple_music": "1663661839",
+          "deezer": "2100043517",
+          "qobuz": "192468911"
+        },
+        "coverart_filename": "Audio Bullys-394219277.jpg",
+        "audio_path": "Audio Bullys - 100 Million.mp3"
+      },
+      {
+        "artist": "Dro Kenji",
+        "title": "RUDE GIRL",
+        "map_path": "/map/dro-kenji/rude-girl",
+        "artist_path": "/map/dro-kenji",
+        "platform_ids": {
+          "deezer": "3412224541",
+          "spotify": "1rLNKzFlpGstNKmG9XQXOx",
+          "youtube": "-5lcqQUGMM8",
+          "qobuz": "341730438"
+        },
+        "coverart_filename": "Dro Kenji-771737591.jpg",
+        "audio_path": "Dro Kenji - RUDE GIRL.mp3"
+      },
+      {
+        "artist": "Geolier",
+        "title": "CANZONE DAMORE",
+        "map_path": "/map/geolier/canzone-damore",
+        "artist_path": "/map/geolier",
+        "platform_ids": {
+          "spotify": "4oAmcoWAsnEKF47gYNryAc",
+          "youtube": "BocD68vPpgA",
+          "apple_music": "1861451990",
+          "deezer": "3777077832"
+        },
+        "coverart_filename": "Geolier-898426152.jpg",
+        "audio_path": "Geolier - CANZONE DAMORE.mp3"
+      },
+      {
+        "artist": "Bryce Vine",
+        "title": "Miss You a Little feat lovelytheband UTAH Remix",
+        "map_path": "/map/bryce-vine/miss-you-a-little-feat-lovelytheband-utah-remix",
+        "artist_path": "/map/bryce-vine",
+        "platform_ids": {
+          "deezer": "1496276402",
+          "spotify": "0Gu4JkqglBWGE0mZ4nQSWt",
+          "youtube": "-U-WO89afxQ",
+          "apple_music": "1586218981",
+          "qobuz": "132038555"
+        },
+        "coverart_filename": "Bryce Vine-259375292.jpg",
+        "audio_path": "Bryce Vine - Miss You a Little feat lovelytheband UTAH Remix.mp3"
+      },
+      {
+        "artist": "Surfaces",
+        "title": "Grace",
+        "map_path": "/map/surfaces/grace",
+        "artist_path": "/map/surfaces",
+        "platform_ids": {
+          "deezer": "2493802791",
+          "spotify": "2kr2Gxj9OjU1yLiG5PnenB",
+          "youtube": "LO1n7_TOUL8",
+          "apple_music": "1711402494",
+          "qobuz": "231986972"
+        },
+        "coverart_filename": "Surfaces-498805661.jpg",
+        "audio_path": "Surfaces - Grace.mp3"
+      },
+      {
+        "artist": "Maria Magdalena",
+        "title": "Dulcera",
+        "map_path": "/map/maria-magdalena/dulcera",
+        "artist_path": "/map/maria-magdalena",
+        "platform_ids": {
+          "spotify": "3PKSYphNJYVsc0A3b7onTG",
+          "youtube": "qz94X7SnHYQ",
+          "apple_music": "1366254532",
+          "deezer": "479484822"
+        },
+        "coverart_filename": "maria_magdalena-60089532.jpg",
+        "audio_path": "Maria Magdalena - Dulcera.mp3"
+      },
+      {
+        "artist": "MASN",
+        "title": "Sitting In Fire",
+        "map_path": "/map/masn/sitting-in-fire",
+        "artist_path": "/map/masn",
+        "platform_ids": {
+          "spotify": "6oXgRfFIvzWe83K5la8oI9",
+          "youtube": "XSIylYkFJf4",
+          "apple_music": "1540176776",
+          "deezer": "1140782852",
+          "qobuz": "107585367"
+        },
+        "coverart_filename": "masn-186052202.jpg",
+        "audio_path": "MASN - Sitting In Fire.mp3"
+      },
+      {
+        "artist": "Neffa",
+        "title": "Cuoreapezzi feat Guè  Joshua",
+        "map_path": "/map/neffa/cuoreapezzi-feat-guè-joshua",
+        "artist_path": "/map/neffa",
+        "platform_ids": {
+          "spotify": "4wmeK5aN19UyYwz1eEvUzh",
+          "youtube": "3k5Z2Pox6n0",
+          "apple_music": "1827214760",
+          "deezer": "3530489161"
+        },
+        "coverart_filename": "Neffa-812303791.jpg",
+        "audio_path": "Neffa - Cuoreapezzi feat Guè  Joshua.mp3"
+      },
+      {
+        "artist": "Angie Stone Dave Hollister",
+        "title": "Begin Again",
+        "map_path": "/map/angie-stone-dave-hollister/begin-again",
+        "artist_path": "/map/angie-stone-dave-hollister",
+        "platform_ids": {
+          "spotify": "6zxd52EqlO7BBsaUNC1LsV",
+          "youtube": "b-aTC0otmlk",
+          "apple_music": "1563950903",
+          "deezer": "1349453002"
+        },
+        "coverart_filename": "Angie Stone Dave Hollister-224310582.jpg",
+        "audio_path": "Angie Stone Dave Hollister - Begin Again.mp3"
+      },
+      {
+        "artist": "Alexander 23",
+        "title": "The Internet",
+        "map_path": "/map/alexander-23/the-internet",
+        "artist_path": "/map/alexander-23",
+        "platform_ids": {
+          "spotify": "0vHHGEdUWa1zgKfsOvMAu1",
+          "youtube": "9UxgSEJHds8",
+          "apple_music": "1483152458",
+          "deezer": "780618962",
+          "qobuz": "76998454"
+        },
+        "coverart_filename": "Alexander 23-115641772.jpg",
+        "audio_path": "Alexander 23 - The Internet.mp3"
+      },
+      {
+        "artist": "TQ",
+        "title": "Emergency",
+        "map_path": "/map/tq/emergency",
+        "artist_path": "/map/tq",
+        "platform_ids": {
+          "deezer": "619618212",
+          "spotify": "5WHg2TtX1yAAyNsOINBYCq"
+        },
+        "coverart_filename": "TQ-84800432.jpg",
+        "audio_path": "TQ - Emergency.mp3"
+      },
+      {
+        "artist": "Bazzi",
+        "title": "I Like That",
+        "map_path": "/map/bazzi/i-like-that",
+        "artist_path": "/map/bazzi",
+        "platform_ids": {
+          "deezer": "1905892617",
+          "spotify": "0kWQn0wLok1lawHAkGSMW9",
+          "youtube": "r_eXHv01RAw",
+          "qobuz": "174121408"
+        },
+        "coverart_filename": "Bazzi-354878357.jpg",
+        "audio_path": "Bazzi - I Like That.mp3"
+      },
+      {
+        "artist": "Tom MacDonald",
+        "title": "Underdogs",
+        "map_path": "/map/tom-macdonald/underdogs",
+        "artist_path": "/map/tom-macdonald",
+        "platform_ids": {
+          "spotify": "2xnR3ycnWLbCm8OzFcpwUN",
+          "youtube": "MBrLuqaovY4",
+          "apple_music": "1883154662",
+          "deezer": "3894821731",
+          "qobuz": "400581546"
+        },
+        "coverart_filename": "Tom MacDonald-937641991.jpg",
+        "audio_path": "Tom MacDonald - Underdogs.mp3"
+      }
+    ],
+    "hashtags": [
+      "#pop",
+      "#hiphop",
+      "#alternative"
+    ],
+    "source_track": {
+      "artist": "Drake",
+      "title": "Find Your Love",
+      "map_path": "/map/drake/find-your-love",
+      "artist_path": "/map/drake",
+      "platform_ids": {
+        "spotify": "4BycRneKmOs6MhYG9THsuX",
+        "youtube": "Xyv4Bjja8yc",
+        "apple_music": "1449278127",
+        "deezer": "86454415",
+        "qobuz": "54941879"
+      },
+      "coverart_filename": "drake-8722211.jpg",
+      "audio_path": "Drake - find your love.mp3"
+    }
+  }
+}

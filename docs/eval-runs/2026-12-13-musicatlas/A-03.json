@@ -1,0 +1,561 @@
+{
+  "anchor": {
+    "id": "A-03",
+    "artist": "The Weeknd",
+    "title": "Blinding Lights",
+    "spotifyId": "0VjIjW4GlUZAMYd2vXMi3b",
+    "group": "C",
+    "note": "Reference group C: energetic synth production, strong pulse, prominent bass, urgent melodic delivery. Positive: Dua Lipa — Physical."
+  },
+  "provider": "musicatlas",
+  "date": "2026-12-13",
+  "status": 200,
+  "latencyMs": 5529,
+  "sourceResolved": {
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "inCatalog": true,
+    "suggestion": null
+  },
+  "results": [
+    {
+      "rank": 1,
+      "title": "American Dreamer",
+      "artist": "Kyd the Band",
+      "spotifyId": "0UfYmrq68ojmGGhBdLMG4M",
+      "deezerId": "376529971",
+      "appleId": "1251560229",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 2,
+      "title": "Just A Kid",
+      "artist": "Sara Bareilles",
+      "spotifyId": "5vcqxDn2p49rvIeTgRWZwJ",
+      "deezerId": "4246128521",
+      "appleId": null,
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 3,
+      "title": "Defeated",
+      "artist": "Bad Suns",
+      "spotifyId": "369jIZuoHlOHr3C80QvaW3",
+      "deezerId": null,
+      "appleId": "1766960712",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 4,
+      "title": "Machine",
+      "artist": "GRMLN",
+      "spotifyId": "6366YrlMuNVNvGxP2ZGC7x",
+      "deezerId": "567923692",
+      "appleId": "1442023464",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 5,
+      "title": "Play Your Part",
+      "artist": "French Horn Rebellion",
+      "spotifyId": "0ji3ixUGH6gSdwuaAWCboc",
+      "deezerId": "719476772",
+      "appleId": null,
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 6,
+      "title": "Is This What It Feels Like to Feel Like This",
+      "artist": "The Wombats",
+      "spotifyId": "6LTVD3zeHqAAiSqyKDhNEH",
+      "deezerId": "1906965767",
+      "appleId": "1664596931",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 7,
+      "title": "Betting on a Good Time",
+      "artist": "DREAMERS",
+      "spotifyId": "6M2xLHj4XRice10EvpFCMm",
+      "deezerId": "2184981087",
+      "appleId": "1676162359",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 8,
+      "title": "Come Through",
+      "artist": "The Regrettes",
+      "spotifyId": "6TJv1Np1Qzps2dR7oB3m5K",
+      "deezerId": "460599392",
+      "appleId": "1341748324",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 9,
+      "title": "Naked Blue",
+      "artist": "Kakkmaddafakka",
+      "spotifyId": "7ysojc0jDwkvrlvpm7XsqM",
+      "deezerId": "631767382",
+      "appleId": "1452593170",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 10,
+      "title": "Victim",
+      "artist": "Mike Gordon",
+      "spotifyId": "0LaXUQk4ES57NyHj6zHfhh",
+      "deezerId": "406689612",
+      "appleId": "1282923804",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 11,
+      "title": "Fuego en el fuego feat Lali",
+      "artist": "Eros Ramazzotti",
+      "spotifyId": "607vlcl4G505P4PunoADXB",
+      "deezerId": "3668832982",
+      "appleId": "1847922094",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 12,
+      "title": "Good and Broken",
+      "artist": "Miley Cyrus",
+      "spotifyId": "579c6hHN7lbi79wrKw693Y",
+      "deezerId": "1215683172",
+      "appleId": "1549921823",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 13,
+      "title": "New Angel",
+      "artist": "Niall Horan",
+      "spotifyId": "3lMIgIO9HkPxnAZGmtTdpT",
+      "deezerId": "898802982",
+      "appleId": "1497608072",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 14,
+      "title": "IF YOU LIKE",
+      "artist": "Inner Wave",
+      "spotifyId": "3jlSEbFmi4eBVt69oVtXl1",
+      "deezerId": "3491973281",
+      "appleId": "1889680619",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 15,
+      "title": "We Are Between",
+      "artist": "Modest Mouse",
+      "spotifyId": "73ptateUzEZc4xXGWlQpaa",
+      "deezerId": "1408539972",
+      "appleId": "1565510002",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 16,
+      "title": "Sick  Tired",
+      "artist": "Anastacia",
+      "spotifyId": "54s027DgaSJlvp1q2sdzTa",
+      "deezerId": "111772878",
+      "appleId": "261776214",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 17,
+      "title": "BLAME IT ON ME",
+      "artist": "Alex Coles",
+      "spotifyId": "5Sx6WKjAC1PU6ByPONOb1K",
+      "deezerId": "3358178151",
+      "appleId": "1818470037",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 18,
+      "title": "Something To Believe",
+      "artist": "The Man Who",
+      "spotifyId": "5DCHj466cFRHLMjfX5Jdz1",
+      "deezerId": "1024227362",
+      "appleId": "1523707306",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 19,
+      "title": "PASSENGER",
+      "artist": "Alex Warren",
+      "spotifyId": "5Zv2Icw3vKuzQXZRhgmXkH",
+      "deezerId": "4061554961",
+      "appleId": "6773456081",
+      "urls": null,
+      "language": null,
+      "score": null
+    },
+    {
+      "rank": 20,
+      "title": "Last Girls At The Party",
+      "artist": "The Beaches",
+      "spotifyId": "3T00vgU0eKHjHwrEM6BlUT",
+      "deezerId": "3321755281",
+      "appleId": "278867264",
+      "urls": null,
+      "language": null,
+      "score": null
+    }
+  ],
+  "raw": {
+    "success": true,
+    "matches": [
+      {
+        "artist": "Kyd the Band",
+        "title": "American Dreamer",
+        "map_path": "/map/kyd-the-band/american-dreamer",
+        "artist_path": "/map/kyd-the-band",
+        "platform_ids": {
+          "spotify": "0UfYmrq68ojmGGhBdLMG4M",
+          "youtube": "suGHyu3NjxM",
+          "apple_music": "1251560229",
+          "deezer": "376529971",
+          "qobuz": "126888567"
+        },
+        "coverart_filename": "kyd_the_band-43608451.jpg",
+        "audio_path": "Kyd the Band - American Dreamer.mp3"
+      },
+      {
+        "artist": "Sara Bareilles",
+        "title": "Just A Kid",
+        "map_path": "/map/sara-bareilles/just-a-kid",
+        "artist_path": "/map/sara-bareilles",
+        "platform_ids": {
+          "deezer": "4246128521",
+          "spotify": "5vcqxDn2p49rvIeTgRWZwJ",
+          "youtube": "7GWHExrNNew",
+          "qobuz": "446959610"
+        },
+        "coverart_filename": "Sara Bareilles-1063112211.jpg",
+        "audio_path": "Sara Bareilles - Just A Kid.mp3"
+      },
+      {
+        "artist": "Bad Suns",
+        "title": "Defeated",
+        "map_path": "/map/bad-suns/defeated",
+        "artist_path": "/map/bad-suns",
+        "platform_ids": {
+          "spotify": "369jIZuoHlOHr3C80QvaW3",
+          "youtube": "SWs-BiFFrss",
+          "apple_music": "1766960712",
+          "qobuz": "375965153"
+        },
+        "coverart_filename": "Bad Suns-3fSYQvcrQJJhTv9PYYMkY5.jpg",
+        "audio_path": "Bad Suns - Defeated.mp3"
+      },
+      {
+        "artist": "GRMLN",
+        "title": "Machine",
+        "map_path": "/map/grmln/machine",
+        "artist_path": "/map/grmln",
+        "platform_ids": {
+          "deezer": "567923692",
+          "spotify": "6366YrlMuNVNvGxP2ZGC7x",
+          "youtube": "3TD3Tpwl-1M",
+          "apple_music": "1442023464"
+        },
+        "coverart_filename": "GRMLN-75583922.jpg",
+        "audio_path": "GRMLN - Machine.mp3"
+      },
+      {
+        "artist": "French Horn Rebellion",
+        "title": "Play Your Part",
+        "map_path": "/map/french-horn-rebellion/play-your-part",
+        "artist_path": "/map/french-horn-rebellion",
+        "platform_ids": {
+          "deezer": "719476772",
+          "spotify": "0ji3ixUGH6gSdwuaAWCboc",
+          "youtube": "R5v8x2r3_pk",
+          "qobuz": "64328988"
+        },
+        "coverart_filename": "French Horn Rebellion-105078072.jpg",
+        "audio_path": "French Horn Rebellion - Play Your Part.mp3"
+      },
+      {
+        "artist": "The Wombats",
+        "title": "Is This What It Feels Like to Feel Like This",
+        "map_path": "/map/the-wombats/is-this-what-it-feels-like-to-feel-like-this",
+        "artist_path": "/map/the-wombats",
+        "platform_ids": {
+          "deezer": "1906965767",
+          "spotify": "6LTVD3zeHqAAiSqyKDhNEH",
+          "youtube": "3uoz-PvQkBk",
+          "apple_music": "1664596931",
+          "qobuz": "173804899"
+        },
+        "coverart_filename": "The Wombats-355151087.jpg",
+        "audio_path": "The Wombats - Is This What It Feels Like to Feel Like This.mp3"
+      },
+      {
+        "artist": "DREAMERS",
+        "title": "Betting on a Good Time",
+        "map_path": "/map/dreamers/betting-on-a-good-time",
+        "artist_path": "/map/dreamers",
+        "platform_ids": {
+          "spotify": "6M2xLHj4XRice10EvpFCMm",
+          "youtube": "BZRlvrU9qoY",
+          "apple_music": "1676162359",
+          "deezer": "2184981087",
+          "qobuz": "201860610"
+        },
+        "coverart_filename": "DREAMERS-415977597.jpg",
+        "audio_path": "DREAMERS - Betting on a Good Time.mp3"
+      },
+      {
+        "artist": "The Regrettes",
+        "title": "Come Through",
+        "map_path": "/map/the-regrettes/come-through",
+        "artist_path": "/map/the-regrettes",
+        "platform_ids": {
+          "deezer": "460599392",
+          "spotify": "6TJv1Np1Qzps2dR7oB3m5K",
+          "youtube": "hmABv_iwVL8",
+          "apple_music": "1341748324",
+          "qobuz": "46885775"
+        },
+        "coverart_filename": "The Regrettes-56789762.jpg",
+        "audio_path": "The Regrettes - Come Through.mp3"
+      },
+      {
+        "artist": "Kakkmaddafakka",
+        "title": "Naked Blue",
+        "map_path": "/map/kakkmaddafakka/naked-blue",
+        "artist_path": "/map/kakkmaddafakka",
+        "platform_ids": {
+          "spotify": "7ysojc0jDwkvrlvpm7XsqM",
+          "youtube": "u0ZB5pMkYXw",
+          "apple_music": "1452593170",
+          "deezer": "631767382",
+          "qobuz": "139330372"
+        },
+        "coverart_filename": "kakkmaddafakka-87182962.jpg",
+        "audio_path": "Kakkmaddafakka - Naked Blue.mp3"
+      },
+      {
+        "artist": "Mike Gordon",
+        "title": "Victim",
+        "map_path": "/map/mike-gordon/victim",
+        "artist_path": "/map/mike-gordon",
+        "platform_ids": {
+          "deezer": "406689612",
+          "spotify": "0LaXUQk4ES57NyHj6zHfhh",
+          "youtube": "Px3XNw8290I",
+          "apple_music": "1282923804",
+          "qobuz": "113806968"
+        },
+        "coverart_filename": "Mike Gordon-48121052.jpg",
+        "audio_path": "Mike Gordon - Victim.mp3"
+      },
+      {
+        "artist": "Eros Ramazzotti",
+        "title": "Fuego en el fuego feat Lali",
+        "map_path": "/map/eros-ramazzotti/fuego-en-el-fuego-feat-lali",
+        "artist_path": "/map/eros-ramazzotti",
+        "platform_ids": {
+          "spotify": "607vlcl4G505P4PunoADXB",
+          "youtube": "I04UvpUjVY0",
+          "apple_music": "1847922094",
+          "deezer": "3668832982"
+        },
+        "coverart_filename": "Eros Ramazzotti-860662992.jpg",
+        "audio_path": "Eros Ramazzotti - Fuego en el fuego feat Lali.mp3"
+      },
+      {
+        "artist": "Miley Cyrus",
+        "title": "Good and Broken",
+        "map_path": "/map/miley-cyrus/good-and-broken",
+        "artist_path": "/map/miley-cyrus",
+        "platform_ids": {
+          "deezer": "1215683172",
+          "spotify": "579c6hHN7lbi79wrKw693Y",
+          "youtube": "BHRRL9Z-uuQ",
+          "apple_music": "1549921823",
+          "qobuz": "113322320"
+        },
+        "coverart_filename": "Miley Cyrus-201448952.jpg",
+        "audio_path": "Miley Cyrus - Good and Broken.mp3"
+      },
+      {
+        "artist": "Niall Horan",
+        "title": "New Angel",
+        "map_path": "/map/niall-horan/new-angel",
+        "artist_path": "/map/niall-horan",
+        "platform_ids": {
+          "deezer": "898802982",
+          "spotify": "3lMIgIO9HkPxnAZGmtTdpT",
+          "youtube": "eAhdtwJnI8w",
+          "apple_music": "1497608072",
+          "qobuz": "326572329"
+        },
+        "coverart_filename": "Niall Horan-135335112.jpg",
+        "audio_path": "Niall Horan - New Angel.mp3"
+      },
+      {
+        "artist": "Inner Wave",
+        "title": "IF YOU LIKE",
+        "map_path": "/map/inner-wave/if-you-like",
+        "artist_path": "/map/inner-wave",
+        "platform_ids": {
+          "deezer": "3491973281",
+          "spotify": "3jlSEbFmi4eBVt69oVtXl1",
+          "youtube": "cyVb4huivH0",
+          "apple_music": "1889680619",
+          "qobuz": "406007176"
+        },
+        "coverart_filename": "Inner Wave-799409011.jpg",
+        "audio_path": "Inner Wave - IF YOU LIKE.mp3"
+      },
+      {
+        "artist": "Modest Mouse",
+        "title": "We Are Between",
+        "map_path": "/map/modest-mouse/we-are-between",
+        "artist_path": "/map/modest-mouse",
+        "platform_ids": {
+          "deezer": "1408539972",
+          "spotify": "73ptateUzEZc4xXGWlQpaa",
+          "youtube": "FYI9cVpReJo",
+          "apple_music": "1565510002",
+          "qobuz": "120800429"
+        },
+        "coverart_filename": "Modest Mouse-238259172.jpg",
+        "audio_path": "Modest Mouse - We Are Between.mp3"
+      },
+      {
+        "artist": "Anastacia",
+        "title": "Sick  Tired",
+        "map_path": "/map/anastacia/sick-tired",
+        "artist_path": "/map/anastacia",
+        "platform_ids": {
+          "spotify": "54s027DgaSJlvp1q2sdzTa",
+          "youtube": "HzfyCuPVpCY",
+          "apple_music": "261776214",
+          "deezer": "111772878"
+        },
+        "coverart_filename": "anastacia-11602792.jpg",
+        "audio_path": "Anastacia - sick  tired.mp3"
+      },
+      {
+        "artist": "Alex Coles",
+        "title": "BLAME IT ON ME",
+        "map_path": "/map/alex-coles/blame-it-on-me",
+        "artist_path": "/map/alex-coles",
+        "platform_ids": {
+          "spotify": "5Sx6WKjAC1PU6ByPONOb1K",
+          "youtube": "atznB_DT8VI",
+          "apple_music": "1818470037",
+          "deezer": "3358178151",
+          "qobuz": "334259511"
+        },
+        "coverart_filename": "Alex Coles-753816351.jpg",
+        "audio_path": "Alex Coles - BLAME IT ON ME.mp3"
+      },
+      {
+        "artist": "The Man Who",
+        "title": "Something To Believe",
+        "map_path": "/map/the-man-who/something-to-believe",
+        "artist_path": "/map/the-man-who",
+        "platform_ids": {
+          "spotify": "5DCHj466cFRHLMjfX5Jdz1",
+          "youtube": "s2YjKVHf2_c",
+          "apple_music": "1523707306",
+          "deezer": "1024227362",
+          "qobuz": "97941658"
+        },
+        "coverart_filename": "the_man_who-161334182.jpg",
+        "audio_path": "The Man Who - Something To Believe.mp3"
+      },
+      {
+        "artist": "Alex Warren",
+        "title": "PASSENGER",
+        "map_path": "/map/alex-warren/passenger",
+        "artist_path": "/map/alex-warren",
+        "platform_ids": {
+          "deezer": "4061554961",
+          "spotify": "5Zv2Icw3vKuzQXZRhgmXkH",
+          "youtube": "RGq8HhCxYrM",
+          "apple_music": "6773456081",
+          "qobuz": "423679830"
+        },
+        "coverart_filename": "Alex Warren-997382151.jpg",
+        "audio_path": "Alex Warren - PASSENGER.mp3"
+      },
+      {
+        "artist": "The Beaches",
+        "title": "Last Girls At The Party",
+        "map_path": "/map/the-beaches/last-girls-at-the-party",
+        "artist_path": "/map/the-beaches",
+        "platform_ids": {
+          "spotify": "3T00vgU0eKHjHwrEM6BlUT",
+          "youtube": "2wU-wN1t1Eg",
+          "apple_music": "278867264",
+          "deezer": "3321755281",
+          "qobuz": "416405889"
+        },
+        "coverart_filename": "The Beaches-741369061.jpg",
+        "audio_path": "The Beaches - Last Girls At The Party.mp3"
+      }
+    ],
+    "hashtags": [
+      "#alternative",
+      "#pop",
+      "#rock"
+    ],
+    "source_track": {
+      "artist": "The Weeknd",
+      "title": "Blinding Lights",
+      "map_path": "/map/the-weeknd/blinding-lights",
+      "artist_path": "/map/the-weeknd",
+      "platform_ids": {
+        "spotify": "0VjIjW4GlUZAMYd2vXMi3b",
+        "youtube": "4NRXx6U8ABQ",
+        "apple_music": "1499378607",
+        "deezer": "908604612",
+        "qobuz": "251714423"
+      },
+      "coverart_filename": "the_weeknd-137217782.jpg",
+      "audio_path": "The Weeknd - blinding lights.mp3"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "A-01-001": [
+    {
+      "prov": "musicatlas",
+      "rank": 1
+    }
+  ],
+  "A-01-005": [
+    {
+      "prov": "musicatlas",
+      "rank": 5
+    }
+  ],
+  "A-01-002": [
+    {
+      "prov": "musicatlas",
+      "rank": 2
+    }
+  ],
+  "A-01-003": [
+    {
+      "prov": "musicatlas",
+      "rank": 3
+    }
+  ],
+  "A-01-004": [
+    {
+      "prov": "musicatlas",
+      "rank": 4
+    }
+  ],
+  "A-02-007": [
+    {
+      "prov": "musicatlas",
+      "rank": 2
+    }
+  ],
+  "A-02-010": [
+    {
+      "prov": "musicatlas",
+      "rank": 5
+    }
+  ],
+  "A-02-008": [
+    {
+      "prov": "musicatlas",
+      "rank": 3
+    }
+  ],
+  "A-02-009": [
+    {
+      "prov": "musicatlas",
+      "rank": 4
+    }
+  ],
+  "A-02-006": [
+    {
+      "prov": "musicatlas",
+      "rank": 1
+    }
+  ],
+  "A-03-015": [
+    {
+      "prov": "musicatlas",
+      "rank": 5
+    }
+  ],
+  "A-03-014": [
+    {
+      "prov": "musicatlas",
+      "rank": 4
+    }
+  ],
+  "A-03-011": [
+    {
+      "prov": "musicatlas",
+      "rank": 1
+    }
+  ],
+  "A-03-013": [
+    {
+      "prov": "musicatlas",
+      "rank": 3
+    }
+  ],
+  "A-03-012": [
+    {
+      "prov": "musicatlas",
+      "rank": 2
+    }
+  ]
+}
