@@ -6,17 +6,6 @@
   "items": {
     "S1-1": {
       "anchor": "A-01",
-      "title": "War Album Version",
-      "artist": "Jay Sean",
-      "providers": [
-        {
-          "prov": "musicatlas",
-          "rank": 1
-        }
-      ]
-    },
-    "S1-2": {
-      "anchor": "A-01",
       "title": "Tears in the Ocean",
       "artist": "Jay Sean",
       "providers": [
@@ -26,7 +15,7 @@
         }
       ]
     },
-    "S1-3": {
+    "S1-2": {
       "anchor": "A-01",
       "title": "Down On Love",
       "artist": "Kelly Rowland",
@@ -37,7 +26,7 @@
         }
       ]
     },
-    "S1-4": {
+    "S1-3": {
       "anchor": "A-01",
       "title": "Let Me Love You",
       "artist": "Mario",
@@ -48,7 +37,7 @@
         }
       ]
     },
-    "S1-5": {
+    "S1-4": {
       "anchor": "A-01",
       "title": "Go On Girl",
       "artist": "Ne-Yo",
@@ -56,6 +45,17 @@
         {
           "prov": "musicatlas",
           "rank": 5
+        }
+      ]
+    },
+    "S1-5": {
+      "anchor": "A-01",
+      "title": "War Album Version",
+      "artist": "Jay Sean",
+      "providers": [
+        {
+          "prov": "musicatlas",
+          "rank": 1
         }
       ]
     },

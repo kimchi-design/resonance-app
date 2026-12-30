@@ -73,6 +73,10 @@ anchors.forEach((a, ai) => {
   }
   const rand = rng(`${DATE}:${a.id}`);
   for (let i = items.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [items[i], items[j]] = [items[j], items[i]]; }
+  // Stable partition: items with an inline player first, link-only items last,
+  // so a listener's first impression of a set is never a missing player. The
+  // answer key records the final order, so this costs nothing analytically.
+  items.sort((x, y) => (y.spotifyId ? 1 : 0) - (x.spotifyId ? 1 : 0));
   items.forEach((it, i) => { it.id = `S${ai + 1}-${i + 1}`; answerKey.items[it.id] = { anchor: a.id, title: it.title, artist: it.artist, providers: it.providers }; });
   sets.push({ n: ai + 1, anchor: a, items });
 });
