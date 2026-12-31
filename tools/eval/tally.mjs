@@ -13,7 +13,7 @@
  * so alignment with his picks can be reported. Omit to skip that section.
  */
 
-import { list } from '@vercel/blob';
+import { list, get } from '@vercel/blob';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -34,8 +34,10 @@ let cursor;
 do {
   const page = await list({ prefix: `ratings/${DATE}/`, cursor, limit: 1000 });
   for (const b of page.blobs) {
-    const r = await fetch(b.url); if (!r.ok) continue;
-    try { subs.push({ _blob: b.pathname, ...(await r.json()) }); } catch { /* skip malformed */ }
+    // Private store: read through the SDK with the token, not by URL.
+    const res = await get(b.pathname, { access: 'private' }).catch(() => null);
+    if (!res || !res.stream) continue;
+    try { subs.push({ _blob: b.pathname, ...(await new Response(res.stream).json()) }); } catch { /* skip malformed */ }
   }
   cursor = page.hasMore ? page.cursor : undefined;
 } while (cursor);

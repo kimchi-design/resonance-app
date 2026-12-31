@@ -12,9 +12,8 @@
  *
  * What is stored: the listener's self-entered name/initials, their session
  * id and per-set order, their ratings and comments, timestamps and user
- * agent. No IP address, no cookies, nothing else. Blobs are "public" in
- * Blob's sense (readable by URL) but the URL carries a random suffix and is
- * never listed anywhere a listener can reach.
+ * agent. No IP address, no cookies, nothing else. The store is PRIVATE:
+ * blobs are readable only with the token, never by URL.
  *
  * Runtime: Vercel Edge.
  */
@@ -65,7 +64,7 @@ export default async function handler(req) {
 
   try {
     const blob = await put(`ratings/${body.test}/${Date.now()}.json`, JSON.stringify(record), {
-      access: 'public',
+      access: 'private',
       addRandomSuffix: true,
       contentType: 'application/json',
     });
