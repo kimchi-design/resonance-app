@@ -3,7 +3,7 @@
   "runs": [
     "2026-12-13-musicatlas"
   ],
-  "generated": "2026-12-30T23:43:46.480Z",
+  "generated": "2026-12-31T00:46:20.486Z",
   "note": "PRIVATE. Candidate numbering here is the canonical (ballot) order; the live page shuffles per listener and reports its order in each submission.",
   "sets": [
     {
@@ -20,6 +20,7 @@
           "title": "Let Me Love You",
           "artist": "Mario",
           "spotifyId": "5WphWTUIfRe7x8NZss79cY",
+          "spotifyIdSource": "provider",
           "control": false,
           "benchmark": null,
           "providers": [
@@ -32,64 +33,10 @@
         },
         {
           "id": "S1-2",
-          "title": "Go On Girl",
-          "artist": "Ne-Yo",
-          "spotifyId": "3QE7ObGjkt1kYnhLvZPRUy",
-          "control": true,
-          "benchmark": "retrieved-by-provider",
-          "providers": [
-            {
-              "prov": "musicatlas",
-              "rank": 5
-            }
-          ],
-          "flags": []
-        },
-        {
-          "id": "S1-3",
-          "title": "Down On Love",
-          "artist": "Kelly Rowland",
-          "spotifyId": "45HnJ4yAtSS8pup5w4sDGg",
-          "control": false,
-          "benchmark": null,
-          "providers": [
-            {
-              "prov": "musicatlas",
-              "rank": 2
-            }
-          ],
-          "flags": []
-        },
-        {
-          "id": "S1-4",
-          "title": "Tears in the Ocean",
-          "artist": "Jay Sean",
-          "spotifyId": "2toi2bDuwE2RkId1h0ZzTo",
-          "control": false,
-          "benchmark": null,
-          "providers": [
-            {
-              "prov": "musicatlas",
-              "rank": 4
-            }
-          ],
-          "flags": []
-        },
-        {
-          "id": "S1-5",
-          "title": "Tattoo",
-          "artist": "Jordin Sparks",
-          "spotifyId": "3Ui2jdyxbZQrZohfM0NOgG",
-          "control": true,
-          "benchmark": "added",
-          "providers": [],
-          "flags": []
-        },
-        {
-          "id": "S1-6",
           "title": "War Album Version",
           "artist": "Jay Sean",
-          "spotifyId": null,
+          "spotifyId": "6TZwL2ZR7NFkuIiQrnaZ4P",
+          "spotifyIdSource": "manual",
           "control": false,
           "benchmark": null,
           "providers": [
@@ -101,6 +48,65 @@
           "flags": [
             "alternate version?"
           ]
+        },
+        {
+          "id": "S1-3",
+          "title": "Go On Girl",
+          "artist": "Ne-Yo",
+          "spotifyId": "3QE7ObGjkt1kYnhLvZPRUy",
+          "spotifyIdSource": "provider",
+          "control": true,
+          "benchmark": "retrieved-by-provider",
+          "providers": [
+            {
+              "prov": "musicatlas",
+              "rank": 5
+            }
+          ],
+          "flags": []
+        },
+        {
+          "id": "S1-4",
+          "title": "Down On Love",
+          "artist": "Kelly Rowland",
+          "spotifyId": "45HnJ4yAtSS8pup5w4sDGg",
+          "spotifyIdSource": "provider",
+          "control": false,
+          "benchmark": null,
+          "providers": [
+            {
+              "prov": "musicatlas",
+              "rank": 2
+            }
+          ],
+          "flags": []
+        },
+        {
+          "id": "S1-5",
+          "title": "Tears in the Ocean",
+          "artist": "Jay Sean",
+          "spotifyId": "2toi2bDuwE2RkId1h0ZzTo",
+          "spotifyIdSource": "provider",
+          "control": false,
+          "benchmark": null,
+          "providers": [
+            {
+              "prov": "musicatlas",
+              "rank": 4
+            }
+          ],
+          "flags": []
+        },
+        {
+          "id": "S1-6",
+          "title": "Tattoo",
+          "artist": "Jordin Sparks",
+          "spotifyId": "3Ui2jdyxbZQrZohfM0NOgG",
+          "spotifyIdSource": "benchmark",
+          "control": true,
+          "benchmark": "added",
+          "providers": [],
+          "flags": []
         }
       ]
     },
@@ -118,6 +124,7 @@
           "title": "I Am The Party",
           "artist": "USHER",
           "spotifyId": "1V4M6wZyVXdxbVDFncQRSj",
+          "spotifyIdSource": "provider",
           "control": false,
           "benchmark": null,
           "providers": [
@@ -133,6 +140,7 @@
           "title": "Heartless",
           "artist": "Kanye West",
           "spotifyId": "4EWCNWgDS8707fNSZ1oaA5",
+          "spotifyIdSource": "benchmark",
           "control": true,
           "benchmark": "added",
           "providers": [],
@@ -143,6 +151,7 @@
           "title": "Dream Girl",
           "artist": "Sean Paul",
           "spotifyId": "2mhcjwH9pXT8yxWITcu4id",
+          "spotifyIdSource": "provider",
           "control": false,
           "benchmark": null,
           "providers": [
@@ -158,6 +167,7 @@
           "title": "Arent You Excited",
           "artist": "Matt Champion",
           "spotifyId": "4Oj4qULxcXM9dM3BF9vj8r",
+          "spotifyIdSource": "provider",
           "control": false,
           "benchmark": null,
           "providers": [
@@ -173,6 +183,7 @@
           "title": "moonchild",
           "artist": "Rm",
           "spotifyId": "6BnciRM9jyEP9cEjvoN5eI",
+          "spotifyIdSource": "provider",
           "control": false,
           "benchmark": null,
           "providers": [
@@ -188,6 +199,7 @@
           "title": "Zzz",
           "artist": "EDEN",
           "spotifyId": "5BCXGO9A5Tumq2t4uDWfjG",
+          "spotifyIdSource": "provider",
           "control": false,
           "benchmark": null,
           "providers": [
@@ -214,6 +226,7 @@
           "title": "Defeated",
           "artist": "Bad Suns",
           "spotifyId": "369jIZuoHlOHr3C80QvaW3",
+          "spotifyIdSource": "provider",
           "control": false,
           "benchmark": null,
           "providers": [
@@ -229,6 +242,7 @@
           "title": "Physical",
           "artist": "Dua Lipa",
           "spotifyId": "3AzjcOeAmA57TIOr9zF1ZW",
+          "spotifyIdSource": "benchmark",
           "control": true,
           "benchmark": "added",
           "providers": [],
@@ -239,6 +253,7 @@
           "title": "American Dreamer",
           "artist": "Kyd the Band",
           "spotifyId": "0UfYmrq68ojmGGhBdLMG4M",
+          "spotifyIdSource": "provider",
           "control": false,
           "benchmark": null,
           "providers": [
@@ -254,6 +269,7 @@
           "title": "Machine",
           "artist": "GRMLN",
           "spotifyId": "6366YrlMuNVNvGxP2ZGC7x",
+          "spotifyIdSource": "provider",
           "control": false,
           "benchmark": null,
           "providers": [
@@ -269,6 +285,7 @@
           "title": "Play Your Part",
           "artist": "French Horn Rebellion",
           "spotifyId": "0ji3ixUGH6gSdwuaAWCboc",
+          "spotifyIdSource": "provider",
           "control": false,
           "benchmark": null,
           "providers": [
@@ -284,6 +301,7 @@
           "title": "Just A Kid",
           "artist": "Sara Bareilles",
           "spotifyId": "5vcqxDn2p49rvIeTgRWZwJ",
+          "spotifyIdSource": "provider",
           "control": false,
           "benchmark": null,
           "providers": [

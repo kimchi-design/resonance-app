@@ -52,6 +52,18 @@ const BENCHMARKS = {
   'A-03': [{ title: 'Physical', artist: 'Dua Lipa', spotifyId: '3AzjcOeAmA57TIOr9zF1ZW' }],
 };
 
+/**
+ * Spotify IDs the provider omitted but which exist. Keyed by normalised
+ * "title|artist". Used ONLY to attach a player; the candidate, its rank and
+ * its identity are unchanged. Each entry notes how the ID was verified.
+ */
+const SPOTIFY_ID_FIXES = {
+  // MusicAtlas returned "War Album Version" with a Deezer ID only. Verified
+  // 2026-12-30 via ReccoBeats track lookup (title War, Jay Sean, ISRC
+  // USCM50900808) and the open.spotify.com track page (All Or Nothing, 2009).
+  'war album version|jay sean': '6TZwL2ZR7NFkuIiQrnaZ4P',
+};
+
 const argDate = process.argv[2];
 const anchors = JSON.parse(await readFile(path.join(RUNS, 'anchors.json'), 'utf8'));
 const dirs = (await readdir(RUNS)).filter((d) => /^\d{4}-\d{2}-\d{2}-(musicatlas|cyanite)$/.test(d)).sort();
@@ -78,7 +90,8 @@ for (const [ai, a] of anchors.entries()) {
     for (const r of rec.results.slice(0, TOP_N)) {
       const k = norm(r.title) + '|' + norm(r.artist);
       if (seen.has(k)) { seen.get(k).providers.push({ prov, rank: r.rank }); continue; }
-      const it = { title: r.title, artist: r.artist, spotifyId: r.spotifyId || null, flags: [], providers: [{ prov, rank: r.rank }], control: false };
+      const fixed = !r.spotifyId && SPOTIFY_ID_FIXES[k] ? SPOTIFY_ID_FIXES[k] : null;
+      const it = { title: r.title, artist: r.artist, spotifyId: r.spotifyId || fixed || null, spotifyIdSource: r.spotifyId ? 'provider' : (fixed ? 'manual' : null), flags: [], providers: [{ prov, rank: r.rank }], control: false };
       if (VERSION_RE.test(r.title || '')) it.flags.push('alternate version?');
       if (norm(r.artist) === norm(a.artist)) it.flags.push('same artist');
       seen.set(k, it); items.push(it);
@@ -97,7 +110,7 @@ for (const [ai, a] of anchors.entries()) {
   items.sort((x, y) => (y.spotifyId ? 1 : 0) - (x.spotifyId ? 1 : 0)); // player-less last
   items.forEach((it, i) => { it.id = `S${ai + 1}-${i + 1}`; });
   sets.push({ n: ai + 1, anchor: a, items });
-  key.sets.push({ set: ai + 1, anchor: { id: a.id, title: a.title, artist: a.artist, spotifyId: a.spotifyId }, items: items.map((it) => ({ id: it.id, title: it.title, artist: it.artist, spotifyId: it.spotifyId, control: it.control, benchmark: it.benchmark || null, providers: it.providers, flags: it.flags })) });
+  key.sets.push({ set: ai + 1, anchor: { id: a.id, title: a.title, artist: a.artist, spotifyId: a.spotifyId }, items: items.map((it) => ({ id: it.id, title: it.title, artist: it.artist, spotifyId: it.spotifyId, spotifyIdSource: it.spotifyIdSource || (it.control ? 'benchmark' : null), control: it.control, benchmark: it.benchmark || null, providers: it.providers, flags: it.flags })) });
 }
 const TOTAL = sets.reduce((n, s) => n + s.items.length, 0);
 
