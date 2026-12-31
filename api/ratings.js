@@ -7,47 +7,47 @@
  *
  * Why Blob: free tier, no schema, no new infrastructure to run, and the
  * study is a bounded experiment — a file per submission is exactly the
- * right shape. Needs BLOB_READ_WRITE_TOKEN (Vercel → Storage → Blob →
- * connect to project; the env var is created for you).
+ * right shape. Needs BLOB_READ_WRITE_TOKEN (created when the Blob store
+ * was connected to the project).
+ *
+ * Runtime: Node.js, NOT Edge. The other /api functions are Edge because
+ * they are thin proxies with no dependencies; `@vercel/blob` needs Node
+ * built-ins (stream, zlib, net) that the Edge bundler rejects — that was
+ * the "referencing unsupported modules" build failure. The Node runtime
+ * is the default for an api/*.js file with no `config.runtime`.
  *
  * What is stored: the listener's self-entered name/initials, their session
  * id and per-set order, their ratings and comments, timestamps and user
  * agent. No IP address, no cookies, nothing else. The store is PRIVATE:
  * blobs are readable only with the token, never by URL.
- *
- * Runtime: Vercel Edge.
  */
 
 import { put } from '@vercel/blob';
 
-export const config = { runtime: 'edge' };
-
 const MAX_BYTES = 64 * 1024;
 
-export default async function handler(req) {
-  if (req.method !== 'POST') return json({ error: 'Method not allowed' }, 405);
+export default async function handler(req, res) {
+  if (req.method !== 'POST') return res.status(405).json({ error: 'Method not allowed' });
 
   // Same-origin only. Browsers always send Origin on cross-site POSTs; a
-  // missing Origin (curl, same-origin in some browsers) is allowed through.
-  const origin = req.headers.get('origin') || '';
-  const host = req.headers.get('host') || '';
-  if (origin && host && !origin.endsWith(host)) return json({ error: 'Forbidden' }, 403);
+  // missing Origin (curl, some same-origin cases) is allowed through.
+  const origin = req.headers.origin || '';
+  const host = req.headers.host || '';
+  if (origin && host && !origin.endsWith(host)) return res.status(403).json({ error: 'Forbidden' });
 
-  const declared = Number(req.headers.get('content-length') || 0);
-  if (declared > MAX_BYTES) return json({ error: 'Payload too large' }, 413);
+  // Vercel's Node runtime parses application/json bodies into req.body.
+  let body = req.body;
+  if (typeof body === 'string') { try { body = JSON.parse(body); } catch { body = null; } }
+  if (!body || typeof body !== 'object') return res.status(400).json({ error: 'Expected JSON' });
 
-  let text;
-  try { text = await req.text(); } catch { return json({ error: 'Unreadable body' }, 400); }
-  if (text.length > MAX_BYTES) return json({ error: 'Payload too large' }, 413);
+  const size = Buffer.byteLength(JSON.stringify(body));
+  if (size > MAX_BYTES) return res.status(413).json({ error: 'Payload too large' });
 
-  let body;
-  try { body = JSON.parse(text); } catch { return json({ error: 'Expected JSON' }, 400); }
-
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(String(body?.test || ''))) return json({ error: 'Bad test id' }, 400);
-  if (!body.ratings || typeof body.ratings !== 'object') return json({ error: 'Missing ratings' }, 400);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(String(body.test || ''))) return res.status(400).json({ error: 'Bad test id' });
+  if (!body.ratings || typeof body.ratings !== 'object') return res.status(400).json({ error: 'Missing ratings' });
 
   if (!process.env.BLOB_READ_WRITE_TOKEN) {
-    return json({ error: 'Storage not configured', detail: 'BLOB_READ_WRITE_TOKEN missing' }, 500);
+    return res.status(500).json({ error: 'Storage not configured', detail: 'BLOB_READ_WRITE_TOKEN missing' });
   }
 
   const record = {
@@ -59,7 +59,7 @@ export default async function handler(req) {
     setPicks: body.setPicks || null,
     submittedAt: String(body.submittedAt || ''),
     receivedAt: new Date().toISOString(),
-    ua: (req.headers.get('user-agent') || '').slice(0, 200),
+    ua: String(req.headers['user-agent'] || '').slice(0, 200),
   };
 
   try {
@@ -68,12 +68,8 @@ export default async function handler(req) {
       addRandomSuffix: true,
       contentType: 'application/json',
     });
-    return json({ ok: true, id: blob.pathname });
+    return res.status(200).json({ ok: true, id: blob.pathname });
   } catch (err) {
-    return json({ error: 'Store failed', detail: String(err && err.message ? err.message : err) }, 502);
+    return res.status(502).json({ error: 'Store failed', detail: String(err && err.message ? err.message : err) });
   }
-}
-
-function json(body, status = 200) {
-  return new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } });
 }
